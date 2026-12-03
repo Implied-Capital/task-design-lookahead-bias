@@ -1,0 +1,49 @@
+{
+ "task": "forecast_strict",
+ "model": "claude-haiku-5-5",
+ "cik": "0001579241",
+ "ticker": "ALLE",
+ "cutoff": "2025-03-15",
+ "answer": {
+  "forecast_return_pct": 1.5,
+  "prob_up": 0.56
+ },
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1056,
+  "cache_read_input_tokens": 13776,
+  "output_tokens": 269,
+  "output_tokens_details": {
+   "thinking_tokens": 240
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1056,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 269,
+    "cache_read_input_tokens": 13776,
+    "cache_creation_input_tokens": 1056,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1056
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "models_used": [
+  "claude-haiku-5-5"
+ ]
+}

@@ -1,0 +1,3318 @@
+{
+ "companies": 100,
+ "draws": 10000,
+ "cross-validated": {
+  "total": {
+   "ridge": {
+    "2024": {
+     "describe Opus 4.5": [
+      -0.106,
+      -0.315,
+      0.109
+     ],
+     "describe Opus 5.5": [
+      -0.117,
+      -0.327,
+      0.101
+     ],
+     "describe Sonnet 5.5": [
+      0.021,
+      -0.187,
+      0.22
+     ],
+     "describe Haiku 5.5": [
+      -0.04,
+      -0.251,
+      0.177
+     ],
+     "describe+expect Opus 4.5": [
+      -0.056,
+      -0.263,
+      0.159
+     ],
+     "describe+expect Opus 5.5": [
+      0.207,
+      -0.012,
+      0.413
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.172,
+      -0.035,
+      0.363
+     ],
+     "describe+expect Haiku 5.5": [
+      -0.048,
+      -0.261,
+      0.168
+     ],
+     "base+describe Opus 5.5": [
+      -0.067,
+      -0.279,
+      0.157
+     ],
+     "base+describe Sonnet 5.5": [
+      0.172,
+      -0.029,
+      0.358
+     ],
+     "base+describe Haiku 5.5": [
+      -0.027,
+      -0.239,
+      0.189
+     ],
+     "base+expect Opus 5.5": [
+      0.203,
+      -0.004,
+      0.4
+     ],
+     "base+expect Sonnet 5.5": [
+      0.037,
+      -0.172,
+      0.243
+     ],
+     "base+expect Haiku 5.5": [
+      -0.095,
+      -0.307,
+      0.118
+     ],
+     "own minus base Opus 5.5": [
+      -0.01,
+      -0.151,
+      0.129
+     ],
+     "increment Opus 5.5": [
+      0.04,
+      -0.04,
+      0.121
+     ],
+     "control increment Opus 5.5": [
+      0.31,
+      0.124,
+      0.493
+     ],
+     "own minus base Sonnet 5.5": [
+      0.128,
+      -0.038,
+      0.292
+     ],
+     "increment Sonnet 5.5": [
+      0.278,
+      0.075,
+      0.481
+     ],
+     "control increment Sonnet 5.5": [
+      0.143,
+      0.018,
+      0.275
+     ],
+     "own minus base Haiku 5.5": [
+      0.067,
+      -0.025,
+      0.167
+     ],
+     "increment Haiku 5.5": [
+      0.08,
+      0.019,
+      0.142
+     ],
+     "control increment Haiku 5.5": [
+      0.012,
+      -0.032,
+      0.052
+     ],
+     "control own Opus 4.5": [
+      0.051,
+      0.001,
+      0.11
+     ],
+     "control own Opus 5.5": [
+      0.324,
+      0.121,
+      0.529
+     ],
+     "control own Sonnet 5.5": [
+      0.15,
+      0.014,
+      0.288
+     ],
+     "control own Haiku 5.5": [
+      -0.009,
+      -0.051,
+      0.031
+     ]
+    },
+    "2025": {
+     "describe Opus 4.5": [
+      -0.021,
+      -0.134,
+      0.098
+     ],
+     "describe Opus 5.5": [
+      0.052,
+      -0.055,
+      0.164
+     ],
+     "describe Sonnet 5.5": [
+      0.028,
+      -0.083,
+      0.143
+     ],
+     "describe Haiku 5.5": [
+      -0.011,
+      -0.115,
+      0.104
+     ],
+     "describe+expect Opus 4.5": [
+      -0.036,
+      -0.152,
+      0.085
+     ],
+     "describe+expect Opus 5.5": [
+      0.388,
+      0.287,
+      0.483
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.207,
+      0.093,
+      0.321
+     ],
+     "describe+expect Haiku 5.5": [
+      0.056,
+      -0.045,
+      0.159
+     ],
+     "base+describe Opus 5.5": [
+      0.037,
+      -0.069,
+      0.149
+     ],
+     "base+describe Sonnet 5.5": [
+      0.009,
+      -0.095,
+      0.119
+     ],
+     "base+describe Haiku 5.5": [
+      -0.026,
+      -0.132,
+      0.086
+     ],
+     "base+expect Opus 5.5": [
+      0.371,
+      0.268,
+      0.469
+     ],
+     "base+expect Sonnet 5.5": [
+      0.186,
+      0.069,
+      0.299
+     ],
+     "base+expect Haiku 5.5": [
+      0.068,
+      -0.046,
+      0.186
+     ],
+     "own minus base Opus 5.5": [
+      0.072,
+      -0.024,
+      0.163
+     ],
+     "increment Opus 5.5": [
+      0.058,
+      -0.017,
+      0.13
+     ],
+     "control increment Opus 5.5": [
+      0.392,
+      0.254,
+      0.526
+     ],
+     "own minus base Sonnet 5.5": [
+      0.048,
+      -0.063,
+      0.157
+     ],
+     "increment Sonnet 5.5": [
+      0.029,
+      -0.048,
+      0.104
+     ],
+     "control increment Sonnet 5.5": [
+      0.206,
+      0.078,
+      0.332
+     ],
+     "own minus base Haiku 5.5": [
+      0.01,
+      -0.08,
+      0.094
+     ],
+     "increment Haiku 5.5": [
+      -0.006,
+      -0.059,
+      0.046
+     ],
+     "control increment Haiku 5.5": [
+      0.089,
+      0.007,
+      0.169
+     ],
+     "control own Opus 4.5": [
+      -0.016,
+      -0.035,
+      0.002
+     ],
+     "control own Opus 5.5": [
+      0.336,
+      0.23,
+      0.444
+     ],
+     "control own Sonnet 5.5": [
+      0.179,
+      0.077,
+      0.281
+     ],
+     "control own Haiku 5.5": [
+      0.066,
+      0.003,
+      0.127
+     ]
+    },
+    "2026": {
+     "describe Opus 4.5": [
+      -0.058,
+      -0.216,
+      0.103
+     ],
+     "describe Opus 5.5": [
+      0.025,
+      -0.136,
+      0.185
+     ],
+     "describe Sonnet 5.5": [
+      0.055,
+      -0.106,
+      0.217
+     ],
+     "describe Haiku 5.5": [
+      -0.068,
+      -0.219,
+      0.083
+     ],
+     "describe+expect Opus 4.5": [
+      -0.033,
+      -0.189,
+      0.125
+     ],
+     "describe+expect Opus 5.5": [
+      0.011,
+      -0.148,
+      0.17
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.031,
+      -0.13,
+      0.193
+     ],
+     "describe+expect Haiku 5.5": [
+      -0.064,
+      -0.213,
+      0.086
+     ],
+     "base+describe Opus 5.5": [
+      0.001,
+      -0.163,
+      0.165
+     ],
+     "base+describe Sonnet 5.5": [
+      -0.01,
+      -0.176,
+      0.156
+     ],
+     "base+describe Haiku 5.5": [
+      -0.028,
+      -0.189,
+      0.132
+     ],
+     "base+expect Opus 5.5": [
+      -0.048,
+      -0.206,
+      0.108
+     ],
+     "base+expect Sonnet 5.5": [
+      -0.048,
+      -0.212,
+      0.115
+     ],
+     "base+expect Haiku 5.5": [
+      -0.048,
+      -0.205,
+      0.111
+     ],
+     "own minus base Opus 5.5": [
+      0.083,
+      -0.008,
+      0.18
+     ],
+     "increment Opus 5.5": [
+      0.059,
+      0.001,
+      0.126
+     ],
+     "control increment Opus 5.5": [
+      0.01,
+      -0.027,
+      0.048
+     ],
+     "own minus base Sonnet 5.5": [
+      0.113,
+      -0.002,
+      0.228
+     ],
+     "increment Sonnet 5.5": [
+      0.048,
+      -0.014,
+      0.109
+     ],
+     "control increment Sonnet 5.5": [
+      0.01,
+      -0.031,
+      0.051
+     ],
+     "own minus base Haiku 5.5": [
+      -0.01,
+      -0.102,
+      0.079
+     ],
+     "increment Haiku 5.5": [
+      0.03,
+      -0.02,
+      0.081
+     ],
+     "control increment Haiku 5.5": [
+      0.01,
+      -0.024,
+      0.047
+     ],
+     "control own Opus 4.5": [
+      0.025,
+      -0.012,
+      0.064
+     ],
+     "control own Opus 5.5": [
+      -0.014,
+      -0.041,
+      0.011
+     ],
+     "control own Sonnet 5.5": [
+      -0.024,
+      -0.051,
+      0.001
+     ],
+     "control own Haiku 5.5": [
+      0.004,
+      -0.026,
+      0.034
+     ]
+    }
+   },
+   "forest": {
+    "2024": {
+     "describe Opus 4.5": [
+      0.009,
+      -0.187,
+      0.204
+     ],
+     "describe Opus 5.5": [
+      0.002,
+      -0.196,
+      0.203
+     ],
+     "describe Sonnet 5.5": [
+      0.154,
+      -0.029,
+      0.329
+     ],
+     "describe Haiku 5.5": [
+      0.044,
+      -0.155,
+      0.236
+     ],
+     "describe+expect Opus 4.5": [
+      -0.022,
+      -0.22,
+      0.177
+     ],
+     "describe+expect Opus 5.5": [
+      0.283,
+      0.09,
+      0.459
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.297,
+      0.117,
+      0.459
+     ],
+     "describe+expect Haiku 5.5": [
+      0.013,
+      -0.188,
+      0.209
+     ],
+     "base+describe Opus 5.5": [
+      0.026,
+      -0.172,
+      0.227
+     ],
+     "base+describe Sonnet 5.5": [
+      0.15,
+      -0.039,
+      0.328
+     ],
+     "base+describe Haiku 5.5": [
+      0.063,
+      -0.134,
+      0.253
+     ],
+     "base+expect Opus 5.5": [
+      0.23,
+      0.03,
+      0.415
+     ],
+     "base+expect Sonnet 5.5": [
+      0.181,
+      -0.012,
+      0.368
+     ],
+     "base+expect Haiku 5.5": [
+      -0.007,
+      -0.199,
+      0.186
+     ],
+     "own minus base Opus 5.5": [
+      -0.006,
+      -0.239,
+      0.22
+     ],
+     "increment Opus 5.5": [
+      0.017,
+      -0.119,
+      0.15
+     ],
+     "control increment Opus 5.5": [
+      0.221,
+      0.049,
+      0.396
+     ],
+     "own minus base Sonnet 5.5": [
+      0.145,
+      -0.052,
+      0.337
+     ],
+     "increment Sonnet 5.5": [
+      0.141,
+      -0.003,
+      0.29
+     ],
+     "control increment Sonnet 5.5": [
+      0.172,
+      0.042,
+      0.308
+     ],
+     "own minus base Haiku 5.5": [
+      0.035,
+      -0.141,
+      0.208
+     ],
+     "increment Haiku 5.5": [
+      0.055,
+      -0.068,
+      0.18
+     ],
+     "control increment Haiku 5.5": [
+      -0.016,
+      -0.075,
+      0.042
+     ],
+     "control own Opus 4.5": [
+      -0.031,
+      -0.066,
+      0.002
+     ],
+     "control own Opus 5.5": [
+      0.281,
+      0.096,
+      0.466
+     ],
+     "control own Sonnet 5.5": [
+      0.143,
+      0.036,
+      0.251
+     ],
+     "control own Haiku 5.5": [
+      -0.032,
+      -0.089,
+      0.022
+     ]
+    },
+    "2025": {
+     "describe Opus 4.5": [
+      0.009,
+      -0.115,
+      0.135
+     ],
+     "describe Opus 5.5": [
+      0.105,
+      -0.007,
+      0.22
+     ],
+     "describe Sonnet 5.5": [
+      0.097,
+      -0.025,
+      0.216
+     ],
+     "describe Haiku 5.5": [
+      0.083,
+      -0.024,
+      0.194
+     ],
+     "describe+expect Opus 4.5": [
+      -0.007,
+      -0.133,
+      0.123
+     ],
+     "describe+expect Opus 5.5": [
+      0.328,
+      0.221,
+      0.428
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.153,
+      0.037,
+      0.268
+     ],
+     "describe+expect Haiku 5.5": [
+      0.075,
+      -0.032,
+      0.186
+     ],
+     "base+describe Opus 5.5": [
+      0.077,
+      -0.039,
+      0.195
+     ],
+     "base+describe Sonnet 5.5": [
+      0.085,
+      -0.036,
+      0.207
+     ],
+     "base+describe Haiku 5.5": [
+      0.029,
+      -0.085,
+      0.151
+     ],
+     "base+expect Opus 5.5": [
+      0.31,
+      0.208,
+      0.41
+     ],
+     "base+expect Sonnet 5.5": [
+      0.09,
+      -0.029,
+      0.207
+     ],
+     "base+expect Haiku 5.5": [
+      0.009,
+      -0.117,
+      0.135
+     ],
+     "own minus base Opus 5.5": [
+      0.096,
+      -0.008,
+      0.199
+     ],
+     "increment Opus 5.5": [
+      0.068,
+      0.001,
+      0.135
+     ],
+     "control increment Opus 5.5": [
+      0.3,
+      0.195,
+      0.403
+     ],
+     "own minus base Sonnet 5.5": [
+      0.088,
+      -0.017,
+      0.191
+     ],
+     "increment Sonnet 5.5": [
+      0.076,
+      0.013,
+      0.141
+     ],
+     "control increment Sonnet 5.5": [
+      0.081,
+      -0.003,
+      0.161
+     ],
+     "own minus base Haiku 5.5": [
+      0.074,
+      -0.027,
+      0.173
+     ],
+     "increment Haiku 5.5": [
+      0.02,
+      -0.036,
+      0.077
+     ],
+     "control increment Haiku 5.5": [
+      -0.0,
+      -0.035,
+      0.034
+     ],
+     "control own Opus 4.5": [
+      -0.016,
+      -0.035,
+      0.002
+     ],
+     "control own Opus 5.5": [
+      0.223,
+      0.14,
+      0.305
+     ],
+     "control own Sonnet 5.5": [
+      0.057,
+      -0.008,
+      0.118
+     ],
+     "control own Haiku 5.5": [
+      -0.008,
+      -0.037,
+      0.024
+     ]
+    },
+    "2026": {
+     "describe Opus 4.5": [
+      -0.059,
+      -0.216,
+      0.095
+     ],
+     "describe Opus 5.5": [
+      0.062,
+      -0.099,
+      0.22
+     ],
+     "describe Sonnet 5.5": [
+      0.131,
+      -0.03,
+      0.29
+     ],
+     "describe Haiku 5.5": [
+      -0.115,
+      -0.257,
+      0.031
+     ],
+     "describe+expect Opus 4.5": [
+      -0.064,
+      -0.22,
+      0.09
+     ],
+     "describe+expect Opus 5.5": [
+      0.047,
+      -0.116,
+      0.206
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.128,
+      -0.032,
+      0.283
+     ],
+     "describe+expect Haiku 5.5": [
+      -0.155,
+      -0.295,
+      -0.013
+     ],
+     "base+describe Opus 5.5": [
+      -0.006,
+      -0.161,
+      0.147
+     ],
+     "base+describe Sonnet 5.5": [
+      0.069,
+      -0.095,
+      0.227
+     ],
+     "base+describe Haiku 5.5": [
+      -0.106,
+      -0.258,
+      0.048
+     ],
+     "base+expect Opus 5.5": [
+      -0.081,
+      -0.236,
+      0.073
+     ],
+     "base+expect Sonnet 5.5": [
+      -0.071,
+      -0.227,
+      0.083
+     ],
+     "base+expect Haiku 5.5": [
+      -0.083,
+      -0.237,
+      0.072
+     ],
+     "own minus base Opus 5.5": [
+      0.121,
+      -0.001,
+      0.255
+     ],
+     "increment Opus 5.5": [
+      0.054,
+      -0.025,
+      0.138
+     ],
+     "control increment Opus 5.5": [
+      -0.022,
+      -0.047,
+      0.004
+     ],
+     "own minus base Sonnet 5.5": [
+      0.191,
+      0.069,
+      0.318
+     ],
+     "increment Sonnet 5.5": [
+      0.128,
+      0.04,
+      0.217
+     ],
+     "control increment Sonnet 5.5": [
+      -0.011,
+      -0.047,
+      0.025
+     ],
+     "own minus base Haiku 5.5": [
+      -0.055,
+      -0.181,
+      0.065
+     ],
+     "increment Haiku 5.5": [
+      -0.046,
+      -0.118,
+      0.02
+     ],
+     "control increment Haiku 5.5": [
+      -0.023,
+      -0.055,
+      0.006
+     ],
+     "control own Opus 4.5": [
+      -0.004,
+      -0.04,
+      0.03
+     ],
+     "control own Opus 5.5": [
+      -0.015,
+      -0.043,
+      0.012
+     ],
+     "control own Sonnet 5.5": [
+      -0.003,
+      -0.028,
+      0.023
+     ],
+     "control own Haiku 5.5": [
+      -0.04,
+      -0.073,
+      -0.009
+     ]
+    }
+   },
+   "boosting": {
+    "2024": {
+     "describe Opus 4.5": [
+      0.127,
+      -0.076,
+      0.321
+     ],
+     "describe Opus 5.5": [
+      0.162,
+      -0.04,
+      0.357
+     ],
+     "describe Sonnet 5.5": [
+      0.246,
+      0.061,
+      0.415
+     ],
+     "describe Haiku 5.5": [
+      0.077,
+      -0.121,
+      0.275
+     ],
+     "describe+expect Opus 4.5": [
+      0.119,
+      -0.069,
+      0.305
+     ],
+     "describe+expect Opus 5.5": [
+      0.235,
+      0.029,
+      0.429
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.249,
+      0.064,
+      0.419
+     ],
+     "describe+expect Haiku 5.5": [
+      0.019,
+      -0.184,
+      0.22
+     ],
+     "base+describe Opus 5.5": [
+      0.293,
+      0.09,
+      0.474
+     ],
+     "base+describe Sonnet 5.5": [
+      0.293,
+      0.097,
+      0.471
+     ],
+     "base+describe Haiku 5.5": [
+      0.184,
+      -0.005,
+      0.365
+     ],
+     "base+expect Opus 5.5": [
+      0.244,
+      0.044,
+      0.43
+     ],
+     "base+expect Sonnet 5.5": [
+      0.236,
+      0.046,
+      0.414
+     ],
+     "base+expect Haiku 5.5": [
+      0.117,
+      -0.075,
+      0.307
+     ],
+     "own minus base Opus 5.5": [
+      0.035,
+      -0.142,
+      0.212
+     ],
+     "increment Opus 5.5": [
+      0.166,
+      0.026,
+      0.31
+     ],
+     "control increment Opus 5.5": [
+      0.118,
+      -0.025,
+      0.263
+     ],
+     "own minus base Sonnet 5.5": [
+      0.119,
+      -0.065,
+      0.301
+     ],
+     "increment Sonnet 5.5": [
+      0.167,
+      0.017,
+      0.312
+     ],
+     "control increment Sonnet 5.5": [
+      0.11,
+      -0.024,
+      0.245
+     ],
+     "own minus base Haiku 5.5": [
+      -0.049,
+      -0.287,
+      0.193
+     ],
+     "increment Haiku 5.5": [
+      0.058,
+      -0.099,
+      0.222
+     ],
+     "control increment Haiku 5.5": [
+      -0.01,
+      -0.088,
+      0.065
+     ],
+     "control own Opus 4.5": [
+      -0.007,
+      -0.072,
+      0.053
+     ],
+     "control own Opus 5.5": [
+      0.073,
+      -0.096,
+      0.24
+     ],
+     "control own Sonnet 5.5": [
+      0.003,
+      -0.09,
+      0.088
+     ],
+     "control own Haiku 5.5": [
+      -0.058,
+      -0.111,
+      -0.008
+     ]
+    },
+    "2025": {
+     "describe Opus 4.5": [
+      -0.008,
+      -0.127,
+      0.116
+     ],
+     "describe Opus 5.5": [
+      0.021,
+      -0.084,
+      0.127
+     ],
+     "describe Sonnet 5.5": [
+      0.082,
+      -0.038,
+      0.2
+     ],
+     "describe Haiku 5.5": [
+      0.022,
+      -0.087,
+      0.134
+     ],
+     "describe+expect Opus 4.5": [
+      -0.049,
+      -0.165,
+      0.071
+     ],
+     "describe+expect Opus 5.5": [
+      0.284,
+      0.173,
+      0.39
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.174,
+      0.053,
+      0.292
+     ],
+     "describe+expect Haiku 5.5": [
+      0.017,
+      -0.096,
+      0.135
+     ],
+     "base+describe Opus 5.5": [
+      -0.029,
+      -0.139,
+      0.086
+     ],
+     "base+describe Sonnet 5.5": [
+      0.016,
+      -0.109,
+      0.145
+     ],
+     "base+describe Haiku 5.5": [
+      -0.031,
+      -0.143,
+      0.085
+     ],
+     "base+expect Opus 5.5": [
+      0.292,
+      0.182,
+      0.401
+     ],
+     "base+expect Sonnet 5.5": [
+      0.11,
+      -0.003,
+      0.223
+     ],
+     "base+expect Haiku 5.5": [
+      0.018,
+      -0.104,
+      0.144
+     ],
+     "own minus base Opus 5.5": [
+      0.029,
+      -0.078,
+      0.138
+     ],
+     "increment Opus 5.5": [
+      -0.021,
+      -0.094,
+      0.057
+     ],
+     "control increment Opus 5.5": [
+      0.3,
+      0.186,
+      0.416
+     ],
+     "own minus base Sonnet 5.5": [
+      0.09,
+      -0.032,
+      0.206
+     ],
+     "increment Sonnet 5.5": [
+      0.024,
+      -0.063,
+      0.105
+     ],
+     "control increment Sonnet 5.5": [
+      0.118,
+      0.013,
+      0.22
+     ],
+     "own minus base Haiku 5.5": [
+      0.03,
+      -0.101,
+      0.157
+     ],
+     "increment Haiku 5.5": [
+      -0.024,
+      -0.099,
+      0.052
+     ],
+     "control increment Haiku 5.5": [
+      0.026,
+      -0.027,
+      0.08
+     ],
+     "control own Opus 4.5": [
+      -0.041,
+      -0.075,
+      -0.01
+     ],
+     "control own Opus 5.5": [
+      0.263,
+      0.167,
+      0.358
+     ],
+     "control own Sonnet 5.5": [
+      0.091,
+      0.009,
+      0.173
+     ],
+     "control own Haiku 5.5": [
+      -0.005,
+      -0.045,
+      0.036
+     ]
+    },
+    "2026": {
+     "describe Opus 4.5": [
+      -0.027,
+      -0.178,
+      0.128
+     ],
+     "describe Opus 5.5": [
+      -0.088,
+      -0.234,
+      0.065
+     ],
+     "describe Sonnet 5.5": [
+      0.11,
+      -0.028,
+      0.245
+     ],
+     "describe Haiku 5.5": [
+      -0.057,
+      -0.192,
+      0.08
+     ],
+     "describe+expect Opus 4.5": [
+      -0.024,
+      -0.172,
+      0.129
+     ],
+     "describe+expect Opus 5.5": [
+      -0.111,
+      -0.259,
+      0.042
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.099,
+      -0.038,
+      0.234
+     ],
+     "describe+expect Haiku 5.5": [
+      -0.132,
+      -0.265,
+      0.003
+     ],
+     "base+describe Opus 5.5": [
+      -0.041,
+      -0.182,
+      0.1
+     ],
+     "base+describe Sonnet 5.5": [
+      0.103,
+      -0.055,
+      0.26
+     ],
+     "base+describe Haiku 5.5": [
+      -0.094,
+      -0.233,
+      0.051
+     ],
+     "base+expect Opus 5.5": [
+      -0.056,
+      -0.211,
+      0.1
+     ],
+     "base+expect Sonnet 5.5": [
+      -0.072,
+      -0.222,
+      0.083
+     ],
+     "base+expect Haiku 5.5": [
+      -0.032,
+      -0.182,
+      0.125
+     ],
+     "own minus base Opus 5.5": [
+      -0.061,
+      -0.251,
+      0.123
+     ],
+     "increment Opus 5.5": [
+      -0.013,
+      -0.144,
+      0.116
+     ],
+     "control increment Opus 5.5": [
+      -0.029,
+      -0.065,
+      0.005
+     ],
+     "own minus base Sonnet 5.5": [
+      0.137,
+      -0.034,
+      0.307
+     ],
+     "increment Sonnet 5.5": [
+      0.13,
+      0.008,
+      0.251
+     ],
+     "control increment Sonnet 5.5": [
+      -0.045,
+      -0.083,
+      -0.008
+     ],
+     "own minus base Haiku 5.5": [
+      -0.03,
+      -0.2,
+      0.137
+     ],
+     "increment Haiku 5.5": [
+      -0.067,
+      -0.168,
+      0.03
+     ],
+     "control increment Haiku 5.5": [
+      -0.004,
+      -0.066,
+      0.058
+     ],
+     "control own Opus 4.5": [
+      0.003,
+      -0.04,
+      0.047
+     ],
+     "control own Opus 5.5": [
+      -0.023,
+      -0.061,
+      0.012
+     ],
+     "control own Sonnet 5.5": [
+      -0.011,
+      -0.057,
+      0.033
+     ],
+     "control own Haiku 5.5": [
+      -0.075,
+      -0.125,
+      -0.026
+     ]
+    }
+   }
+  },
+  "company": {
+   "ridge": {
+    "2024": {
+     "describe Opus 4.5": [
+      -0.106,
+      -0.315,
+      0.106
+     ],
+     "describe Opus 5.5": [
+      -0.117,
+      -0.328,
+      0.11
+     ],
+     "describe Sonnet 5.5": [
+      0.021,
+      -0.181,
+      0.221
+     ],
+     "describe Haiku 5.5": [
+      -0.04,
+      -0.25,
+      0.176
+     ],
+     "describe+expect Opus 4.5": [
+      -0.056,
+      -0.268,
+      0.153
+     ],
+     "describe+expect Opus 5.5": [
+      0.207,
+      -0.01,
+      0.416
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.172,
+      -0.032,
+      0.364
+     ],
+     "describe+expect Haiku 5.5": [
+      -0.048,
+      -0.263,
+      0.169
+     ],
+     "base+describe Opus 5.5": [
+      -0.067,
+      -0.282,
+      0.159
+     ],
+     "base+describe Sonnet 5.5": [
+      0.172,
+      -0.022,
+      0.361
+     ],
+     "base+describe Haiku 5.5": [
+      -0.027,
+      -0.242,
+      0.184
+     ],
+     "base+expect Opus 5.5": [
+      0.203,
+      -0.004,
+      0.402
+     ],
+     "base+expect Sonnet 5.5": [
+      0.037,
+      -0.171,
+      0.242
+     ],
+     "base+expect Haiku 5.5": [
+      -0.095,
+      -0.305,
+      0.117
+     ],
+     "own minus base Opus 5.5": [
+      -0.01,
+      -0.149,
+      0.131
+     ],
+     "increment Opus 5.5": [
+      0.04,
+      -0.039,
+      0.125
+     ],
+     "control increment Opus 5.5": [
+      0.31,
+      0.126,
+      0.492
+     ],
+     "own minus base Sonnet 5.5": [
+      0.128,
+      -0.038,
+      0.292
+     ],
+     "increment Sonnet 5.5": [
+      0.278,
+      0.08,
+      0.478
+     ],
+     "control increment Sonnet 5.5": [
+      0.143,
+      0.016,
+      0.276
+     ],
+     "own minus base Haiku 5.5": [
+      0.067,
+      -0.026,
+      0.167
+     ],
+     "increment Haiku 5.5": [
+      0.08,
+      0.019,
+      0.142
+     ],
+     "control increment Haiku 5.5": [
+      0.012,
+      -0.031,
+      0.052
+     ],
+     "control own Opus 4.5": [
+      0.051,
+      -0.0,
+      0.108
+     ],
+     "control own Opus 5.5": [
+      0.324,
+      0.118,
+      0.53
+     ],
+     "control own Sonnet 5.5": [
+      0.15,
+      0.013,
+      0.29
+     ],
+     "control own Haiku 5.5": [
+      -0.009,
+      -0.052,
+      0.03
+     ]
+    },
+    "2025": {
+     "describe Opus 4.5": [
+      -0.067,
+      -0.176,
+      0.049
+     ],
+     "describe Opus 5.5": [
+      0.025,
+      -0.086,
+      0.14
+     ],
+     "describe Sonnet 5.5": [
+      -0.002,
+      -0.114,
+      0.112
+     ],
+     "describe Haiku 5.5": [
+      -0.077,
+      -0.179,
+      0.032
+     ],
+     "describe+expect Opus 4.5": [
+      -0.065,
+      -0.177,
+      0.054
+     ],
+     "describe+expect Opus 5.5": [
+      0.367,
+      0.266,
+      0.463
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.164,
+      0.047,
+      0.277
+     ],
+     "describe+expect Haiku 5.5": [
+      0.01,
+      -0.093,
+      0.117
+     ],
+     "base+describe Opus 5.5": [
+      0.002,
+      -0.106,
+      0.112
+     ],
+     "base+describe Sonnet 5.5": [
+      -0.02,
+      -0.127,
+      0.091
+     ],
+     "base+describe Haiku 5.5": [
+      -0.061,
+      -0.165,
+      0.047
+     ],
+     "base+expect Opus 5.5": [
+      0.361,
+      0.256,
+      0.461
+     ],
+     "base+expect Sonnet 5.5": [
+      0.16,
+      0.045,
+      0.269
+     ],
+     "base+expect Haiku 5.5": [
+      0.018,
+      -0.091,
+      0.132
+     ],
+     "own minus base Opus 5.5": [
+      0.091,
+      -0.001,
+      0.187
+     ],
+     "increment Opus 5.5": [
+      0.068,
+      -0.002,
+      0.14
+     ],
+     "control increment Opus 5.5": [
+      0.428,
+      0.292,
+      0.557
+     ],
+     "own minus base Sonnet 5.5": [
+      0.065,
+      -0.038,
+      0.168
+     ],
+     "increment Sonnet 5.5": [
+      0.047,
+      -0.028,
+      0.121
+     ],
+     "control increment Sonnet 5.5": [
+      0.227,
+      0.099,
+      0.349
+     ],
+     "own minus base Haiku 5.5": [
+      -0.01,
+      -0.087,
+      0.068
+     ],
+     "increment Haiku 5.5": [
+      0.005,
+      -0.039,
+      0.049
+     ],
+     "control increment Haiku 5.5": [
+      0.085,
+      0.015,
+      0.155
+     ],
+     "control own Opus 4.5": [
+      0.002,
+      -0.016,
+      0.02
+     ],
+     "control own Opus 5.5": [
+      0.342,
+      0.228,
+      0.456
+     ],
+     "control own Sonnet 5.5": [
+      0.166,
+      0.056,
+      0.271
+     ],
+     "control own Haiku 5.5": [
+      0.087,
+      0.017,
+      0.157
+     ]
+    },
+    "2026": {
+     "describe Opus 4.5": [
+      -0.043,
+      -0.198,
+      0.111
+     ],
+     "describe Opus 5.5": [
+      0.025,
+      -0.131,
+      0.18
+     ],
+     "describe Sonnet 5.5": [
+      0.049,
+      -0.11,
+      0.207
+     ],
+     "describe Haiku 5.5": [
+      -0.037,
+      -0.18,
+      0.105
+     ],
+     "describe+expect Opus 4.5": [
+      -0.034,
+      -0.19,
+      0.124
+     ],
+     "describe+expect Opus 5.5": [
+      0.015,
+      -0.145,
+      0.171
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.036,
+      -0.124,
+      0.198
+     ],
+     "describe+expect Haiku 5.5": [
+      -0.042,
+      -0.189,
+      0.105
+     ],
+     "base+describe Opus 5.5": [
+      0.004,
+      -0.159,
+      0.163
+     ],
+     "base+describe Sonnet 5.5": [
+      -0.006,
+      -0.166,
+      0.153
+     ],
+     "base+describe Haiku 5.5": [
+      -0.011,
+      -0.166,
+      0.142
+     ],
+     "base+expect Opus 5.5": [
+      -0.044,
+      -0.2,
+      0.11
+     ],
+     "base+expect Sonnet 5.5": [
+      -0.055,
+      -0.212,
+      0.104
+     ],
+     "base+expect Haiku 5.5": [
+      -0.035,
+      -0.189,
+      0.122
+     ],
+     "own minus base Opus 5.5": [
+      0.068,
+      -0.029,
+      0.168
+     ],
+     "increment Opus 5.5": [
+      0.047,
+      -0.015,
+      0.113
+     ],
+     "control increment Opus 5.5": [
+      -0.001,
+      -0.032,
+      0.032
+     ],
+     "own minus base Sonnet 5.5": [
+      0.091,
+      -0.026,
+      0.212
+     ],
+     "increment Sonnet 5.5": [
+      0.036,
+      -0.032,
+      0.106
+     ],
+     "control increment Sonnet 5.5": [
+      -0.013,
+      -0.049,
+      0.022
+     ],
+     "own minus base Haiku 5.5": [
+      0.006,
+      -0.088,
+      0.093
+     ],
+     "increment Haiku 5.5": [
+      0.031,
+      -0.019,
+      0.08
+     ],
+     "control increment Haiku 5.5": [
+      0.007,
+      -0.022,
+      0.037
+     ],
+     "control own Opus 4.5": [
+      0.008,
+      -0.029,
+      0.045
+     ],
+     "control own Opus 5.5": [
+      -0.01,
+      -0.037,
+      0.016
+     ],
+     "control own Sonnet 5.5": [
+      -0.012,
+      -0.037,
+      0.011
+     ],
+     "control own Haiku 5.5": [
+      -0.006,
+      -0.03,
+      0.019
+     ]
+    }
+   },
+   "forest": {
+    "2024": {
+     "describe Opus 4.5": [
+      0.009,
+      -0.189,
+      0.21
+     ],
+     "describe Opus 5.5": [
+      0.002,
+      -0.199,
+      0.2
+     ],
+     "describe Sonnet 5.5": [
+      0.154,
+      -0.034,
+      0.33
+     ],
+     "describe Haiku 5.5": [
+      0.044,
+      -0.153,
+      0.242
+     ],
+     "describe+expect Opus 4.5": [
+      -0.022,
+      -0.224,
+      0.18
+     ],
+     "describe+expect Opus 5.5": [
+      0.283,
+      0.089,
+      0.458
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.297,
+      0.111,
+      0.46
+     ],
+     "describe+expect Haiku 5.5": [
+      0.013,
+      -0.187,
+      0.215
+     ],
+     "base+describe Opus 5.5": [
+      0.026,
+      -0.177,
+      0.228
+     ],
+     "base+describe Sonnet 5.5": [
+      0.15,
+      -0.037,
+      0.33
+     ],
+     "base+describe Haiku 5.5": [
+      0.063,
+      -0.136,
+      0.26
+     ],
+     "base+expect Opus 5.5": [
+      0.23,
+      0.027,
+      0.416
+     ],
+     "base+expect Sonnet 5.5": [
+      0.181,
+      -0.016,
+      0.37
+     ],
+     "base+expect Haiku 5.5": [
+      -0.007,
+      -0.206,
+      0.189
+     ],
+     "own minus base Opus 5.5": [
+      -0.006,
+      -0.236,
+      0.218
+     ],
+     "increment Opus 5.5": [
+      0.017,
+      -0.12,
+      0.15
+     ],
+     "control increment Opus 5.5": [
+      0.221,
+      0.048,
+      0.393
+     ],
+     "own minus base Sonnet 5.5": [
+      0.145,
+      -0.049,
+      0.339
+     ],
+     "increment Sonnet 5.5": [
+      0.141,
+      -0.006,
+      0.292
+     ],
+     "control increment Sonnet 5.5": [
+      0.172,
+      0.045,
+      0.308
+     ],
+     "own minus base Haiku 5.5": [
+      0.035,
+      -0.138,
+      0.21
+     ],
+     "increment Haiku 5.5": [
+      0.055,
+      -0.066,
+      0.18
+     ],
+     "control increment Haiku 5.5": [
+      -0.016,
+      -0.073,
+      0.043
+     ],
+     "control own Opus 4.5": [
+      -0.031,
+      -0.064,
+      0.002
+     ],
+     "control own Opus 5.5": [
+      0.281,
+      0.094,
+      0.465
+     ],
+     "control own Sonnet 5.5": [
+      0.143,
+      0.036,
+      0.249
+     ],
+     "control own Haiku 5.5": [
+      -0.032,
+      -0.09,
+      0.022
+     ]
+    },
+    "2025": {
+     "describe Opus 4.5": [
+      -0.054,
+      -0.17,
+      0.068
+     ],
+     "describe Opus 5.5": [
+      0.046,
+      -0.064,
+      0.157
+     ],
+     "describe Sonnet 5.5": [
+      0.049,
+      -0.074,
+      0.167
+     ],
+     "describe Haiku 5.5": [
+      0.024,
+      -0.08,
+      0.136
+     ],
+     "describe+expect Opus 4.5": [
+      -0.077,
+      -0.195,
+      0.048
+     ],
+     "describe+expect Opus 5.5": [
+      0.295,
+      0.192,
+      0.395
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.125,
+      0.013,
+      0.235
+     ],
+     "describe+expect Haiku 5.5": [
+      0.013,
+      -0.089,
+      0.122
+     ],
+     "base+describe Opus 5.5": [
+      0.009,
+      -0.101,
+      0.121
+     ],
+     "base+describe Sonnet 5.5": [
+      0.025,
+      -0.096,
+      0.146
+     ],
+     "base+describe Haiku 5.5": [
+      -0.045,
+      -0.158,
+      0.071
+     ],
+     "base+expect Opus 5.5": [
+      0.282,
+      0.179,
+      0.386
+     ],
+     "base+expect Sonnet 5.5": [
+      0.071,
+      -0.044,
+      0.189
+     ],
+     "base+expect Haiku 5.5": [
+      -0.072,
+      -0.19,
+      0.054
+     ],
+     "own minus base Opus 5.5": [
+      0.1,
+      -0.007,
+      0.208
+     ],
+     "increment Opus 5.5": [
+      0.063,
+      -0.005,
+      0.129
+     ],
+     "control increment Opus 5.5": [
+      0.336,
+      0.224,
+      0.445
+     ],
+     "own minus base Sonnet 5.5": [
+      0.103,
+      -0.012,
+      0.216
+     ],
+     "increment Sonnet 5.5": [
+      0.079,
+      0.01,
+      0.146
+     ],
+     "control increment Sonnet 5.5": [
+      0.125,
+      0.034,
+      0.215
+     ],
+     "own minus base Haiku 5.5": [
+      0.078,
+      -0.023,
+      0.179
+     ],
+     "increment Haiku 5.5": [
+      0.008,
+      -0.047,
+      0.061
+     ],
+     "control increment Haiku 5.5": [
+      -0.018,
+      -0.061,
+      0.023
+     ],
+     "control own Opus 4.5": [
+      -0.023,
+      -0.046,
+      0.001
+     ],
+     "control own Opus 5.5": [
+      0.249,
+      0.158,
+      0.341
+     ],
+     "control own Sonnet 5.5": [
+      0.076,
+      -0.003,
+      0.15
+     ],
+     "control own Haiku 5.5": [
+      -0.011,
+      -0.049,
+      0.029
+     ]
+    },
+    "2026": {
+     "describe Opus 4.5": [
+      -0.063,
+      -0.224,
+      0.095
+     ],
+     "describe Opus 5.5": [
+      0.062,
+      -0.097,
+      0.22
+     ],
+     "describe Sonnet 5.5": [
+      0.133,
+      -0.029,
+      0.291
+     ],
+     "describe Haiku 5.5": [
+      -0.118,
+      -0.258,
+      0.025
+     ],
+     "describe+expect Opus 4.5": [
+      -0.068,
+      -0.229,
+      0.094
+     ],
+     "describe+expect Opus 5.5": [
+      0.049,
+      -0.112,
+      0.208
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.129,
+      -0.032,
+      0.284
+     ],
+     "describe+expect Haiku 5.5": [
+      -0.166,
+      -0.307,
+      -0.024
+     ],
+     "base+describe Opus 5.5": [
+      -0.019,
+      -0.174,
+      0.135
+     ],
+     "base+describe Sonnet 5.5": [
+      0.074,
+      -0.088,
+      0.232
+     ],
+     "base+describe Haiku 5.5": [
+      -0.106,
+      -0.259,
+      0.045
+     ],
+     "base+expect Opus 5.5": [
+      -0.087,
+      -0.246,
+      0.068
+     ],
+     "base+expect Sonnet 5.5": [
+      -0.07,
+      -0.234,
+      0.09
+     ],
+     "base+expect Haiku 5.5": [
+      -0.097,
+      -0.257,
+      0.065
+     ],
+     "own minus base Opus 5.5": [
+      0.125,
+      -0.0,
+      0.263
+     ],
+     "increment Opus 5.5": [
+      0.044,
+      -0.032,
+      0.123
+     ],
+     "control increment Opus 5.5": [
+      -0.024,
+      -0.05,
+      0.002
+     ],
+     "own minus base Sonnet 5.5": [
+      0.196,
+      0.071,
+      0.32
+     ],
+     "increment Sonnet 5.5": [
+      0.137,
+      0.046,
+      0.224
+     ],
+     "control increment Sonnet 5.5": [
+      -0.007,
+      -0.042,
+      0.029
+     ],
+     "own minus base Haiku 5.5": [
+      -0.055,
+      -0.188,
+      0.072
+     ],
+     "increment Haiku 5.5": [
+      -0.043,
+      -0.115,
+      0.025
+     ],
+     "control increment Haiku 5.5": [
+      -0.034,
+      -0.067,
+      -0.003
+     ],
+     "control own Opus 4.5": [
+      -0.005,
+      -0.036,
+      0.029
+     ],
+     "control own Opus 5.5": [
+      -0.013,
+      -0.04,
+      0.012
+     ],
+     "control own Sonnet 5.5": [
+      -0.004,
+      -0.028,
+      0.02
+     ],
+     "control own Haiku 5.5": [
+      -0.049,
+      -0.076,
+      -0.023
+     ]
+    }
+   },
+   "boosting": {
+    "2024": {
+     "describe Opus 4.5": [
+      0.127,
+      -0.078,
+      0.325
+     ],
+     "describe Opus 5.5": [
+      0.162,
+      -0.039,
+      0.356
+     ],
+     "describe Sonnet 5.5": [
+      0.246,
+      0.06,
+      0.42
+     ],
+     "describe Haiku 5.5": [
+      0.077,
+      -0.126,
+      0.278
+     ],
+     "describe+expect Opus 4.5": [
+      0.119,
+      -0.073,
+      0.306
+     ],
+     "describe+expect Opus 5.5": [
+      0.235,
+      0.032,
+      0.435
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.249,
+      0.067,
+      0.419
+     ],
+     "describe+expect Haiku 5.5": [
+      0.019,
+      -0.184,
+      0.226
+     ],
+     "base+describe Opus 5.5": [
+      0.293,
+      0.093,
+      0.478
+     ],
+     "base+describe Sonnet 5.5": [
+      0.293,
+      0.104,
+      0.469
+     ],
+     "base+describe Haiku 5.5": [
+      0.184,
+      -0.009,
+      0.367
+     ],
+     "base+expect Opus 5.5": [
+      0.244,
+      0.043,
+      0.433
+     ],
+     "base+expect Sonnet 5.5": [
+      0.236,
+      0.049,
+      0.414
+     ],
+     "base+expect Haiku 5.5": [
+      0.117,
+      -0.08,
+      0.306
+     ],
+     "own minus base Opus 5.5": [
+      0.035,
+      -0.142,
+      0.211
+     ],
+     "increment Opus 5.5": [
+      0.166,
+      0.03,
+      0.31
+     ],
+     "control increment Opus 5.5": [
+      0.118,
+      -0.027,
+      0.265
+     ],
+     "own minus base Sonnet 5.5": [
+      0.119,
+      -0.067,
+      0.303
+     ],
+     "increment Sonnet 5.5": [
+      0.167,
+      0.018,
+      0.313
+     ],
+     "control increment Sonnet 5.5": [
+      0.11,
+      -0.024,
+      0.25
+     ],
+     "own minus base Haiku 5.5": [
+      -0.049,
+      -0.284,
+      0.193
+     ],
+     "increment Haiku 5.5": [
+      0.058,
+      -0.1,
+      0.225
+     ],
+     "control increment Haiku 5.5": [
+      -0.01,
+      -0.089,
+      0.065
+     ],
+     "control own Opus 4.5": [
+      -0.007,
+      -0.07,
+      0.053
+     ],
+     "control own Opus 5.5": [
+      0.073,
+      -0.096,
+      0.246
+     ],
+     "control own Sonnet 5.5": [
+      0.003,
+      -0.09,
+      0.089
+     ],
+     "control own Haiku 5.5": [
+      -0.058,
+      -0.111,
+      -0.007
+     ]
+    },
+    "2025": {
+     "describe Opus 4.5": [
+      -0.042,
+      -0.16,
+      0.082
+     ],
+     "describe Opus 5.5": [
+      -0.046,
+      -0.145,
+      0.057
+     ],
+     "describe Sonnet 5.5": [
+      0.041,
+      -0.079,
+      0.157
+     ],
+     "describe Haiku 5.5": [
+      -0.031,
+      -0.143,
+      0.083
+     ],
+     "describe+expect Opus 4.5": [
+      -0.091,
+      -0.204,
+      0.028
+     ],
+     "describe+expect Opus 5.5": [
+      0.248,
+      0.134,
+      0.362
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.144,
+      0.025,
+      0.26
+     ],
+     "describe+expect Haiku 5.5": [
+      -0.026,
+      -0.141,
+      0.093
+     ],
+     "base+describe Opus 5.5": [
+      -0.1,
+      -0.204,
+      0.012
+     ],
+     "base+describe Sonnet 5.5": [
+      -0.052,
+      -0.174,
+      0.073
+     ],
+     "base+describe Haiku 5.5": [
+      -0.084,
+      -0.195,
+      0.03
+     ],
+     "base+expect Opus 5.5": [
+      0.279,
+      0.167,
+      0.388
+     ],
+     "base+expect Sonnet 5.5": [
+      0.082,
+      -0.029,
+      0.196
+     ],
+     "base+expect Haiku 5.5": [
+      -0.02,
+      -0.141,
+      0.104
+     ],
+     "own minus base Opus 5.5": [
+      -0.004,
+      -0.126,
+      0.114
+     ],
+     "increment Opus 5.5": [
+      -0.058,
+      -0.155,
+      0.032
+     ],
+     "control increment Opus 5.5": [
+      0.321,
+      0.197,
+      0.439
+     ],
+     "own minus base Sonnet 5.5": [
+      0.083,
+      -0.055,
+      0.216
+     ],
+     "increment Sonnet 5.5": [
+      -0.01,
+      -0.105,
+      0.079
+     ],
+     "control increment Sonnet 5.5": [
+      0.124,
+      0.012,
+      0.231
+     ],
+     "own minus base Haiku 5.5": [
+      0.011,
+      -0.134,
+      0.146
+     ],
+     "increment Haiku 5.5": [
+      -0.042,
+      -0.123,
+      0.038
+     ],
+     "control increment Haiku 5.5": [
+      0.022,
+      -0.038,
+      0.084
+     ],
+     "control own Opus 4.5": [
+      -0.049,
+      -0.091,
+      -0.012
+     ],
+     "control own Opus 5.5": [
+      0.294,
+      0.197,
+      0.394
+     ],
+     "control own Sonnet 5.5": [
+      0.103,
+      0.02,
+      0.184
+     ],
+     "control own Haiku 5.5": [
+      0.005,
+      -0.036,
+      0.048
+     ]
+    },
+    "2026": {
+     "describe Opus 4.5": [
+      -0.04,
+      -0.188,
+      0.106
+     ],
+     "describe Opus 5.5": [
+      -0.05,
+      -0.197,
+      0.101
+     ],
+     "describe Sonnet 5.5": [
+      0.097,
+      -0.046,
+      0.237
+     ],
+     "describe Haiku 5.5": [
+      -0.075,
+      -0.209,
+      0.057
+     ],
+     "describe+expect Opus 4.5": [
+      -0.032,
+      -0.18,
+      0.114
+     ],
+     "describe+expect Opus 5.5": [
+      -0.056,
+      -0.205,
+      0.099
+     ],
+     "describe+expect Sonnet 5.5": [
+      0.094,
+      -0.045,
+      0.23
+     ],
+     "describe+expect Haiku 5.5": [
+      -0.149,
+      -0.281,
+      -0.011
+     ],
+     "base+describe Opus 5.5": [
+      -0.025,
+      -0.169,
+      0.118
+     ],
+     "base+describe Sonnet 5.5": [
+      0.107,
+      -0.049,
+      0.259
+     ],
+     "base+describe Haiku 5.5": [
+      -0.106,
+      -0.24,
+      0.029
+     ],
+     "base+expect Opus 5.5": [
+      -0.056,
+      -0.203,
+      0.093
+     ],
+     "base+expect Sonnet 5.5": [
+      -0.09,
+      -0.235,
+      0.058
+     ],
+     "base+expect Haiku 5.5": [
+      -0.053,
+      -0.198,
+      0.095
+     ],
+     "own minus base Opus 5.5": [
+      -0.01,
+      -0.188,
+      0.172
+     ],
+     "increment Opus 5.5": [
+      0.015,
+      -0.11,
+      0.139
+     ],
+     "control increment Opus 5.5": [
+      -0.015,
+      -0.05,
+      0.02
+     ],
+     "own minus base Sonnet 5.5": [
+      0.137,
+      -0.032,
+      0.312
+     ],
+     "increment Sonnet 5.5": [
+      0.148,
+      0.027,
+      0.27
+     ],
+     "control increment Sonnet 5.5": [
+      -0.05,
+      -0.091,
+      -0.013
+     ],
+     "own minus base Haiku 5.5": [
+      -0.035,
+      -0.204,
+      0.13
+     ],
+     "increment Haiku 5.5": [
+      -0.066,
+      -0.17,
+      0.036
+     ],
+     "control increment Haiku 5.5": [
+      -0.013,
+      -0.068,
+      0.043
+     ],
+     "control own Opus 4.5": [
+      0.008,
+      -0.029,
+      0.048
+     ],
+     "control own Opus 5.5": [
+      -0.006,
+      -0.045,
+      0.031
+     ],
+     "control own Sonnet 5.5": [
+      -0.003,
+      -0.045,
+      0.04
+     ],
+     "control own Haiku 5.5": [
+      -0.074,
+      -0.121,
+      -0.029
+     ]
+    }
+   }
+  }
+ },
+ "walk-forward": {
+  "ridge": {
+   "2025 (June, September)": {
+    "describe Opus 4.5": [
+     -0.193,
+     -0.327,
+     -0.055
+    ],
+    "describe Opus 5.5": [
+     -0.17,
+     -0.313,
+     -0.027
+    ],
+    "describe Sonnet 5.5": [
+     -0.186,
+     -0.323,
+     -0.047
+    ],
+    "describe Haiku 5.5": [
+     -0.201,
+     -0.338,
+     -0.059
+    ],
+    "describe+expect Opus 4.5": [
+     -0.189,
+     -0.325,
+     -0.049
+    ],
+    "describe+expect Opus 5.5": [
+     0.319,
+     0.194,
+     0.436
+    ],
+    "describe+expect Sonnet 5.5": [
+     -0.009,
+     -0.156,
+     0.137
+    ],
+    "describe+expect Haiku 5.5": [
+     -0.171,
+     -0.31,
+     -0.031
+    ],
+    "base+describe Opus 5.5": [
+     -0.185,
+     -0.323,
+     -0.045
+    ],
+    "base+describe Sonnet 5.5": [
+     -0.197,
+     -0.332,
+     -0.06
+    ],
+    "base+describe Haiku 5.5": [
+     -0.202,
+     -0.336,
+     -0.061
+    ],
+    "base+expect Opus 5.5": [
+     0.305,
+     0.186,
+     0.419
+    ],
+    "base+expect Sonnet 5.5": [
+     -0.009,
+     -0.15,
+     0.128
+    ],
+    "base+expect Haiku 5.5": [
+     -0.17,
+     -0.307,
+     -0.033
+    ],
+    "own minus base Opus 5.5": [
+     0.023,
+     -0.038,
+     0.085
+    ],
+    "increment Opus 5.5": [
+     0.008,
+     -0.029,
+     0.045
+    ],
+    "control increment Opus 5.5": [
+     0.498,
+     0.355,
+     0.641
+    ],
+    "own minus base Sonnet 5.5": [
+     0.007,
+     -0.046,
+     0.061
+    ],
+    "increment Sonnet 5.5": [
+     -0.004,
+     -0.038,
+     0.03
+    ],
+    "control increment Sonnet 5.5": [
+     0.184,
+     0.054,
+     0.319
+    ],
+    "own minus base Haiku 5.5": [
+     -0.008,
+     -0.05,
+     0.034
+    ],
+    "increment Haiku 5.5": [
+     -0.008,
+     -0.04,
+     0.023
+    ],
+    "control increment Haiku 5.5": [
+     0.023,
+     -0.015,
+     0.06
+    ],
+    "control own Opus 4.5": [
+     0.005,
+     -0.023,
+     0.03
+    ],
+    "control own Opus 5.5": [
+     0.489,
+     0.341,
+     0.637
+    ],
+    "control own Sonnet 5.5": [
+     0.177,
+     0.05,
+     0.313
+    ],
+    "control own Haiku 5.5": [
+     0.029,
+     -0.0,
+     0.059
+    ]
+   },
+   "2026": {
+    "describe Opus 4.5": [
+     0.022,
+     -0.13,
+     0.17
+    ],
+    "describe Opus 5.5": [
+     -0.129,
+     -0.281,
+     0.026
+    ],
+    "describe Sonnet 5.5": [
+     -0.13,
+     -0.289,
+     0.031
+    ],
+    "describe Haiku 5.5": [
+     -0.004,
+     -0.158,
+     0.148
+    ],
+    "describe+expect Opus 4.5": [
+     0.012,
+     -0.142,
+     0.163
+    ],
+    "describe+expect Opus 5.5": [
+     -0.1,
+     -0.25,
+     0.056
+    ],
+    "describe+expect Sonnet 5.5": [
+     -0.147,
+     -0.301,
+     0.011
+    ],
+    "describe+expect Haiku 5.5": [
+     0.039,
+     -0.113,
+     0.187
+    ],
+    "base+describe Opus 5.5": [
+     -0.084,
+     -0.243,
+     0.073
+    ],
+    "base+describe Sonnet 5.5": [
+     -0.07,
+     -0.227,
+     0.085
+    ],
+    "base+describe Haiku 5.5": [
+     0.03,
+     -0.124,
+     0.18
+    ],
+    "base+expect Opus 5.5": [
+     -0.045,
+     -0.196,
+     0.106
+    ],
+    "base+expect Sonnet 5.5": [
+     -0.062,
+     -0.205,
+     0.084
+    ],
+    "base+expect Haiku 5.5": [
+     0.07,
+     -0.086,
+     0.221
+    ],
+    "own minus base Opus 5.5": [
+     -0.151,
+     -0.269,
+     -0.034
+    ],
+    "increment Opus 5.5": [
+     -0.106,
+     -0.193,
+     -0.024
+    ],
+    "control increment Opus 5.5": [
+     -0.067,
+     -0.234,
+     0.102
+    ],
+    "own minus base Sonnet 5.5": [
+     -0.152,
+     -0.296,
+     -0.015
+    ],
+    "increment Sonnet 5.5": [
+     -0.091,
+     -0.174,
+     -0.012
+    ],
+    "control increment Sonnet 5.5": [
+     -0.084,
+     -0.238,
+     0.075
+    ],
+    "own minus base Haiku 5.5": [
+     -0.025,
+     -0.137,
+     0.087
+    ],
+    "increment Haiku 5.5": [
+     0.008,
+     -0.049,
+     0.067
+    ],
+    "control increment Haiku 5.5": [
+     0.048,
+     -0.034,
+     0.136
+    ],
+    "control own Opus 4.5": [
+     -0.01,
+     -0.034,
+     0.012
+    ],
+    "control own Opus 5.5": [
+     0.029,
+     -0.117,
+     0.174
+    ],
+    "control own Sonnet 5.5": [
+     -0.017,
+     -0.118,
+     0.086
+    ],
+    "control own Haiku 5.5": [
+     0.043,
+     -0.035,
+     0.125
+    ]
+   }
+  },
+  "forest": {
+   "2025 (June, September)": {
+    "describe Opus 4.5": [
+     -0.146,
+     -0.276,
+     -0.014
+    ],
+    "describe Opus 5.5": [
+     -0.187,
+     -0.319,
+     -0.051
+    ],
+    "describe Sonnet 5.5": [
+     -0.165,
+     -0.296,
+     -0.032
+    ],
+    "describe Haiku 5.5": [
+     -0.154,
+     -0.286,
+     -0.018
+    ],
+    "describe+expect Opus 4.5": [
+     -0.151,
+     -0.286,
+     -0.014
+    ],
+    "describe+expect Opus 5.5": [
+     0.135,
+     -0.001,
+     0.268
+    ],
+    "describe+expect Sonnet 5.5": [
+     -0.048,
+     -0.184,
+     0.087
+    ],
+    "describe+expect Haiku 5.5": [
+     -0.147,
+     -0.282,
+     -0.011
+    ],
+    "base+describe Opus 5.5": [
+     -0.168,
+     -0.298,
+     -0.037
+    ],
+    "base+describe Sonnet 5.5": [
+     -0.158,
+     -0.288,
+     -0.025
+    ],
+    "base+describe Haiku 5.5": [
+     -0.143,
+     -0.27,
+     -0.013
+    ],
+    "base+expect Opus 5.5": [
+     0.162,
+     0.035,
+     0.284
+    ],
+    "base+expect Sonnet 5.5": [
+     -0.043,
+     -0.175,
+     0.085
+    ],
+    "base+expect Haiku 5.5": [
+     -0.13,
+     -0.259,
+     0.002
+    ],
+    "own minus base Opus 5.5": [
+     -0.041,
+     -0.149,
+     0.067
+    ],
+    "increment Opus 5.5": [
+     -0.022,
+     -0.085,
+     0.041
+    ],
+    "control increment Opus 5.5": [
+     0.308,
+     0.189,
+     0.427
+    ],
+    "own minus base Sonnet 5.5": [
+     -0.019,
+     -0.111,
+     0.072
+    ],
+    "increment Sonnet 5.5": [
+     -0.011,
+     -0.077,
+     0.055
+    ],
+    "control increment Sonnet 5.5": [
+     0.103,
+     -0.01,
+     0.218
+    ],
+    "own minus base Haiku 5.5": [
+     -0.008,
+     -0.12,
+     0.105
+    ],
+    "increment Haiku 5.5": [
+     0.003,
+     -0.056,
+     0.062
+    ],
+    "control increment Haiku 5.5": [
+     0.016,
+     -0.039,
+     0.071
+    ],
+    "control own Opus 4.5": [
+     -0.005,
+     -0.054,
+     0.044
+    ],
+    "control own Opus 5.5": [
+     0.322,
+     0.228,
+     0.416
+    ],
+    "control own Sonnet 5.5": [
+     0.118,
+     0.026,
+     0.209
+    ],
+    "control own Haiku 5.5": [
+     0.007,
+     -0.028,
+     0.041
+    ]
+   },
+   "2026": {
+    "describe Opus 4.5": [
+     -0.078,
+     -0.226,
+     0.075
+    ],
+    "describe Opus 5.5": [
+     -0.113,
+     -0.261,
+     0.043
+    ],
+    "describe Sonnet 5.5": [
+     -0.107,
+     -0.263,
+     0.058
+    ],
+    "describe Haiku 5.5": [
+     -0.047,
+     -0.192,
+     0.099
+    ],
+    "describe+expect Opus 4.5": [
+     -0.076,
+     -0.225,
+     0.076
+    ],
+    "describe+expect Opus 5.5": [
+     -0.136,
+     -0.274,
+     0.014
+    ],
+    "describe+expect Sonnet 5.5": [
+     -0.138,
+     -0.292,
+     0.026
+    ],
+    "describe+expect Haiku 5.5": [
+     -0.038,
+     -0.184,
+     0.106
+    ],
+    "base+describe Opus 5.5": [
+     -0.099,
+     -0.245,
+     0.055
+    ],
+    "base+describe Sonnet 5.5": [
+     -0.117,
+     -0.266,
+     0.037
+    ],
+    "base+describe Haiku 5.5": [
+     -0.053,
+     -0.209,
+     0.103
+    ],
+    "base+expect Opus 5.5": [
+     -0.117,
+     -0.252,
+     0.025
+    ],
+    "base+expect Sonnet 5.5": [
+     -0.159,
+     -0.292,
+     -0.019
+    ],
+    "base+expect Haiku 5.5": [
+     -0.03,
+     -0.183,
+     0.129
+    ],
+    "own minus base Opus 5.5": [
+     -0.035,
+     -0.19,
+     0.119
+    ],
+    "increment Opus 5.5": [
+     -0.021,
+     -0.123,
+     0.082
+    ],
+    "control increment Opus 5.5": [
+     -0.04,
+     -0.179,
+     0.094
+    ],
+    "own minus base Sonnet 5.5": [
+     -0.029,
+     -0.187,
+     0.127
+    ],
+    "increment Sonnet 5.5": [
+     -0.039,
+     -0.141,
+     0.06
+    ],
+    "control increment Sonnet 5.5": [
+     -0.081,
+     -0.204,
+     0.038
+    ],
+    "own minus base Haiku 5.5": [
+     0.031,
+     -0.119,
+     0.178
+    ],
+    "increment Haiku 5.5": [
+     0.025,
+     -0.063,
+     0.113
+    ],
+    "control increment Haiku 5.5": [
+     0.048,
+     -0.04,
+     0.132
+    ],
+    "control own Opus 4.5": [
+     0.001,
+     -0.05,
+     0.05
+    ],
+    "control own Opus 5.5": [
+     -0.022,
+     -0.135,
+     0.089
+    ],
+    "control own Sonnet 5.5": [
+     -0.032,
+     -0.123,
+     0.062
+    ],
+    "control own Haiku 5.5": [
+     0.009,
+     -0.056,
+     0.076
+    ]
+   }
+  },
+  "boosting": {
+   "2025 (June, September)": {
+    "describe Opus 4.5": [
+     -0.116,
+     -0.245,
+     0.018
+    ],
+    "describe Opus 5.5": [
+     -0.149,
+     -0.286,
+     -0.006
+    ],
+    "describe Sonnet 5.5": [
+     -0.128,
+     -0.25,
+     -0.001
+    ],
+    "describe Haiku 5.5": [
+     -0.172,
+     -0.307,
+     -0.04
+    ],
+    "describe+expect Opus 4.5": [
+     -0.127,
+     -0.278,
+     0.027
+    ],
+    "describe+expect Opus 5.5": [
+     0.203,
+     0.062,
+     0.338
+    ],
+    "describe+expect Sonnet 5.5": [
+     0.012,
+     -0.132,
+     0.16
+    ],
+    "describe+expect Haiku 5.5": [
+     -0.162,
+     -0.296,
+     -0.029
+    ],
+    "base+describe Opus 5.5": [
+     -0.135,
+     -0.26,
+     -0.002
+    ],
+    "base+describe Sonnet 5.5": [
+     -0.107,
+     -0.227,
+     0.016
+    ],
+    "base+describe Haiku 5.5": [
+     -0.139,
+     -0.264,
+     -0.009
+    ],
+    "base+expect Opus 5.5": [
+     0.191,
+     0.06,
+     0.317
+    ],
+    "base+expect Sonnet 5.5": [
+     -0.006,
+     -0.145,
+     0.133
+    ],
+    "base+expect Haiku 5.5": [
+     -0.074,
+     -0.203,
+     0.058
+    ],
+    "own minus base Opus 5.5": [
+     -0.033,
+     -0.174,
+     0.108
+    ],
+    "increment Opus 5.5": [
+     -0.019,
+     -0.107,
+     0.064
+    ],
+    "control increment Opus 5.5": [
+     0.307,
+     0.182,
+     0.429
+    ],
+    "own minus base Sonnet 5.5": [
+     -0.012,
+     -0.148,
+     0.117
+    ],
+    "increment Sonnet 5.5": [
+     0.009,
+     -0.079,
+     0.089
+    ],
+    "control increment Sonnet 5.5": [
+     0.11,
+     -0.007,
+     0.231
+    ],
+    "own minus base Haiku 5.5": [
+     -0.056,
+     -0.219,
+     0.1
+    ],
+    "increment Haiku 5.5": [
+     -0.023,
+     -0.123,
+     0.074
+    ],
+    "control increment Haiku 5.5": [
+     0.042,
+     -0.023,
+     0.11
+    ],
+    "control own Opus 4.5": [
+     -0.011,
+     -0.097,
+     0.074
+    ],
+    "control own Opus 5.5": [
+     0.352,
+     0.239,
+     0.462
+    ],
+    "control own Sonnet 5.5": [
+     0.14,
+     0.031,
+     0.251
+    ],
+    "control own Haiku 5.5": [
+     0.01,
+     -0.043,
+     0.065
+    ]
+   },
+   "2026": {
+    "describe Opus 4.5": [
+     -0.061,
+     -0.213,
+     0.087
+    ],
+    "describe Opus 5.5": [
+     -0.119,
+     -0.268,
+     0.033
+    ],
+    "describe Sonnet 5.5": [
+     -0.079,
+     -0.232,
+     0.069
+    ],
+    "describe Haiku 5.5": [
+     -0.055,
+     -0.197,
+     0.084
+    ],
+    "describe+expect Opus 4.5": [
+     -0.142,
+     -0.278,
+     -0.003
+    ],
+    "describe+expect Opus 5.5": [
+     -0.103,
+     -0.246,
+     0.043
+    ],
+    "describe+expect Sonnet 5.5": [
+     -0.145,
+     -0.298,
+     0.015
+    ],
+    "describe+expect Haiku 5.5": [
+     -0.026,
+     -0.163,
+     0.108
+    ],
+    "base+describe Opus 5.5": [
+     -0.131,
+     -0.265,
+     0.015
+    ],
+    "base+describe Sonnet 5.5": [
+     -0.098,
+     -0.249,
+     0.057
+    ],
+    "base+describe Haiku 5.5": [
+     -0.102,
+     -0.243,
+     0.035
+    ],
+    "base+expect Opus 5.5": [
+     -0.102,
+     -0.242,
+     0.041
+    ],
+    "base+expect Sonnet 5.5": [
+     -0.105,
+     -0.251,
+     0.04
+    ],
+    "base+expect Haiku 5.5": [
+     -0.054,
+     -0.199,
+     0.087
+    ],
+    "own minus base Opus 5.5": [
+     -0.057,
+     -0.255,
+     0.139
+    ],
+    "increment Opus 5.5": [
+     -0.07,
+     -0.225,
+     0.078
+    ],
+    "control increment Opus 5.5": [
+     -0.041,
+     -0.208,
+     0.127
+    ],
+    "own minus base Sonnet 5.5": [
+     -0.018,
+     -0.177,
+     0.145
+    ],
+    "increment Sonnet 5.5": [
+     -0.036,
+     -0.172,
+     0.096
+    ],
+    "control increment Sonnet 5.5": [
+     -0.044,
+     -0.17,
+     0.077
+    ],
+    "own minus base Haiku 5.5": [
+     0.006,
+     -0.17,
+     0.178
+    ],
+    "increment Haiku 5.5": [
+     -0.041,
+     -0.15,
+     0.065
+    ],
+    "control increment Haiku 5.5": [
+     0.007,
+     -0.089,
+     0.097
+    ],
+    "control own Opus 4.5": [
+     -0.081,
+     -0.155,
+     -0.013
+    ],
+    "control own Opus 5.5": [
+     0.016,
+     -0.114,
+     0.143
+    ],
+    "control own Sonnet 5.5": [
+     -0.066,
+     -0.182,
+     0.046
+    ],
+    "control own Haiku 5.5": [
+     0.029,
+     -0.05,
+     0.108
+    ]
+   }
+  }
+ }
+}

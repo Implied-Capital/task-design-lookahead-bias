@@ -1,0 +1,49 @@
+{
+ "task": "forecast_strict",
+ "model": "claude-opus-4-5",
+ "cik": "0001607678",
+ "ticker": "VKTX",
+ "cutoff": "2026-06-15",
+ "answer": {
+  "forecast_return_pct": 7.0,
+  "prob_up": 0.55
+ },
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 882,
+  "cache_read_input_tokens": 6092,
+  "output_tokens": 1064,
+  "output_tokens_details": {
+   "thinking_tokens": 1031
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 882,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 10,
+    "output_tokens": 1064,
+    "cache_read_input_tokens": 6092,
+    "cache_creation_input_tokens": 882,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 882
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "models_used": [
+  "claude-opus-4-5"
+ ]
+}

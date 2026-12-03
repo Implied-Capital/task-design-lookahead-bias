@@ -1,0 +1,49 @@
+{
+ "task": "assess",
+ "model": "claude-opus-4-5",
+ "cik": "0000033213",
+ "ticker": "EQT",
+ "cutoff": "2025-06-15",
+ "answer": {
+  "results_strength": 9,
+  "outlook_strength": 8
+ },
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 842,
+  "cache_read_input_tokens": 14948,
+  "output_tokens": 758,
+  "output_tokens_details": {
+   "thinking_tokens": 732
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 842,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 10,
+    "output_tokens": 758,
+    "cache_read_input_tokens": 14948,
+    "cache_creation_input_tokens": 842,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 842
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "models_used": [
+  "claude-opus-4-5"
+ ]
+}

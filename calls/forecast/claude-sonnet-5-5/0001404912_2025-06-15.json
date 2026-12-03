@@ -1,0 +1,49 @@
+{
+ "task": "forecast",
+ "model": "claude-sonnet-5-5",
+ "cik": "0001404912",
+ "ticker": "KKR",
+ "cutoff": "2025-06-15",
+ "answer": {
+  "forecast_return_pct": 2.5,
+  "prob_up": 0.58
+ },
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 995,
+  "cache_read_input_tokens": 37310,
+  "output_tokens": 29,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 995,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 29,
+    "cache_read_input_tokens": 37310,
+    "cache_creation_input_tokens": 995,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 995
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "models_used": [
+  "claude-sonnet-5-5"
+ ]
+}

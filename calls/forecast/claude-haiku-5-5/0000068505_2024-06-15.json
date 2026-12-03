@@ -1,0 +1,49 @@
+{
+ "task": "forecast",
+ "model": "claude-haiku-5-5",
+ "cik": "0000068505",
+ "ticker": "MSI",
+ "cutoff": "2024-06-15",
+ "answer": {
+  "forecast_return_pct": 1.5,
+  "prob_up": 0.56
+ },
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1018,
+  "cache_read_input_tokens": 16410,
+  "output_tokens": 259,
+  "output_tokens_details": {
+   "thinking_tokens": 230
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1018,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 259,
+    "cache_read_input_tokens": 16410,
+    "cache_creation_input_tokens": 1018,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1018
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "models_used": [
+  "claude-haiku-5-5"
+ ]
+}

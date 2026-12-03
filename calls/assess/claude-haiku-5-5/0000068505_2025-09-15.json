@@ -1,0 +1,49 @@
+{
+ "task": "assess",
+ "model": "claude-haiku-5-5",
+ "cik": "0000068505",
+ "ticker": "MSI",
+ "cutoff": "2025-09-15",
+ "answer": {
+  "results_strength": 8,
+  "outlook_strength": 8
+ },
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 1034,
+  "cache_read_input_tokens": 18592,
+  "output_tokens": 169,
+  "output_tokens_details": {
+   "thinking_tokens": 146
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 1034,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 169,
+    "cache_read_input_tokens": 18592,
+    "cache_creation_input_tokens": 1034,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1034
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "models_used": [
+  "claude-haiku-5-5"
+ ]
+}

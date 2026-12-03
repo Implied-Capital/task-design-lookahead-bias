@@ -1,0 +1,48 @@
+{
+ "task": "expect",
+ "model": "claude-haiku-5-5",
+ "cik": "0000876437",
+ "ticker": "MTG",
+ "cutoff": "2025-06-15",
+ "answer": {
+  "next_results_strength": 5
+ },
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 983,
+  "cache_read_input_tokens": 37310,
+  "output_tokens": 14,
+  "output_tokens_details": {
+   "thinking_tokens": 0
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 983,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 14,
+    "cache_read_input_tokens": 37310,
+    "cache_creation_input_tokens": 983,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 983
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "models_used": [
+  "claude-haiku-5-5"
+ ]
+}

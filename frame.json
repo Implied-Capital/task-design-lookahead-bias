@@ -1,0 +1,6565 @@
+[
+{
+"cik": "0000001800",
+"ticker": "ABT",
+"names": [
+"ABBOTT LABORATORIES"
+]
+},
+{
+"cik": "0000002488",
+"ticker": "AMD",
+"names": [
+"ADVANCED MICRO DEVICES INC",
+"ADVANCED MICRO DEVICES"
+]
+},
+{
+"cik": "0000002969",
+"ticker": "APD",
+"names": [
+"AIR PRODUCTS AND CHEMICALS INC",
+"AIR PRODUCTS AND CHEMICALS"
+]
+},
+{
+"cik": "0000003570",
+"ticker": "LNG",
+"names": [
+"CHENIERE ENERGY INC",
+"CHENIERE ENERGY"
+]
+},
+{
+"cik": "0000004127",
+"ticker": "SWKS",
+"names": [
+"SKYWORKS SOLUTIONS INC",
+"SKYWORKS SOLUTIONS"
+]
+},
+{
+"cik": "0000004281",
+"ticker": "HWM",
+"names": [
+"HOWMET AEROSPACE INC",
+"HOWMET AEROSPACE"
+]
+},
+{
+"cik": "0000004457",
+"ticker": "UHAL",
+"names": [
+"U HAUL HOLDING"
+]
+},
+{
+"cik": "0000004904",
+"ticker": "AEP",
+"names": [
+"AMERICAN ELECTRIC POWER INC"
+]
+},
+{
+"cik": "0000004962",
+"ticker": "AXP",
+"names": [
+"AMERICAN EXPRESS"
+]
+},
+{
+"cik": "0000004977",
+"ticker": "AFL",
+"names": [
+"AFLAC INC",
+"AFLAC"
+]
+},
+{
+"cik": "0000005272",
+"ticker": "AIG",
+"names": [
+"AMERICAN INTERNATIONAL GROUP INC",
+"AMERICAN INTERNATIONAL GROUP"
+]
+},
+{
+"cik": "0000005513",
+"ticker": "UNM",
+"names": [
+"UNUM GROUP",
+"UNUM"
+]
+},
+{
+"cik": "0000006201",
+"ticker": "AAL",
+"names": [
+"AMERICAN AIRLINES GROUP INC",
+"AMERICAN AIRLINES GROUP"
+]
+},
+{
+"cik": "0000006281",
+"ticker": "ADI",
+"names": [
+"ANALOG DEVICES INC",
+"ANALOG DEVICES"
+]
+},
+{
+"cik": "0000006951",
+"ticker": "AMAT",
+"names": [
+"APPLIED MATERIAL INC"
+]
+},
+{
+"cik": "0000007084",
+"ticker": "ADM",
+"names": [
+"ARCHER DANIELS MIDLAND"
+]
+},
+{
+"cik": "0000007431",
+"ticker": "AWI",
+"names": [
+"ARMSTRONG WORLD INDUSTRIES INC.",
+"ARMSTRONG WORLD INDUSTRIES INC",
+"ARMSTRONG WORLD INDUSTRIES"
+]
+},
+{
+"cik": "0000007536",
+"ticker": "ARW",
+"names": [
+"ARROW ELECTRONICS INC",
+"ARROW ELECTRONICS"
+]
+},
+{
+"cik": "0000008670",
+"ticker": "ADP",
+"names": [
+"AUTOMATIC DATA PROCESSING INC"
+]
+},
+{
+"cik": "0000008818",
+"ticker": "AVY",
+"names": [
+"AVERY DENNISON CORP"
+]
+},
+{
+"cik": "0000008858",
+"ticker": "AVT",
+"names": [
+"AVNET INC",
+"AVNET"
+]
+},
+{
+"cik": "0000009389",
+"ticker": "BALL",
+"names": [
+"BALL CORP"
+]
+},
+{
+"cik": "0000010456",
+"ticker": "BAX",
+"names": [
+"BAXTER INTERNATIONAL INC",
+"BAXTER INTERNATIONAL"
+]
+},
+{
+"cik": "0000010795",
+"ticker": "BDX",
+"names": [
+"BECTON DICKINSON"
+]
+},
+{
+"cik": "0000011544",
+"ticker": "WRB",
+"names": [
+"WR BERKLEY CORP",
+"WR BERKLEY"
+]
+},
+{
+"cik": "0000012208",
+"ticker": "BIO",
+"names": [
+"BIO-RAD LABORATORIES INC. CL A",
+"BIO RAD LABORATORIES INC CLASS A",
+"BIO RAD LABORATORIES CLASS A"
+]
+},
+{
+"cik": "0000012659",
+"ticker": "HRB",
+"names": [
+"H&R BLOCK INC"
+]
+},
+{
+"cik": "0000012927",
+"ticker": "BA",
+"names": [
+"BOEING"
+]
+},
+{
+"cik": "0000014272",
+"ticker": "BMY",
+"names": [
+"BRISTOL MYERS SQUIBB"
+]
+},
+{
+"cik": "0000014930",
+"ticker": "BC",
+"names": [
+"BRUNSWICK CORP"
+]
+},
+{
+"cik": "0000015615",
+"ticker": "MTZ",
+"names": [
+"MASTEC INC"
+]
+},
+{
+"cik": "0000016058",
+"ticker": "CACI",
+"names": [
+"CACI INTERNATIONAL INC CLASS A"
+]
+},
+{
+"cik": "0000016732",
+"ticker": "CPB",
+"names": [
+"CAMPBELL SOUP"
+]
+},
+{
+"cik": "0000016918",
+"ticker": "STZ",
+"names": [
+"CONSTELLATION BRANDS INC CLASS A",
+"CONSTELLATION BRANDS CLASS A"
+]
+},
+{
+"cik": "0000018230",
+"ticker": "CAT",
+"names": [
+"CATERPILLAR INC"
+]
+},
+{
+"cik": "0000019584",
+"ticker": "CHE",
+"names": [
+"CHEMED CORP",
+"CHEMED"
+]
+},
+{
+"cik": "0000019617",
+"ticker": "JPM",
+"names": [
+"JPMORGAN CHASE & CO"
+]
+},
+{
+"cik": "0000020212",
+"ticker": "CHDN",
+"names": [
+"CHURCHILL DOWNS INC",
+"CHURCHILL DOWNS"
+]
+},
+{
+"cik": "0000020286",
+"ticker": "CINF",
+"names": [
+"CINCINNATI FINANCIAL CORP",
+"CINCINNATI FINANCIAL"
+]
+},
+{
+"cik": "0000021076",
+"ticker": "CLX",
+"names": [
+"CLOROX"
+]
+},
+{
+"cik": "0000021175",
+"ticker": "CNA",
+"names": [
+"CNA FINANCIAL CORP"
+]
+},
+{
+"cik": "0000021344",
+"ticker": "KO",
+"names": [
+"COCA-COLA"
+]
+},
+{
+"cik": "0000021665",
+"ticker": "CL",
+"names": [
+"COLGATE-PALMOLIVE"
+]
+},
+{
+"cik": "0000022356",
+"ticker": "CBSH",
+"names": [
+"COMMERCE BANCSHARES INC",
+"COMMERCE BANCSHARES"
+]
+},
+{
+"cik": "0000023217",
+"ticker": "CAG",
+"names": [
+"CONAGRA FOODS INC",
+"CONAGRA BRANDS INC",
+"CONAGRA BRANDS"
+]
+},
+{
+"cik": "0000024545",
+"ticker": "TAP",
+"names": [
+"MOLSON COORS BREWING CLASS B"
+]
+},
+{
+"cik": "0000024741",
+"ticker": "GLW",
+"names": [
+"CORNING INC",
+"CORNING"
+]
+},
+{
+"cik": "0000025232",
+"ticker": "CUZ",
+"names": [
+"COUSINS PROPERTIES REIT INC"
+]
+},
+{
+"cik": "0000026172",
+"ticker": "CMI",
+"names": [
+"CUMMINS INC"
+]
+},
+{
+"cik": "0000027419",
+"ticker": "TGT",
+"names": [
+"TARGET CORP"
+]
+},
+{
+"cik": "0000027904",
+"ticker": "DAL",
+"names": [
+"DELTA AIR LINES INC",
+"DELTA AIR LINES"
+]
+},
+{
+"cik": "0000028917",
+"ticker": "DDS",
+"names": [
+"DILLARDS INC CLASS A",
+"DILLARDS CLASS A"
+]
+},
+{
+"cik": "0000029534",
+"ticker": "DG",
+"names": [
+"DOLLAR GENERAL CORP"
+]
+},
+{
+"cik": "0000029644",
+"ticker": "DCI",
+"names": [
+"DONALDSON INC",
+"DONALDSON"
+]
+},
+{
+"cik": "0000029905",
+"ticker": "DOV",
+"names": [
+"DOVER CORP",
+"DOVER"
+]
+},
+{
+"cik": "0000029989",
+"ticker": "OMC",
+"names": [
+"OMNICOM GROUP INC"
+]
+},
+{
+"cik": "0000030625",
+"ticker": "FLS",
+"names": [
+"FLOWSERVE CORP",
+"FLOWSERVE"
+]
+},
+{
+"cik": "0000031462",
+"ticker": "ECL",
+"names": [
+"ECOLAB INC",
+"ECOLAB"
+]
+},
+{
+"cik": "0000031791",
+"ticker": "RVTY",
+"names": [
+"REVVITY INC",
+"REVVITY"
+]
+},
+{
+"cik": "0000032604",
+"ticker": "EMR",
+"names": [
+"EMERSON ELECTRIC"
+]
+},
+{
+"cik": "0000033185",
+"ticker": "EFX",
+"names": [
+"EQUIFAX INC",
+"EQUIFAX"
+]
+},
+{
+"cik": "0000033213",
+"ticker": "EQT",
+"names": [
+"EQT CORP",
+"EQT"
+]
+},
+{
+"cik": "0000034903",
+"ticker": "FRT",
+"names": [
+"FEDERAL REALTY INVESTMENT TRUST RE"
+]
+},
+{
+"cik": "0000035527",
+"ticker": "FITB",
+"names": [
+"FIFTH THIRD BANCORP"
+]
+},
+{
+"cik": "0000036104",
+"ticker": "USB",
+"names": [
+"US BANCORP"
+]
+},
+{
+"cik": "0000036270",
+"ticker": "MTB",
+"names": [
+"M&T BANK CORP",
+"M&T BANK"
+]
+},
+{
+"cik": "0000036377",
+"ticker": "FHB",
+"names": [
+"FIRST HAWAIIAN INC",
+"FIRST HAWAIIAN"
+]
+},
+{
+"cik": "0000036966",
+"ticker": "FHN",
+"names": [
+"FIRST HORIZON NATIONAL CORP.",
+"FIRST HORIZON NATIONAL CORP",
+"FIRST HORIZON CORP",
+"FIRST HORIZON"
+]
+},
+{
+"cik": "0000037808",
+"ticker": "FNB",
+"names": [
+"FNB CORP"
+]
+},
+{
+"cik": "0000037996",
+"ticker": "F",
+"names": [
+"FORD MOTOR CO"
+]
+},
+{
+"cik": "0000038777",
+"ticker": "BEN",
+"names": [
+"FRANKLIN RESOURCES INC",
+"FRANKLIN TEMPLETON"
+]
+},
+{
+"cik": "0000039263",
+"ticker": "CFR",
+"names": [
+"CULLEN/FROST BANKERS INC.",
+"CULLEN FROST BANKERS INC",
+"CULLEN FROST BANKERS"
+]
+},
+{
+"cik": "0000040533",
+"ticker": "GD",
+"names": [
+"GENERAL DYNAMICS CORP"
+]
+},
+{
+"cik": "0000040545",
+"ticker": "GE",
+"names": [
+"GE AEROSPACE"
+]
+},
+{
+"cik": "0000040704",
+"ticker": "GIS",
+"names": [
+"GENERAL MILLS INC"
+]
+},
+{
+"cik": "0000040729",
+"ticker": "ALLY",
+"names": [
+"ALLY FINANCIAL INC"
+]
+},
+{
+"cik": "0000040987",
+"ticker": "GPC",
+"names": [
+"GENUINE PARTS"
+]
+},
+{
+"cik": "0000042888",
+"ticker": "GGG",
+"names": [
+"GRACO INC.",
+"GRACO INC",
+"GRACO"
+]
+},
+{
+"cik": "0000045012",
+"ticker": "HAL",
+"names": [
+"HALLIBURTON"
+]
+},
+{
+"cik": "0000046080",
+"ticker": "HAS",
+"names": [
+"HASBRO INC",
+"HASBRO"
+]
+},
+{
+"cik": "0000046619",
+"ticker": "HEI",
+"names": [
+"HEICO CORP.",
+"HEICO CORP",
+"HEICO"
+]
+},
+{
+"cik": "0000047111",
+"ticker": "HSY",
+"names": [
+"HERSHEY FOODS"
+]
+},
+{
+"cik": "0000047217",
+"ticker": "HPQ",
+"names": [
+"HP INC"
+]
+},
+{
+"cik": "0000048465",
+"ticker": "HRL",
+"names": [
+"HORMEL FOODS CORP"
+]
+},
+{
+"cik": "0000048898",
+"ticker": "HUBB",
+"names": [
+"HUBBELL INC"
+]
+},
+{
+"cik": "0000049071",
+"ticker": "HUM",
+"names": [
+"HUMANA INC",
+"HUMANA"
+]
+},
+{
+"cik": "0000049196",
+"ticker": "HBAN",
+"names": [
+"HUNTINGTON BANCSHARES INC"
+]
+},
+{
+"cik": "0000049600",
+"ticker": "EGP",
+"names": [
+"EASTGROUP PROPERTIES REIT INC",
+"EASTGROUP PROPERTIES REIT"
+]
+},
+{
+"cik": "0000049826",
+"ticker": "ITW",
+"names": [
+"ILLINOIS TOOL INC"
+]
+},
+{
+"cik": "0000050863",
+"ticker": "INTC",
+"names": [
+"INTEL CORPORATION CORP",
+"INTEL CORPORATION",
+"INTEL CORP"
+]
+},
+{
+"cik": "0000051143",
+"ticker": "IBM",
+"names": [
+"INTERNATIONAL BUSINESS MACHINES CO",
+"INTERNATIONAL BUSINESS MACHINES"
+]
+},
+{
+"cik": "0000051253",
+"ticker": "IFF",
+"names": [
+"INTERNATIONAL FLAVORS & FRAGRANCES"
+]
+},
+{
+"cik": "0000051434",
+"ticker": "IP",
+"names": [
+"INTERNATIONAL PAPER"
+]
+},
+{
+"cik": "0000052827",
+"ticker": "RYN",
+"names": [
+"RAYONIER REIT INC",
+"RAYONIER REIT"
+]
+},
+{
+"cik": "0000052988",
+"ticker": "J",
+"names": [
+"JACOBS ENGINEERING GROUP INC",
+"JACOBS SOLUTIONS INC"
+]
+},
+{
+"cik": "0000055785",
+"ticker": "KMB",
+"names": [
+"KIMBERLY CLARK CORP",
+"KIMBERLY CLARK"
+]
+},
+{
+"cik": "0000056047",
+"ticker": "KEX",
+"names": [
+"KIRBY CORP.",
+"KIRBY CORP"
+]
+},
+{
+"cik": "0000056873",
+"ticker": "KR",
+"names": [
+"KROGER"
+]
+},
+{
+"cik": "0000059478",
+"ticker": "LLY",
+"names": [
+"ELI LILLY"
+]
+},
+{
+"cik": "0000059527",
+"ticker": "LECO",
+"names": [
+"LINCOLN ELECTRIC HOLDINGS INC.",
+"LINCOLN ELECTRIC HOLDINGS INC",
+"LINCOLN ELECTRIC HOLDINGS"
+]
+},
+{
+"cik": "0000059558",
+"ticker": "LNC",
+"names": [
+"LINCOLN NATIONAL CORP"
+]
+},
+{
+"cik": "0000060086",
+"ticker": "L",
+"names": [
+"LOEWS CORP",
+"LOEWS"
+]
+},
+{
+"cik": "0000060519",
+"ticker": "LPX",
+"names": [
+"LOUISIANA PACIFIC CORP",
+"LOUISIANA PACIFIC"
+]
+},
+{
+"cik": "0000060667",
+"ticker": "LOW",
+"names": [
+"LOWES COMPANIES INC"
+]
+},
+{
+"cik": "0000062996",
+"ticker": "MAS",
+"names": [
+"MASCO CORP",
+"MASCO"
+]
+},
+{
+"cik": "0000063276",
+"ticker": "MAT",
+"names": [
+"MATTEL INC"
+]
+},
+{
+"cik": "0000063754",
+"ticker": "MKC",
+"names": [
+"MCCORMICK & CO NON-VOTING INC",
+"MCCORMICK & CO NON-VOTING"
+]
+},
+{
+"cik": "0000063908",
+"ticker": "MCD",
+"names": [
+"MCDONALDS CORP"
+]
+},
+{
+"cik": "0000064040",
+"ticker": "SPGI",
+"names": [
+"S&P GLOBAL INC",
+"S&P GLOBAL"
+]
+},
+{
+"cik": "0000064803",
+"ticker": "CVS",
+"names": [
+"CVS HEALTH CORP",
+"CVS HEALTH"
+]
+},
+{
+"cik": "0000065984",
+"ticker": "ETR",
+"names": [
+"ENTERGY CORP"
+]
+},
+{
+"cik": "0000066570",
+"ticker": "MSA",
+"names": [
+"MSA SAFETY INC"
+]
+},
+{
+"cik": "0000066740",
+"ticker": "MMM",
+"names": [
+"3M CO",
+"3M"
+]
+},
+{
+"cik": "0000067716",
+"ticker": "MDU",
+"names": [
+"MDU RESOURCES GROUP INC",
+"MDU RESOURCES GROUP"
+]
+},
+{
+"cik": "0000068505",
+"ticker": "MSI",
+"names": [
+"MOTOROLA SOLUTIONS INC"
+]
+},
+{
+"cik": "0000070145",
+"ticker": "NFG",
+"names": [
+"NATIONAL FUEL GAS"
+]
+},
+{
+"cik": "0000070318",
+"ticker": "THC",
+"names": [
+"TENET HEALTHCARE CORP"
+]
+},
+{
+"cik": "0000070858",
+"ticker": "BAC",
+"names": [
+"BANK OF AMERICA CORP",
+"BANK OF AMERICA"
+]
+},
+{
+"cik": "0000071691",
+"ticker": "NYT",
+"names": [
+"NEW YORK TIMES CLASS A"
+]
+},
+{
+"cik": "0000072331",
+"ticker": "NDSN",
+"names": [
+"NORDSON CORP.",
+"NORDSON CORP",
+"NORDSON"
+]
+},
+{
+"cik": "0000072741",
+"ticker": "ES",
+"names": [
+"EVERSOURCE ENERGY"
+]
+},
+{
+"cik": "0000072903",
+"ticker": "XEL",
+"names": [
+"XCEL ENERGY INC"
+]
+},
+{
+"cik": "0000072971",
+"ticker": "WFC",
+"names": [
+"WELLS FARGO"
+]
+},
+{
+"cik": "0000073124",
+"ticker": "NTRS",
+"names": [
+"NORTHERN TRUST CORP TRUST",
+"NORTHERN TRUST CORP",
+"NORTHERN TRUST"
+]
+},
+{
+"cik": "0000073309",
+"ticker": "NUE",
+"names": [
+"NUCOR CORP",
+"NUCOR"
+]
+},
+{
+"cik": "0000074208",
+"ticker": "UDR",
+"names": [
+"UDR INC.",
+"UDR REIT INC",
+"UDR REIT"
+]
+},
+{
+"cik": "0000074260",
+"ticker": "ORI",
+"names": [
+"OLD REPUBLIC INTERNATIONAL CORP",
+"OLD REPUBLIC INTERNATIONAL"
+]
+},
+{
+"cik": "0000074303",
+"ticker": "OLN",
+"names": [
+"OLIN CORP"
+]
+},
+{
+"cik": "0000075362",
+"ticker": "PCAR",
+"names": [
+"PACCAR INC"
+]
+},
+{
+"cik": "0000075677",
+"ticker": "PKG",
+"names": [
+"PACKAGING CORP OF AMERICA CORP",
+"PACKAGING CORP OF AMERICA"
+]
+},
+{
+"cik": "0000076334",
+"ticker": "PH",
+"names": [
+"PARKER-HANNIFIN CORP",
+"PARKER-HANNIFIN"
+]
+},
+{
+"cik": "0000077360",
+"ticker": "PNR",
+"names": [
+"PENTAIR"
+]
+},
+{
+"cik": "0000077476",
+"ticker": "PEP",
+"names": [
+"PEPSICO INC",
+"PEPSICO"
+]
+},
+{
+"cik": "0000078003",
+"ticker": "PFE",
+"names": [
+"PFIZER INC",
+"PFIZER"
+]
+},
+{
+"cik": "0000078128",
+"ticker": "WTRG",
+"names": [
+"ESSENTIAL UTILITIES INC"
+]
+},
+{
+"cik": "0000078239",
+"ticker": "PVH",
+"names": [
+"PVH CORP",
+"PVH"
+]
+},
+{
+"cik": "0000079282",
+"ticker": "BRO",
+"names": [
+"BROWN & BROWN INC"
+]
+},
+{
+"cik": "0000079879",
+"ticker": "PPG",
+"names": [
+"PPG INDUSTRIES INC",
+"PPG INDUSTRIES"
+]
+},
+{
+"cik": "0000080424",
+"ticker": "PG",
+"names": [
+"PROCTER & GAMBLE"
+]
+},
+{
+"cik": "0000080661",
+"ticker": "PGR",
+"names": [
+"PROGRESSIVE CORP",
+"PROGRESSIVE"
+]
+},
+{
+"cik": "0000082811",
+"ticker": "RRX",
+"names": [
+"REGAL REXNORD CORP",
+"REGAL REXNORD"
+]
+},
+{
+"cik": "0000084246",
+"ticker": "RLI",
+"names": [
+"RLI CORP"
+]
+},
+{
+"cik": "0000084839",
+"ticker": "ROL",
+"names": [
+"ROLLINS INC"
+]
+},
+{
+"cik": "0000085535",
+"ticker": "RGLD",
+"names": [
+"ROYAL GOLD INC.",
+"ROYAL GOLD INC",
+"ROYAL GOLD"
+]
+},
+{
+"cik": "0000085961",
+"ticker": "R",
+"names": [
+"RYDER SYSTEM INC",
+"RYDER SYSTEM"
+]
+},
+{
+"cik": "0000086312",
+"ticker": "TRV",
+"names": [
+"TRAVELERS COMPANIES INC",
+"TRAVELERS COMPANIES"
+]
+},
+{
+"cik": "0000088121",
+"ticker": "SEB",
+"names": [
+"SEABOARD CORP",
+"SEABOARD"
+]
+},
+{
+"cik": "0000089089",
+"ticker": "SCI",
+"names": [
+"SERVICE"
+]
+},
+{
+"cik": "0000089800",
+"ticker": "SHW",
+"names": [
+"SHERWIN WILLIAMS"
+]
+},
+{
+"cik": "0000091142",
+"ticker": "AOS",
+"names": [
+"A.O. SMITH CORP.",
+"A O SMITH CORP",
+"A O SMITH"
+]
+},
+{
+"cik": "0000091419",
+"ticker": "SJM",
+"names": [
+"JM SMUCKER"
+]
+},
+{
+"cik": "0000091440",
+"ticker": "SNA",
+"names": [
+"SNAP-ON INC.",
+"SNAP ON INC"
+]
+},
+{
+"cik": "0000091576",
+"ticker": "KEY",
+"names": [
+"KEYCORP"
+]
+},
+{
+"cik": "0000091767",
+"ticker": "SON",
+"names": [
+"SONOCO PRODUCTS CO.",
+"SONOCO PRODUCTS"
+]
+},
+{
+"cik": "0000092122",
+"ticker": "SO",
+"names": [
+"SOUTHERN"
+]
+},
+{
+"cik": "0000092230",
+"ticker": "TFC",
+"names": [
+"TRUIST FINANCIAL CORP",
+"TRUIST FINANCIAL"
+]
+},
+{
+"cik": "0000092380",
+"ticker": "LUV",
+"names": [
+"SOUTHWEST AIRLINES"
+]
+},
+{
+"cik": "0000093410",
+"ticker": "CVX",
+"names": [
+"CHEVRON CORP",
+"CHEVRON"
+]
+},
+{
+"cik": "0000093556",
+"ticker": "SWK",
+"names": [
+"STANLEY BLACK & DECKER INC",
+"STANLEY BLACK & DECKER"
+]
+},
+{
+"cik": "0000093751",
+"ticker": "STT",
+"names": [
+"STATE STREET CORP",
+"STATE STREET"
+]
+},
+{
+"cik": "0000096021",
+"ticker": "SYY",
+"names": [
+"SYSCO CORP",
+"SYSCO"
+]
+},
+{
+"cik": "0000096223",
+"ticker": "JEF",
+"names": [
+"JEFFERIES FINANCIAL GROUP INC"
+]
+},
+{
+"cik": "0000096943",
+"ticker": "TFX",
+"names": [
+"TELEFLEX INC.",
+"TELEFLEX INC",
+"TELEFLEX"
+]
+},
+{
+"cik": "0000097210",
+"ticker": "TER",
+"names": [
+"TERADYNE INC.",
+"TERADYNE INC",
+"TERADYNE"
+]
+},
+{
+"cik": "0000097476",
+"ticker": "TXN",
+"names": [
+"TEXAS INSTRUMENTS INCORPORATED",
+"TEXAS INSTRUMENT INC",
+"TEXAS INSTRUMENT"
+]
+},
+{
+"cik": "0000097745",
+"ticker": "TMO",
+"names": [
+"THERMO FISHER SCIENTIFIC INC",
+"THERMO FISHER SCIENTIFIC"
+]
+},
+{
+"cik": "0000098362",
+"ticker": "TKR",
+"names": [
+"TIMKEN CO.",
+"TIMKEN"
+]
+},
+{
+"cik": "0000100493",
+"ticker": "TSN",
+"names": [
+"TYSON FOODS INC CLASS A"
+]
+},
+{
+"cik": "0000100517",
+"ticker": "UAL",
+"names": [
+"UNITED CONTINENTAL HOLDINGS INC",
+"UNITED AIRLINES HOLDINGS INC",
+"UNITED AIRLINES HOLDINGS"
+]
+},
+{
+"cik": "0000100885",
+"ticker": "UNP",
+"names": [
+"UNION PACIFIC CORP",
+"UNION PACIFIC"
+]
+},
+{
+"cik": "0000101829",
+"ticker": "RTX",
+"names": [
+"RTX CORP",
+"RTX"
+]
+},
+{
+"cik": "0000102729",
+"ticker": "VMI",
+"names": [
+"VALMONT INDS INC",
+"VALMONT INDS"
+]
+},
+{
+"cik": "0000103379",
+"ticker": "VFC",
+"names": [
+"VF CORP"
+]
+},
+{
+"cik": "0000104169",
+"ticker": "WMT",
+"names": [
+"WALMART STORES INC",
+"WALMART INC",
+"WALMART"
+]
+},
+{
+"cik": "0000105016",
+"ticker": "WSO",
+"names": [
+"WATSCO INC.",
+"WATSCO INC",
+"WATSCO"
+]
+},
+{
+"cik": "0000105634",
+"ticker": "EME",
+"names": [
+"EMCOR GROUP INC",
+"EMCOR GROUP"
+]
+},
+{
+"cik": "0000105770",
+"ticker": "WST",
+"names": [
+"WEST PHARMACEUTICAL SERVICES INC.",
+"WEST PHARMACEUTICAL SERVICES INC",
+"WEST PHARMACEUTICAL SERVICES"
+]
+},
+{
+"cik": "0000106040",
+"ticker": "WDC",
+"names": [
+"WESTERN DIGITAL CORP"
+]
+},
+{
+"cik": "0000106535",
+"ticker": "WY",
+"names": [
+"WEYERHAEUSER REIT"
+]
+},
+{
+"cik": "0000106640",
+"ticker": "WHR",
+"names": [
+"WHIRLPOOL CORP",
+"WHIRLPOOL"
+]
+},
+{
+"cik": "0000107263",
+"ticker": "WMB",
+"names": [
+"WILLIAMS INC",
+"WILLIAMS"
+]
+},
+{
+"cik": "0000108312",
+"ticker": "WWD",
+"names": [
+"WOODWARD INC",
+"WOODWARD"
+]
+},
+{
+"cik": "0000109198",
+"ticker": "TJX",
+"names": [
+"TJX INC",
+"TJX"
+]
+},
+{
+"cik": "0000109380",
+"ticker": "ZION",
+"names": [
+"ZIONS BANCORPORATION"
+]
+},
+{
+"cik": "0000110621",
+"ticker": "RPM",
+"names": [
+"RPM INTERNATIONAL INC.",
+"RPM INTERNATIONAL INC"
+]
+},
+{
+"cik": "0000200406",
+"ticker": "JNJ",
+"names": [
+"JOHNSON & JOHNSON"
+]
+},
+{
+"cik": "0000202058",
+"ticker": "LHX",
+"names": [
+"L3HARRIS TECHNOLOGIES INC",
+"L3HARRIS TECHNOLOGIES"
+]
+},
+{
+"cik": "0000216228",
+"ticker": "ITT",
+"names": [
+"ITT CORP",
+"ITT INC"
+]
+},
+{
+"cik": "0000217346",
+"ticker": "TXT",
+"names": [
+"TEXTRON INC"
+]
+},
+{
+"cik": "0000275880",
+"ticker": "PSN",
+"names": [
+"PARSONS CORP"
+]
+},
+{
+"cik": "0000277135",
+"ticker": "GWW",
+"names": [
+"WW GRAINGER INC"
+]
+},
+{
+"cik": "0000277948",
+"ticker": "CSX",
+"names": [
+"CSX CORP",
+"CSX"
+]
+},
+{
+"cik": "0000310158",
+"ticker": "MRK",
+"names": [
+"MERCK & CO INC"
+]
+},
+{
+"cik": "0000310764",
+"ticker": "SYK",
+"names": [
+"STRYKER CORP",
+"STRYKER"
+]
+},
+{
+"cik": "0000313616",
+"ticker": "DHR",
+"names": [
+"DANAHER CORP",
+"DANAHER"
+]
+},
+{
+"cik": "0000313927",
+"ticker": "CHD",
+"names": [
+"CHURCH AND DWIGHT INC"
+]
+},
+{
+"cik": "0000315189",
+"ticker": "DE",
+"names": [
+"DEERE & CO",
+"DEERE"
+]
+},
+{
+"cik": "0000315213",
+"ticker": "RHI",
+"names": [
+"ROBERT HALF"
+]
+},
+{
+"cik": "0000315293",
+"ticker": "AON",
+"names": [
+"AON PLC",
+"AON PLC CLASS A"
+]
+},
+{
+"cik": "0000315852",
+"ticker": "RRC",
+"names": [
+"RANGE RESOURCES CORP",
+"RANGE RESOURCES"
+]
+},
+{
+"cik": "0000316709",
+"ticker": "SCHW",
+"names": [
+"CHARLES SCHWAB CORP",
+"CHARLES SCHWAB"
+]
+},
+{
+"cik": "0000317540",
+"ticker": "COKE",
+"names": [
+"COCA COLA CONSOLIDATED INC",
+"COCA COLA CONSOLIDATED"
+]
+},
+{
+"cik": "0000318154",
+"ticker": "AMGN",
+"names": [
+"AMGEN INC"
+]
+},
+{
+"cik": "0000319201",
+"ticker": "KLAC",
+"names": [
+"KLA TENCOR CORP",
+"KLA CORP",
+"KLA"
+]
+},
+{
+"cik": "0000320187",
+"ticker": "NKE",
+"names": [
+"NIKE INC CLASS B",
+"NIKE CLASS B"
+]
+},
+{
+"cik": "0000320193",
+"ticker": "AAPL",
+"names": [
+"APPLE INC",
+"APPLE"
+]
+},
+{
+"cik": "0000320335",
+"ticker": "GL",
+"names": [
+"GLOBE LIFE INC",
+"GLOBE LIFE"
+]
+},
+{
+"cik": "0000350698",
+"ticker": "AN",
+"names": [
+"AUTONATION INC",
+"AUTONATION"
+]
+},
+{
+"cik": "0000350894",
+"ticker": "SEIC",
+"names": [
+"SEI INVESTMENTS"
+]
+},
+{
+"cik": "0000352541",
+"ticker": "LNT",
+"names": [
+"ALLIANT ENERGY CORP"
+]
+},
+{
+"cik": "0000352915",
+"ticker": "UHS",
+"names": [
+"UNIVERSAL HEALTH SERVICES INC CLAS",
+"UNIVERSAL HEALTH SERVICES CLASS B"
+]
+},
+{
+"cik": "0000354190",
+"ticker": "AJG",
+"names": [
+"ARTHUR J GALLAGHER"
+]
+},
+{
+"cik": "0000354950",
+"ticker": "HD",
+"names": [
+"HOME DEPOT INC",
+"HOME DEPOT"
+]
+},
+{
+"cik": "0000355811",
+"ticker": "GNTX",
+"names": [
+"GENTEX CORP",
+"GENTEX"
+]
+},
+{
+"cik": "0000701985",
+"ticker": "BBWI",
+"names": [
+"BATH AND BODY WORKS INC",
+"BATH AND BODY WORKS"
+]
+},
+{
+"cik": "0000702165",
+"ticker": "NSC",
+"names": [
+"NORFOLK SOUTHERN CORP"
+]
+},
+{
+"cik": "0000704532",
+"ticker": "ONTO",
+"names": [
+"ONTO INNOVATION INC",
+"ONTO INNOVATION"
+]
+},
+{
+"cik": "0000707549",
+"ticker": "LRCX",
+"names": [
+"LAM RESEARCH CORP",
+"LAM RESEARCH"
+]
+},
+{
+"cik": "0000711404",
+"ticker": "COO",
+"names": [
+"COOPER COS.",
+"COOPER INC",
+"COOPER"
+]
+},
+{
+"cik": "0000713676",
+"ticker": "PNC",
+"names": [
+"PNC FINANCIAL SERVICES GROUP INC",
+"PNC FINANCIAL SERVICES GROUP"
+]
+},
+{
+"cik": "0000715957",
+"ticker": "D",
+"names": [
+"DOMINION RESOURCES INC",
+"DOMINION ENERGY INC",
+"DOMINION ENERGY"
+]
+},
+{
+"cik": "0000717605",
+"ticker": "HXL",
+"names": [
+"HEXCEL CORP.",
+"HEXCEL CORP",
+"HEXCEL"
+]
+},
+{
+"cik": "0000719955",
+"ticker": "WSM",
+"names": [
+"WILLIAMS-SONOMA INC.",
+"WILLIAMS SONOMA INC"
+]
+},
+{
+"cik": "0000720005",
+"ticker": "RJF",
+"names": [
+"RAYMOND JAMES FINANCIAL INC.",
+"RAYMOND JAMES INC",
+"RAYMOND JAMES"
+]
+},
+{
+"cik": "0000720672",
+"ticker": "SF",
+"names": [
+"STIFEL FINANCIAL CORP",
+"STIFEL FINANCIAL"
+]
+},
+{
+"cik": "0000721371",
+"ticker": "CAH",
+"names": [
+"CARDINAL HEALTH INC",
+"CARDINAL HEALTH"
+]
+},
+{
+"cik": "0000723125",
+"ticker": "MU",
+"names": [
+"MICRON TECHNOLOGY INC",
+"MICRON TECHNOLOGY"
+]
+},
+{
+"cik": "0000723254",
+"ticker": "CTAS",
+"names": [
+"CINTAS CORP",
+"CINTAS"
+]
+},
+{
+"cik": "0000723531",
+"ticker": "PAYX",
+"names": [
+"PAYCHEX INC",
+"PAYCHEX"
+]
+},
+{
+"cik": "0000723612",
+"ticker": "CAR",
+"names": [
+"AVIS BUDGET GROUP INC"
+]
+},
+{
+"cik": "0000726728",
+"ticker": "O",
+"names": [
+"REALTY INCOME REIT CORP",
+"REALTY INCOME REIT"
+]
+},
+{
+"cik": "0000726958",
+"ticker": "CASY",
+"names": [
+"CASEYS GENERAL STORES INC.",
+"CASEYS GENERAL STORES INC"
+]
+},
+{
+"cik": "0000728535",
+"ticker": "JBHT",
+"names": [
+"JB HUNT TRANSPORT SERVICES INC",
+"JB HUNT TRANSPORT SERVICES"
+]
+},
+{
+"cik": "0000730263",
+"ticker": "THO",
+"names": [
+"THOR INDUSTRIES INC.",
+"THOR INDUSTRIES INC",
+"THOR INDUSTRIES"
+]
+},
+{
+"cik": "0000730272",
+"ticker": "RGEN",
+"names": [
+"REPLIGEN CORP",
+"REPLIGEN"
+]
+},
+{
+"cik": "0000731766",
+"ticker": "UNH",
+"names": [
+"UNITEDHEALTH GROUP INC",
+"UNITEDHEALTH GROUP"
+]
+},
+{
+"cik": "0000731802",
+"ticker": "ATO",
+"names": [
+"ATMOS ENERGY CORP.",
+"ATMOS ENERGY CORP",
+"ATMOS ENERGY"
+]
+},
+{
+"cik": "0000732712",
+"ticker": "VZ",
+"names": [
+"VERIZON COMMUNICATIONS INC"
+]
+},
+{
+"cik": "0000732717",
+"ticker": "T",
+"names": [
+"AT&T INC",
+"AT&T"
+]
+},
+{
+"cik": "0000737758",
+"ticker": "TTC",
+"names": [
+"TORO CO.",
+"TORO"
+]
+},
+{
+"cik": "0000740260",
+"ticker": "VTR",
+"names": [
+"VENTAS REIT INC",
+"VENTAS REIT"
+]
+},
+{
+"cik": "0000745732",
+"ticker": "ROST",
+"names": [
+"ROSS STORES INC"
+]
+},
+{
+"cik": "0000746515",
+"ticker": "EXPD",
+"names": [
+"EXPEDITORS INTERNATIONAL OF WASHIN"
+]
+},
+{
+"cik": "0000749251",
+"ticker": "IT",
+"names": [
+"GARTNER INC.",
+"GARTNER INC",
+"GARTNER"
+]
+},
+{
+"cik": "0000751364",
+"ticker": "NNN",
+"names": [
+"NNN REIT INC",
+"NNN REIT"
+]
+},
+{
+"cik": "0000753308",
+"ticker": "NEE",
+"names": [
+"NEXTERA ENERGY INC",
+"NEXTERA ENERGY"
+]
+},
+{
+"cik": "0000759944",
+"ticker": "CFG",
+"names": [
+"CITIZENS FINANCIAL GROUP INC"
+]
+},
+{
+"cik": "0000763901",
+"ticker": "BPOP",
+"names": [
+"POPULAR INC.",
+"POPULAR INC",
+"POPULAR"
+]
+},
+{
+"cik": "0000764065",
+"ticker": "CLF",
+"names": [
+"CLEVELAND CLIFFS INC"
+]
+},
+{
+"cik": "0000764180",
+"ticker": "MO",
+"names": [
+"ALTRIA GROUP INC"
+]
+},
+{
+"cik": "0000764478",
+"ticker": "BBY",
+"names": [
+"BEST BUY INC",
+"BEST BUY CO INC",
+"BEST BUY"
+]
+},
+{
+"cik": "0000764622",
+"ticker": "PNW",
+"names": [
+"PINNACLE WEST CORP",
+"PINNACLE WEST"
+]
+},
+{
+"cik": "0000765880",
+"ticker": "DOC",
+"names": [
+"HEALTHPEAK PROPERTIES INC"
+]
+},
+{
+"cik": "0000766421",
+"ticker": "ALK",
+"names": [
+"ALASKA AIR GROUP INC"
+]
+},
+{
+"cik": "0000766704",
+"ticker": "WELL",
+"names": [
+"WELLTOWER INC",
+"WELLTOWER"
+]
+},
+{
+"cik": "0000769397",
+"ticker": "ADSK",
+"names": [
+"AUTODESK INC",
+"AUTODESK"
+]
+},
+{
+"cik": "0000769520",
+"ticker": "MIDD",
+"names": [
+"MIDDLEBY CORP.",
+"MIDDLEBY CORP",
+"MIDDLEBY"
+]
+},
+{
+"cik": "0000772406",
+"ticker": "CRUS",
+"names": [
+"CIRRUS LOGIC INC",
+"CIRRUS LOGIC"
+]
+},
+{
+"cik": "0000773840",
+"ticker": "HON",
+"names": [
+"HONEYWELL INTERNATIONAL INC"
+]
+},
+{
+"cik": "0000775158",
+"ticker": "OSK",
+"names": [
+"OSHKOSH CORP.",
+"OSHKOSH CORP"
+]
+},
+{
+"cik": "0000776867",
+"ticker": "WTM",
+"names": [
+"WHITE MOUNTAINS INSURANCE GROUP LT",
+"WHITE MOUNTAINS INSURANCE GROUP"
+]
+},
+{
+"cik": "0000779152",
+"ticker": "JKHY",
+"names": [
+"JACK HENRY & ASSOCIATES INC.",
+"JACK HENRY ANS ASSOCIATES INC",
+"JACK HENRY AND ASSOCIATES INC"
+]
+},
+{
+"cik": "0000783325",
+"ticker": "WEC",
+"names": [
+"WEC ENERGY GROUP INC",
+"WEC ENERGY GROUP"
+]
+},
+{
+"cik": "0000785161",
+"ticker": "EHC",
+"names": [
+"ENCOMPASS HEALTH CORP",
+"ENCOMPASS HEALTH"
+]
+},
+{
+"cik": "0000788784",
+"ticker": "PEG",
+"names": [
+"PUBLIC SERVICE ENTERPRISE GROUP IN",
+"PUBLIC SERVICE ENTERPRISE GROUP"
+]
+},
+{
+"cik": "0000789019",
+"ticker": "MSFT",
+"names": [
+"MICROSOFT CORP",
+"MICROSOFT"
+]
+},
+{
+"cik": "0000789570",
+"ticker": "MGM",
+"names": [
+"MGM RESORTS INTERNATIONAL"
+]
+},
+{
+"cik": "0000790051",
+"ticker": "CSL",
+"names": [
+"CARLISLE COS.",
+"CARLISLE COMPANIES INC",
+"CARLISLE COMPANIES"
+]
+},
+{
+"cik": "0000794170",
+"ticker": "TOL",
+"names": [
+"TOLL BROTHERS INC"
+]
+},
+{
+"cik": "0000794367",
+"ticker": "M",
+"names": [
+"MACYS INC",
+"MACYS"
+]
+},
+{
+"cik": "0000796343",
+"ticker": "ADBE",
+"names": [
+"ADOBE SYSTEM INC",
+"ADOBE INC"
+]
+},
+{
+"cik": "0000797468",
+"ticker": "OXY",
+"names": [
+"OCCIDENTAL PETROLEUM CORP"
+]
+},
+{
+"cik": "0000798941",
+"ticker": "FCNCA",
+"names": [
+"FIRST CITIZENS BANCSHARES INC CLAS",
+"FIRST CITIZENS BANCSHARES CLASS A"
+]
+},
+{
+"cik": "0000802481",
+"ticker": "PPC",
+"names": [
+"PILGRIMS PRIDE CORP.",
+"PILGRIMS PRIDE CORP"
+]
+},
+{
+"cik": "0000804328",
+"ticker": "QCOM",
+"names": [
+"QUALCOMM INC",
+"QUALCOMM"
+]
+},
+{
+"cik": "0000811156",
+"ticker": "CMS",
+"names": [
+"CMS ENERGY CORP",
+"CMS ENERGY"
+]
+},
+{
+"cik": "0000812011",
+"ticker": "MTN",
+"names": [
+"VAIL RESORTS INC.",
+"VAIL RESORTS INC",
+"VAIL RESORTS"
+]
+},
+{
+"cik": "0000813672",
+"ticker": "CDNS",
+"names": [
+"CADENCE DESIGN SYSTEMS INC",
+"CADENCE DESIGN SYSTEMS"
+]
+},
+{
+"cik": "0000814547",
+"ticker": "FICO",
+"names": [
+"FAIR ISAAC CORP",
+"FAIR ISAAC"
+]
+},
+{
+"cik": "0000815097",
+"ticker": "CCL",
+"names": [
+"CARNIVAL CORP",
+"CARNIVAL CORP LTD"
+]
+},
+{
+"cik": "0000815556",
+"ticker": "FAST",
+"names": [
+"FASTENAL"
+]
+},
+{
+"cik": "0000820027",
+"ticker": "AMP",
+"names": [
+"AMERIPRISE FINANCE INC"
+]
+},
+{
+"cik": "0000820313",
+"ticker": "APH",
+"names": [
+"AMPHENOL CORP CLASS A"
+]
+},
+{
+"cik": "0000820318",
+"ticker": "COHR",
+"names": [
+"COHERENT CORP",
+"COHERENT"
+]
+},
+{
+"cik": "0000821189",
+"ticker": "EOG",
+"names": [
+"EOG RESOURCES INC",
+"EOG RESOURCES"
+]
+},
+{
+"cik": "0000822416",
+"ticker": "PHM",
+"names": [
+"PULTEGROUP INC",
+"PULTEGROUP"
+]
+},
+{
+"cik": "0000822818",
+"ticker": "CLH",
+"names": [
+"CLEAN HARBORS INC.",
+"CLEAN HARBORS INC"
+]
+},
+{
+"cik": "0000823768",
+"ticker": "WM",
+"names": [
+"WASTE MANAGEMENT INC"
+]
+},
+{
+"cik": "0000824142",
+"ticker": "AAON",
+"names": [
+"AAON INC",
+"AAON"
+]
+},
+{
+"cik": "0000825542",
+"ticker": "SMG",
+"names": [
+"SCOTTS MIRACLE-GRO CO.",
+"SCOTTS MIRACLE GRO"
+]
+},
+{
+"cik": "0000827052",
+"ticker": "EIX",
+"names": [
+"EDISON INTERNATIONAL"
+]
+},
+{
+"cik": "0000827054",
+"ticker": "MCHP",
+"names": [
+"MICROCHIP TECHNOLOGY INC"
+]
+},
+{
+"cik": "0000829224",
+"ticker": "SBUX",
+"names": [
+"STARBUCKS CORP"
+]
+},
+{
+"cik": "0000831001",
+"ticker": "C",
+"names": [
+"CITIGROUP INC",
+"CITIGROUP"
+]
+},
+{
+"cik": "0000831259",
+"ticker": "FCX",
+"names": [
+"FREEPORT MCMORAN INC"
+]
+},
+{
+"cik": "0000831641",
+"ticker": "TTEK",
+"names": [
+"TETRA TECH INC",
+"TETRA TECH"
+]
+},
+{
+"cik": "0000832101",
+"ticker": "IEX",
+"names": [
+"IDEX CORP.",
+"IDEX CORP",
+"IDEX"
+]
+},
+{
+"cik": "0000842023",
+"ticker": "TECH",
+"names": [
+"BIO TECHNE CORP",
+"BIO TECHNE"
+]
+},
+{
+"cik": "0000842162",
+"ticker": "LEA",
+"names": [
+"LEAR CORP",
+"LEAR"
+]
+},
+{
+"cik": "0000849395",
+"ticker": "CRH",
+"names": [
+"CRH PUBLIC LIMITED PLC"
+]
+},
+{
+"cik": "0000849399",
+"ticker": "GEN",
+"names": [
+"GEN DIGITAL INC",
+"GEN DIGITAL"
+]
+},
+{
+"cik": "0000849869",
+"ticker": "SLGN",
+"names": [
+"SILGAN HOLDINGS INC.",
+"SILGAN HOLDINGS INC",
+"SILGAN HOLDINGS"
+]
+},
+{
+"cik": "0000851205",
+"ticker": "CGNX",
+"names": [
+"COGNEX CORP.",
+"COGNEX CORP",
+"COGNEX"
+]
+},
+{
+"cik": "0000851968",
+"ticker": "MHK",
+"names": [
+"MOHAWK INDUSTRIES INC",
+"MOHAWK INDUSTRIES"
+]
+},
+{
+"cik": "0000853816",
+"ticker": "LSTR",
+"names": [
+"LANDSTAR SYSTEM INC.",
+"LANDSTAR SYSTEM INC",
+"LANDSTAR SYSTEM"
+]
+},
+{
+"cik": "0000855658",
+"ticker": "LSCC",
+"names": [
+"LATTICE SEMICONDUCTOR CORP",
+"LATTICE SEMICONDUCTOR"
+]
+},
+{
+"cik": "0000857005",
+"ticker": "PTC",
+"names": [
+"PTC INC",
+"PTC"
+]
+},
+{
+"cik": "0000858877",
+"ticker": "CSCO",
+"names": [
+"CISCO SYSTEMS INC"
+]
+},
+{
+"cik": "0000860730",
+"ticker": "HCA",
+"names": [
+"HCA HEALTHCARE INC",
+"HCA HEALTHCARE"
+]
+},
+{
+"cik": "0000860731",
+"ticker": "TYL",
+"names": [
+"TYLER TECHNOLOGIES INC.",
+"TYLER TECHNOLOGIES INC",
+"TYLER TECHNOLOGIES"
+]
+},
+{
+"cik": "0000861884",
+"ticker": "RS",
+"names": [
+"RELIANCE STEEL & ALUMINUM"
+]
+},
+{
+"cik": "0000864749",
+"ticker": "TRMB",
+"names": [
+"TRIMBLE NAVIGATION LTD",
+"TRIMBLE LTD",
+"TRIMBLE INC"
+]
+},
+{
+"cik": "0000865752",
+"ticker": "MNST",
+"names": [
+"MONSTER BEVERAGE CORP",
+"MONSTER BEVERAGE"
+]
+},
+{
+"cik": "0000866291",
+"ticker": "ALGM",
+"names": [
+"ALLEGRO MICROSYSTEMS INC"
+]
+},
+{
+"cik": "0000866787",
+"ticker": "AZO",
+"names": [
+"AUTOZONE INC",
+"AUTOZONE"
+]
+},
+{
+"cik": "0000868857",
+"ticker": "ACM",
+"names": [
+"AECOM"
+]
+},
+{
+"cik": "0000872589",
+"ticker": "REGN",
+"names": [
+"REGENERON PHARMACEUTICALS INC",
+"REGENERON PHARMACEUTICALS"
+]
+},
+{
+"cik": "0000874015",
+"ticker": "IONS",
+"names": [
+"IONIS PHARMACEUTICALS INC",
+"IONIS PHARMACEUTICALS"
+]
+},
+{
+"cik": "0000874716",
+"ticker": "IDXX",
+"names": [
+"IDEXX LABORATORIES INC.",
+"IDEXX LABORATORIES INC",
+"IDEXX LABORATORIES"
+]
+},
+{
+"cik": "0000874761",
+"ticker": "AES",
+"names": [
+"AES CORP",
+"AES"
+]
+},
+{
+"cik": "0000874766",
+"ticker": "HIG",
+"names": [
+"HARTFORD FINANCIAL SERVICES GROUP",
+"HARTFORD INSURANCE GROUP INC",
+"HARTFORD INSURANCE GROUP"
+]
+},
+{
+"cik": "0000875045",
+"ticker": "BIIB",
+"names": [
+"BIOGEN INC INC",
+"BIOGEN INC",
+"BIOGEN"
+]
+},
+{
+"cik": "0000875320",
+"ticker": "VRTX",
+"names": [
+"VERTEX PHARMACEUTICALS INC",
+"VERTEX PHARMACEUTICALS"
+]
+},
+{
+"cik": "0000875357",
+"ticker": "BOKF",
+"names": [
+"BOK FINANCIAL CORP.",
+"BOK FINANCIAL CORP"
+]
+},
+{
+"cik": "0000876437",
+"ticker": "MTG",
+"names": [
+"MGIC INVESTMENT CORP",
+"MGIC INVESTMENT"
+]
+},
+{
+"cik": "0000877212",
+"ticker": "ZBRA",
+"names": [
+"ZEBRA TECHNOLOGIES CORP. CL A",
+"ZEBRA TECHNOLOGIES CORP CLASS A"
+]
+},
+{
+"cik": "0000878927",
+"ticker": "ODFL",
+"names": [
+"OLD DOMINION FREIGHT LINE INC.",
+"OLD DOMINION FREIGHT LINE INC",
+"OLD DOMINION FREIGHT LINE"
+]
+},
+{
+"cik": "0000879101",
+"ticker": "KIM",
+"names": [
+"KIMCO REALTY REIT CORP"
+]
+},
+{
+"cik": "0000879169",
+"ticker": "INCY",
+"names": [
+"INCYTE CORP"
+]
+},
+{
+"cik": "0000880266",
+"ticker": "AGCO",
+"names": [
+"AGCO CORP.",
+"AGCO CORP",
+"AGCO"
+]
+},
+{
+"cik": "0000882095",
+"ticker": "GILD",
+"names": [
+"GILEAD SCIENCES INC",
+"GILEAD SCIENCES"
+]
+},
+{
+"cik": "0000882184",
+"ticker": "DHI",
+"names": [
+"D R HORTON INC",
+"D R HORTON"
+]
+},
+{
+"cik": "0000882835",
+"ticker": "ROP",
+"names": [
+"ROPER TECHNOLOGIES INC",
+"ROPER TECHNOLOGIES"
+]
+},
+{
+"cik": "0000883241",
+"ticker": "SNPS",
+"names": [
+"SYNOPSYS INC",
+"SYNOPSYS"
+]
+},
+{
+"cik": "0000884614",
+"ticker": "UGI",
+"names": [
+"UGI CORP.",
+"UGI CORP",
+"UGI"
+]
+},
+{
+"cik": "0000884887",
+"ticker": "RCL",
+"names": [
+"ROYAL CARIBBEAN CRUISES LTD",
+"ROYAL CARIBBEAN GROUP LTD",
+"ROYAL CARIBBEAN GROUP"
+]
+},
+{
+"cik": "0000885550",
+"ticker": "CACC",
+"names": [
+"CREDIT ACCEPTANCE CORP.",
+"CREDIT ACCEPTANCE CORP"
+]
+},
+{
+"cik": "0000885725",
+"ticker": "BSX",
+"names": [
+"BOSTON SCIENTIFIC CORP",
+"BOSTON SCIENTIFIC"
+]
+},
+{
+"cik": "0000886982",
+"ticker": "GS",
+"names": [
+"GOLDMAN SACHS GROUP INC",
+"GOLDMAN SACHS GROUP"
+]
+},
+{
+"cik": "0000887343",
+"ticker": "COLB",
+"names": [
+"COLUMBIA BANKING SYSTEM INC"
+]
+},
+{
+"cik": "0000887936",
+"ticker": "FCN",
+"names": [
+"FTI CONSULTING INC",
+"FTI CONSULTING"
+]
+},
+{
+"cik": "0000888491",
+"ticker": "OHI",
+"names": [
+"OMEGA HEALTHCARE INVESTORS REIT IN",
+"OMEGA HEALTHCARE INVESTORS REIT"
+]
+},
+{
+"cik": "0000889331",
+"ticker": "LFUS",
+"names": [
+"LITTELFUSE INC",
+"LITTELFUSE"
+]
+},
+{
+"cik": "0000895417",
+"ticker": "ELS",
+"names": [
+"EQUITY LIFESTYLE PROPERTIES INC.",
+"EQUITY LIFESTYLE PROPERTIES REIT I"
+]
+},
+{
+"cik": "0000895421",
+"ticker": "MS",
+"names": [
+"MORGAN STANLEY"
+]
+},
+{
+"cik": "0000896159",
+"ticker": "CB",
+"names": [
+"CHUBB LTD",
+"CHUBB"
+]
+},
+{
+"cik": "0000896622",
+"ticker": "ATR",
+"names": [
+"APTARGROUP INC.",
+"APTARGROUP INC",
+"APTARGROUP"
+]
+},
+{
+"cik": "0000896878",
+"ticker": "INTU",
+"names": [
+"INTUIT INC",
+"INTUIT"
+]
+},
+{
+"cik": "0000898173",
+"ticker": "ORLY",
+"names": [
+"OREILLY AUTOMOTIVE INC"
+]
+},
+{
+"cik": "0000898174",
+"ticker": "RGA",
+"names": [
+"REINSURANCE GROUP OF AMERICA INC.",
+"REINSURANCE GROUP OF AMERICA INC",
+"REINSURANCE GROUP OF AMERICA"
+]
+},
+{
+"cik": "0000898293",
+"ticker": "JBL",
+"names": [
+"JABIL CIRCUIT INC",
+"JABIL INC",
+"JABIL"
+]
+},
+{
+"cik": "0000899051",
+"ticker": "ALL",
+"names": [
+"ALLSTATE CORP"
+]
+},
+{
+"cik": "0000899689",
+"ticker": "VNO",
+"names": [
+"VORNADO REALTY TRUST REIT",
+"VORNADO REALTY TRUST REIT TRUST"
+]
+},
+{
+"cik": "0000900075",
+"ticker": "CPRT",
+"names": [
+"COPART INC.",
+"COPART INC"
+]
+},
+{
+"cik": "0000906163",
+"ticker": "NVR",
+"names": [
+"NVR INC",
+"NVR"
+]
+},
+{
+"cik": "0000906345",
+"ticker": "CPT",
+"names": [
+"CAMDEN PROPERTY TRUST REIT",
+"CAMDEN PROPERTY TRUST REIT TRUST"
+]
+},
+{
+"cik": "0000906553",
+"ticker": "BYD",
+"names": [
+"BOYD GAMING CORP",
+"BOYD GAMING"
+]
+},
+{
+"cik": "0000908255",
+"ticker": "BWA",
+"names": [
+"BORGWARNER INC",
+"BORGWARNER"
+]
+},
+{
+"cik": "0000908937",
+"ticker": "SIRI",
+"names": [
+"SIRIUS XM HOLDINGS INC",
+"SIRIUSXM HOLDINGS INC",
+"SIRIUSXM HOLDINGS"
+]
+},
+{
+"cik": "0000909832",
+"ticker": "COST",
+"names": [
+"COSTCO WHOLESALE CORP"
+]
+},
+{
+"cik": "0000910521",
+"ticker": "DECK",
+"names": [
+"DECKERS OUTDOOR CORP",
+"DECKERS OUTDOOR"
+]
+},
+{
+"cik": "0000910606",
+"ticker": "REG",
+"names": [
+"REGENCY CENTERS REIT CORP"
+]
+},
+{
+"cik": "0000912593",
+"ticker": "SUI",
+"names": [
+"SUN COMMUNITIES INC.",
+"SUN COMMUNITIES REIT INC"
+]
+},
+{
+"cik": "0000912595",
+"ticker": "MAA",
+"names": [
+"MID-AMERICA APARTMENT COMMUNITIES",
+"MID AMERICA APARTMENT COMMUNITIES"
+]
+},
+{
+"cik": "0000913144",
+"ticker": "RNR",
+"names": [
+"RENAISSANCERE HOLDING LTD",
+"RENAISSANCERE HOLDING"
+]
+},
+{
+"cik": "0000914208",
+"ticker": "IVZ",
+"names": [
+"INVESCO LTD"
+]
+},
+{
+"cik": "0000914475",
+"ticker": "NBIX",
+"names": [
+"NEUROCRINE BIOSCIENCES INC.",
+"NEUROCRINE BIOSCIENCES INC",
+"NEUROCRINE BIOSCIENCES"
+]
+},
+{
+"cik": "0000915389",
+"ticker": "EMN",
+"names": [
+"EASTMAN CHEMICAL"
+]
+},
+{
+"cik": "0000915913",
+"ticker": "ALB",
+"names": [
+"ALBEMARLE CORP.",
+"ALBEMARLE CORP"
+]
+},
+{
+"cik": "0000916076",
+"ticker": "MLM",
+"names": [
+"MARTIN MARIETTA MATERIALS INC.",
+"MARTIN MARIETTA MATERIALS INC",
+"MARTIN MARIETTA MATERIALS"
+]
+},
+{
+"cik": "0000916365",
+"ticker": "TSCO",
+"names": [
+"TRACTOR SUPPLY"
+]
+},
+{
+"cik": "0000916540",
+"ticker": "DAR",
+"names": [
+"DARLING INGREDIENTS INC",
+"DARLING INGREDIENTS"
+]
+},
+{
+"cik": "0000917251",
+"ticker": "ADC",
+"names": [
+"AGREE REALTY REIT CORP",
+"AGREE REALTY REIT"
+]
+},
+{
+"cik": "0000918646",
+"ticker": "EXP",
+"names": [
+"EAGLE MATERIALS INC"
+]
+},
+{
+"cik": "0000920148",
+"ticker": "LH",
+"names": [
+"LABCORP HOLDINGS INC",
+"LABCORP HOLDINGS"
+]
+},
+{
+"cik": "0000920371",
+"ticker": "SSD",
+"names": [
+"SIMPSON MANUFACTURING INC",
+"SIMPSON MANUFACTURING"
+]
+},
+{
+"cik": "0000920522",
+"ticker": "ESS",
+"names": [
+"ESSEX PROPERTY TRUST REIT INC",
+"ESSEX PROPERTY TRUST REIT INC TRUS",
+"ESSEX PROPERTY TRUST REIT"
+]
+},
+{
+"cik": "0000920760",
+"ticker": "LEN",
+"names": [
+"LENNAR A CORP",
+"LENNAR A CORP CLASS A",
+"LENNAR A CLASS A"
+]
+},
+{
+"cik": "0000921825",
+"ticker": "FR",
+"names": [
+"FIRST INDUSTRIAL REALTY TRUST INC",
+"FIRST INDUSTRIAL REALTY TRUST"
+]
+},
+{
+"cik": "0000922224",
+"ticker": "PPL",
+"names": [
+"PPL CORP"
+]
+},
+{
+"cik": "0000927066",
+"ticker": "DVA",
+"names": [
+"DAVITA HEALTHCARE PARTNERS INC",
+"DAVITA INC"
+]
+},
+{
+"cik": "0000927628",
+"ticker": "COF",
+"names": [
+"CAPITAL ONE FINANCIAL CORP"
+]
+},
+{
+"cik": "0000927653",
+"ticker": "MCK",
+"names": [
+"MCKESSON CORP"
+]
+},
+{
+"cik": "0000929008",
+"ticker": "WCC",
+"names": [
+"WESCO INTERNATIONAL INC",
+"WESCO INTERNATIONAL"
+]
+},
+{
+"cik": "0000935703",
+"ticker": "DLTR",
+"names": [
+"DOLLAR TREE INC"
+]
+},
+{
+"cik": "0000936340",
+"ticker": "DTE",
+"names": [
+"DTE ENERGY"
+]
+},
+{
+"cik": "0000936395",
+"ticker": "CIEN",
+"names": [
+"CIENA CORP",
+"CIENA"
+]
+},
+{
+"cik": "0000936468",
+"ticker": "LMT",
+"names": [
+"LOCKHEED MARTIN CORP",
+"LOCKHEED MARTIN"
+]
+},
+{
+"cik": "0000939767",
+"ticker": "EXEL",
+"names": [
+"EXELIXIS INC"
+]
+},
+{
+"cik": "0000940944",
+"ticker": "DRI",
+"names": [
+"DARDEN RESTAURANTS INC"
+]
+},
+{
+"cik": "0000943452",
+"ticker": "WAB",
+"names": [
+"WESTINGHOUSE AIR BRAKE TECHNOLOGIE"
+]
+},
+{
+"cik": "0000943819",
+"ticker": "RMD",
+"names": [
+"RESMED INC.",
+"RESMED INC",
+"RESMED"
+]
+},
+{
+"cik": "0000944695",
+"ticker": "THG",
+"names": [
+"THE HANOVER INSURANCE GROUP INC.",
+"HANOVER INSURANCE GROUP INC",
+"HANOVER INSURANCE GROUP"
+]
+},
+{
+"cik": "0000945841",
+"ticker": "POOL",
+"names": [
+"POOL CORP.",
+"POOL CORP",
+"POOL"
+]
+},
+{
+"cik": "0000946581",
+"ticker": "TTWO",
+"names": [
+"TAKE TWO INTERACTIVE SOFTWARE INC",
+"TAKE TWO INTERACTIVE SOFTWARE"
+]
+},
+{
+"cik": "0000947484",
+"ticker": "ACGL",
+"names": [
+"ARCH CAPITAL GROUP LTD",
+"ARCH CAPITAL GROUP"
+]
+},
+{
+"cik": "0001000228",
+"ticker": "HSIC",
+"names": [
+"HENRY SCHEIN INC",
+"HENRY SCHEIN"
+]
+},
+{
+"cik": "0001000697",
+"ticker": "WAT",
+"names": [
+"WATER CORP CORP",
+"WATER CORP",
+"WATERS CORP"
+]
+},
+{
+"cik": "0001001250",
+"ticker": "EL",
+"names": [
+"ESTEE LAUDER INC CLASS A"
+]
+},
+{
+"cik": "0001001838",
+"ticker": "SCCO",
+"names": [
+"SOUTHERN COPPER CORP"
+]
+},
+{
+"cik": "0001002047",
+"ticker": "NTAP",
+"names": [
+"NETAPP INC"
+]
+},
+{
+"cik": "0001002910",
+"ticker": "AEE",
+"names": [
+"AMEREN CORP",
+"AMEREN"
+]
+},
+{
+"cik": "0001003078",
+"ticker": "MSM",
+"names": [
+"MSC INDUSTRIAL DIRECT CO. CL A",
+"MSC INDUSTRIAL INC CLASS A",
+"MSC INDUSTRIAL CLASS A"
+]
+},
+{
+"cik": "0001004434",
+"ticker": "AMG",
+"names": [
+"AFFILIATED MANAGERS GROUP INC",
+"AFFILIATED MANAGERS GROUP"
+]
+},
+{
+"cik": "0001004980",
+"ticker": "PCG",
+"names": [
+"PG&E CORP"
+]
+},
+{
+"cik": "0001005284",
+"ticker": "OLED",
+"names": [
+"UNIVERSAL DISPLAY CORP"
+]
+},
+{
+"cik": "0001013237",
+"ticker": "FDS",
+"names": [
+"FACTSET RESEARCH SYSTEMS INC.",
+"FACTSET RESEARCH SYSTEMS INC",
+"FACTSET RESEARCH SYSTEMS"
+]
+},
+{
+"cik": "0001013857",
+"ticker": "PEGA",
+"names": [
+"PEGASYSTEMS INC",
+"PEGASYSTEMS"
+]
+},
+{
+"cik": "0001013871",
+"ticker": "NRG",
+"names": [
+"NRG ENERGY INC"
+]
+},
+{
+"cik": "0001014473",
+"ticker": "VRSN",
+"names": [
+"VERISIGN INC",
+"VERISIGN"
+]
+},
+{
+"cik": "0001015328",
+"ticker": "WTFC",
+"names": [
+"WINTRUST FINANCIAL CORP",
+"WINTRUST FINANCIAL"
+]
+},
+{
+"cik": "0001018724",
+"ticker": "AMZN",
+"names": [
+"AMAZON COM INC",
+"AMAZON.COM INC"
+]
+},
+{
+"cik": "0001018963",
+"ticker": "ATI",
+"names": [
+"ATI INC",
+"ATI"
+]
+},
+{
+"cik": "0001019849",
+"ticker": "PAG",
+"names": [
+"PENSKE AUTOMOTIVE GROUP INC.",
+"PENSKE AUTOMOTIVE GROUP VOTING INC"
+]
+},
+{
+"cik": "0001020569",
+"ticker": "IRM",
+"names": [
+"IRON MOUNTAIN INC"
+]
+},
+{
+"cik": "0001021635",
+"ticker": "OGE",
+"names": [
+"OGE ENERGY CORP.",
+"OGE ENERGY CORP",
+"OGE ENERGY"
+]
+},
+{
+"cik": "0001021860",
+"ticker": "NOV",
+"names": [
+"NOV INC",
+"NOV"
+]
+},
+{
+"cik": "0001022079",
+"ticker": "DGX",
+"names": [
+"QUEST DIAGNOSTICS INC"
+]
+},
+{
+"cik": "0001022671",
+"ticker": "STLD",
+"names": [
+"STEEL DYNAMICS INC.",
+"STEEL DYNAMICS INC"
+]
+},
+{
+"cik": "0001023128",
+"ticker": "LAD",
+"names": [
+"LITHIA MOTORS INC",
+"LITHIA MOTORS INC CLASS A"
+]
+},
+{
+"cik": "0001024478",
+"ticker": "ROK",
+"names": [
+"ROCKWELL AUTOMATION INC"
+]
+},
+{
+"cik": "0001025378",
+"ticker": "WPC",
+"names": [
+"W. P. CAREY REIT INC",
+"W. P. CAREY REIT"
+]
+},
+{
+"cik": "0001025996",
+"ticker": "KRC",
+"names": [
+"KILROY REALTY CORP.",
+"KILROY REALTY REIT CORP",
+"KILROY REALTY REIT"
+]
+},
+{
+"cik": "0001029199",
+"ticker": "EEFT",
+"names": [
+"EURONET WORLDWIDE INC.",
+"EURONET WORLDWIDE INC",
+"EURONET WORLDWIDE"
+]
+},
+{
+"cik": "0001031296",
+"ticker": "FE",
+"names": [
+"FIRSTENERGY CORP"
+]
+},
+{
+"cik": "0001031308",
+"ticker": "BSY",
+"names": [
+"BENTLEY SYSTEMS INC CLASS B",
+"BENTLEY SYSTEMS CLASS B"
+]
+},
+{
+"cik": "0001032033",
+"ticker": "SLM",
+"names": [
+"SLM CORP"
+]
+},
+{
+"cik": "0001032208",
+"ticker": "SRE",
+"names": [
+"SEMPRA ENERGY",
+"SEMPRA"
+]
+},
+{
+"cik": "0001034054",
+"ticker": "SBAC",
+"names": [
+"SBA COMMUNICATIONS CORP CLASS A",
+"SBA COMMUNICATIONS REIT CORP CLASS"
+]
+},
+{
+"cik": "0001035002",
+"ticker": "VLO",
+"names": [
+"VALERO ENERGY CORP"
+]
+},
+{
+"cik": "0001035267",
+"ticker": "ISRG",
+"names": [
+"INTUITIVE SURGICAL INC",
+"INTUITIVE SURGICAL"
+]
+},
+{
+"cik": "0001035443",
+"ticker": "ARE",
+"names": [
+"ALEXANDRIA REAL ESTATE EQUITIES IN",
+"ALEXANDRIA REAL ESTATE EQUITIES RE"
+]
+},
+{
+"cik": "0001035983",
+"ticker": "FIX",
+"names": [
+"COMFORT SYSTEMS USA INC",
+"COMFORT SYSTEMS USA"
+]
+},
+{
+"cik": "0001037038",
+"ticker": "RL",
+"names": [
+"RALPH LAUREN CORPORATION",
+"RALPH LAUREN CORP CLASS A",
+"RALPH LAUREN CLASS A"
+]
+},
+{
+"cik": "0001037646",
+"ticker": "MTD",
+"names": [
+"METTLER TOLEDO INC",
+"METTLER TOLEDO"
+]
+},
+{
+"cik": "0001037868",
+"ticker": "AME",
+"names": [
+"AMETEK INC"
+]
+},
+{
+"cik": "0001037976",
+"ticker": "JLL",
+"names": [
+"JONES LANG LASALLE INC.",
+"JONES LANG LASALLE INC",
+"JONES LANG LASALLE"
+]
+},
+{
+"cik": "0001039684",
+"ticker": "OKE",
+"names": [
+"ONEOK INC",
+"ONEOK"
+]
+},
+{
+"cik": "0001041061",
+"ticker": "YUM",
+"names": [
+"YUM BRANDS INC",
+"YUM BRANDS"
+]
+},
+{
+"cik": "0001042046",
+"ticker": "AFG",
+"names": [
+"AMERICAN FINANCIAL GROUP INC.",
+"AMERICAN FINANCIAL GROUP INC",
+"AMERICAN FINANCIAL GROUP"
+]
+},
+{
+"cik": "0001043219",
+"ticker": "NLY",
+"names": [
+"ANNALY CAPITAL MANAGEMENT REIT INC",
+"ANNALY CAPITAL MANAGEMENT REIT"
+]
+},
+{
+"cik": "0001043277",
+"ticker": "CHRW",
+"names": [
+"CH ROBINSON WORLDWIDE INC",
+"CH ROBINSON WORLDWIDE"
+]
+},
+{
+"cik": "0001045450",
+"ticker": "EPR",
+"names": [
+"EPR PROPERTIES",
+"EPR PROPERTIES REIT"
+]
+},
+{
+"cik": "0001045609",
+"ticker": "PLD",
+"names": [
+"PROLOGIS REIT INC",
+"PROLOGIS REIT"
+]
+},
+{
+"cik": "0001045810",
+"ticker": "NVDA",
+"names": [
+"NVIDIA CORP",
+"NVIDIA"
+]
+},
+{
+"cik": "0001046102",
+"ticker": "RBA",
+"names": [
+"RB GLOBAL INC",
+"RB GLOBAL"
+]
+},
+{
+"cik": "0001046257",
+"ticker": "INGR",
+"names": [
+"INGREDION INC"
+]
+},
+{
+"cik": "0001046311",
+"ticker": "CHH",
+"names": [
+"CHOICE HOTELS INTERNATIONAL INC.",
+"CHOICE HOTELS INTERNATIONAL INC",
+"CHOICE HOTELS INTERNATIONAL"
+]
+},
+{
+"cik": "0001047127",
+"ticker": "AMKR",
+"names": [
+"AMKOR TECHNOLOGY INC",
+"AMKOR TECHNOLOGY"
+]
+},
+{
+"cik": "0001047862",
+"ticker": "ED",
+"names": [
+"CONSOLIDATED EDISON INC",
+"CONSOLIDATED EDISON"
+]
+},
+{
+"cik": "0001048286",
+"ticker": "MAR",
+"names": [
+"MARRIOTT INTERNATIONAL INC CLASS A",
+"MARRIOTT INTERNATIONAL CLASS A"
+]
+},
+{
+"cik": "0001048477",
+"ticker": "BMRN",
+"names": [
+"BIOMARIN PHARMACEUTICAL INC",
+"BIOMARIN PHARMACEUTICAL"
+]
+},
+{
+"cik": "0001048695",
+"ticker": "FFIV",
+"names": [
+"F5 NETWORKS INC",
+"F5 INC",
+"F5"
+]
+},
+{
+"cik": "0001048911",
+"ticker": "FDX",
+"names": [
+"FEDEX CORP"
+]
+},
+{
+"cik": "0001049502",
+"ticker": "MKSI",
+"names": [
+"MKS INSTRUMENTS INC",
+"MKS INC",
+"MKS"
+]
+},
+{
+"cik": "0001050797",
+"ticker": "COLM",
+"names": [
+"COLUMBIA SPORTSWEAR"
+]
+},
+{
+"cik": "0001050915",
+"ticker": "PWR",
+"names": [
+"QUANTA SERVICES INC.",
+"QUANTA SERVICES INC"
+]
+},
+{
+"cik": "0001051470",
+"ticker": "CCI",
+"names": [
+"CROWN CASTLE INTERNATIONAL REIT CO",
+"CROWN CASTLE INC"
+]
+},
+{
+"cik": "0001053507",
+"ticker": "AMT",
+"names": [
+"AMERICAN TOWER REIT CORP",
+"AMERICAN TOWER REIT"
+]
+},
+{
+"cik": "0001056696",
+"ticker": "MANH",
+"names": [
+"MANHATTAN ASSOCIATES INC.",
+"MANHATTAN ASSOCIATES INC",
+"MANHATTAN ASSOCIATES"
+]
+},
+{
+"cik": "0001057352",
+"ticker": "CSGP",
+"names": [
+"COSTAR GROUP INC.",
+"COSTAR GROUP INC",
+"COSTAR GROUP"
+]
+},
+{
+"cik": "0001057877",
+"ticker": "IDA",
+"names": [
+"IDACORP INC",
+"IDACORP"
+]
+},
+{
+"cik": "0001058090",
+"ticker": "CMG",
+"names": [
+"CHIPOTLE MEXICAN GRILL INC",
+"CHIPOTLE MEXICAN GRILL"
+]
+},
+{
+"cik": "0001058290",
+"ticker": "CTSH",
+"names": [
+"COGNIZANT TECHNOLOGY SOLUTIONS COR",
+"COGNIZANT TECHNOLOGY SOLUTIONS CLA"
+]
+},
+{
+"cik": "0001059556",
+"ticker": "MCO",
+"names": [
+"MOODYS CORP"
+]
+},
+{
+"cik": "0001060391",
+"ticker": "RSG",
+"names": [
+"REPUBLIC SERVICES INC"
+]
+},
+{
+"cik": "0001063761",
+"ticker": "SPG",
+"names": [
+"SIMON PROPERTY GROUP REIT INC"
+]
+},
+{
+"cik": "0001065088",
+"ticker": "EBAY",
+"names": [
+"EBAY INC",
+"EBAY"
+]
+},
+{
+"cik": "0001065280",
+"ticker": "NFLX",
+"names": [
+"NETFLIX INC",
+"NETFLIX"
+]
+},
+{
+"cik": "0001065696",
+"ticker": "LKQ",
+"names": [
+"LKQ CORP"
+]
+},
+{
+"cik": "0001067701",
+"ticker": "URI",
+"names": [
+"UNITED RENTALS INC",
+"UNITED RENTALS"
+]
+},
+{
+"cik": "0001068851",
+"ticker": "PB",
+"names": [
+"PROSPERITY BANCSHARES INC",
+"PROSPERITY BANCSHARES"
+]
+},
+{
+"cik": "0001069157",
+"ticker": "EWBC",
+"names": [
+"EAST WEST BANCORP INC.",
+"EAST WEST BANCORP INC",
+"EAST WEST BANCORP"
+]
+},
+{
+"cik": "0001069183",
+"ticker": "AXON",
+"names": [
+"AXON ENTERPRISE INC",
+"AXON ENTERPRISE"
+]
+},
+{
+"cik": "0001069202",
+"ticker": "LII",
+"names": [
+"LENNOX INTERNATIONAL INC.",
+"LENNOX INTERNATIONAL INC",
+"LENNOX INTERNATIONAL"
+]
+},
+{
+"cik": "0001069878",
+"ticker": "TREX",
+"names": [
+"TREX INC",
+"TREX"
+]
+},
+{
+"cik": "0001070750",
+"ticker": "HST",
+"names": [
+"HOST HOTELS & RESORTS REIT INC",
+"HOST HOTELS & RESORTS REIT"
+]
+},
+{
+"cik": "0001071739",
+"ticker": "CNC",
+"names": [
+"CENTENE CORP.",
+"CENTENE CORP"
+]
+},
+{
+"cik": "0001075531",
+"ticker": "BKNG",
+"names": [
+"BOOKING HOLDINGS INC",
+"BOOKING HOLDINGS"
+]
+},
+{
+"cik": "0001082554",
+"ticker": "UTHR",
+"names": [
+"UNITED THERAPEUTICS CORP.",
+"UNITED THERAPEUTICS CORP",
+"UNITED THERAPEUTICS"
+]
+},
+{
+"cik": "0001086222",
+"ticker": "AKAM",
+"names": [
+"AKAMAI TECHNOLOGIES INC"
+]
+},
+{
+"cik": "0001089063",
+"ticker": "DKS",
+"names": [
+"DICKS SPORTING GOODS INC.",
+"DICKS SPORTING INC",
+"DICKS SPORTING"
+]
+},
+{
+"cik": "0001090012",
+"ticker": "DVN",
+"names": [
+"DEVON ENERGY CORP",
+"DEVON ENERGY"
+]
+},
+{
+"cik": "0001090425",
+"ticker": "LAMR",
+"names": [
+"LAMAR ADVERTISING COMPANY CLAS"
+]
+},
+{
+"cik": "0001090727",
+"ticker": "UPS",
+"names": [
+"UNITED PARCEL SERVICE INC CLASS B"
+]
+},
+{
+"cik": "0001090872",
+"ticker": "A",
+"names": [
+"AGILENT TECHNOLOGIES INC"
+]
+},
+{
+"cik": "0001091667",
+"ticker": "CHTR",
+"names": [
+"CHARTER COMMUNICATIONS INC CLASS A",
+"CHARTER COMMUNICATIONS CLASS A"
+]
+},
+{
+"cik": "0001093557",
+"ticker": "DXCM",
+"names": [
+"DEXCOM INC.",
+"DEXCOM INC"
+]
+},
+{
+"cik": "0001094285",
+"ticker": "TDY",
+"names": [
+"TELEDYNE TECHNOLOGIES INC",
+"TELEDYNE TECHNOLOGIES"
+]
+},
+{
+"cik": "0001095073",
+"ticker": "EG",
+"names": [
+"EVEREST GROUP LTD",
+"EVEREST GROUP"
+]
+},
+{
+"cik": "0001096343",
+"ticker": "MKL",
+"names": [
+"MARKEL CORP",
+"MARKEL GROUP INC",
+"MARKEL GROUP"
+]
+},
+{
+"cik": "0001097149",
+"ticker": "ALGN",
+"names": [
+"ALIGN TECHNOLOGY INC.",
+"ALIGN TECHNOLOGY INC",
+"ALIGN TECHNOLOGY"
+]
+},
+{
+"cik": "0001097864",
+"ticker": "ON",
+"names": [
+"ON SEMICONDUCTOR CORP"
+]
+},
+{
+"cik": "0001099219",
+"ticker": "MET",
+"names": [
+"METLIFE INC",
+"METLIFE"
+]
+},
+{
+"cik": "0001099800",
+"ticker": "EW",
+"names": [
+"EDWARDS LIFESCIENCES CORP",
+"EDWARDS LIFESCIENCES"
+]
+},
+{
+"cik": "0001100682",
+"ticker": "CRL",
+"names": [
+"CHARLES RIVER LABORATORIES INTERNA"
+]
+},
+{
+"cik": "0001101239",
+"ticker": "EQIX",
+"names": [
+"EQUINIX REIT INC",
+"EQUINIX REIT"
+]
+},
+{
+"cik": "0001101302",
+"ticker": "ENTG",
+"names": [
+"ENTEGRIS INC"
+]
+},
+{
+"cik": "0001103982",
+"ticker": "MDLZ",
+"names": [
+"MONDELEZ INTERNATIONAL INC CLASS A",
+"MONDELEZ INTERNATIONAL CLASS A"
+]
+},
+{
+"cik": "0001108524",
+"ticker": "CRM",
+"names": [
+"SALESFORCE.COM INC",
+"SALESFORCE INC",
+"SALESFORCE"
+]
+},
+{
+"cik": "0001109354",
+"ticker": "BRKR",
+"names": [
+"BRUKER CORP.",
+"BRUKER CORP",
+"BRUKER"
+]
+},
+{
+"cik": "0001109357",
+"ticker": "EXC",
+"names": [
+"EXELON CORP"
+]
+},
+{
+"cik": "0001110803",
+"ticker": "ILMN",
+"names": [
+"ILLUMINA INC"
+]
+},
+{
+"cik": "0001111711",
+"ticker": "NI",
+"names": [
+"NISOURCE INC",
+"NISOURCE"
+]
+},
+{
+"cik": "0001111928",
+"ticker": "IPGP",
+"names": [
+"IPG PHOTONICS CORP.",
+"IPG PHOTONICS CORP"
+]
+},
+{
+"cik": "0001113169",
+"ticker": "TROW",
+"names": [
+"T ROWE PRICE GROUP INC",
+"T ROWE PRICE GROUP"
+]
+},
+{
+"cik": "0001116132",
+"ticker": "TPR",
+"names": [
+"TAPESTRY INC",
+"TAPESTRY"
+]
+},
+{
+"cik": "0001120193",
+"ticker": "NDAQ",
+"names": [
+"NASDAQ INC"
+]
+},
+{
+"cik": "0001121788",
+"ticker": "GRMN",
+"names": [
+"GARMIN LTD",
+"GARMIN"
+]
+},
+{
+"cik": "0001123360",
+"ticker": "GPN",
+"names": [
+"GLOBAL PAYMENTS INC.",
+"GLOBAL PAYMENTS INC"
+]
+},
+{
+"cik": "0001126328",
+"ticker": "PFG",
+"names": [
+"PRINCIPAL FINANCIAL GROUP INC"
+]
+},
+{
+"cik": "0001130310",
+"ticker": "CNP",
+"names": [
+"CENTERPOINT ENERGY INC",
+"CENTERPOINT ENERGY"
+]
+},
+{
+"cik": "0001133421",
+"ticker": "NOC",
+"names": [
+"NORTHROP GRUMMAN CORP"
+]
+},
+{
+"cik": "0001136869",
+"ticker": "ZBH",
+"names": [
+"ZIMMER BIOMET HOLDINGS INC",
+"ZIMMER BIOMET HOLDINGS"
+]
+},
+{
+"cik": "0001136893",
+"ticker": "FIS",
+"names": [
+"FIDELITY NATIONAL INFORMATION SERV"
+]
+},
+{
+"cik": "0001137774",
+"ticker": "PRU",
+"names": [
+"PRUDENTIAL FINANCIAL INC"
+]
+},
+{
+"cik": "0001138118",
+"ticker": "CBRE",
+"names": [
+"CBRE GROUP INC CLASS A",
+"CBRE GROUP CLASS A"
+]
+},
+{
+"cik": "0001140536",
+"ticker": "WTW",
+"names": [
+"WILLIS TOWERS WATSON PLC",
+"WILLIS TOWERS WATSON"
+]
+},
+{
+"cik": "0001140859",
+"ticker": "COR",
+"names": [
+"CENCORA INC",
+"CENCORA"
+]
+},
+{
+"cik": "0001141391",
+"ticker": "MA",
+"names": [
+"MASTERCARD INC CLASS A",
+"MASTERCARD CLASS A"
+]
+},
+{
+"cik": "0001142417",
+"ticker": "NXST",
+"names": [
+"NEXSTAR MEDIA GROUP INC CLASS A",
+"NEXSTAR MEDIA GROUP INC"
+]
+},
+{
+"cik": "0001144215",
+"ticker": "AYI",
+"names": [
+"ACUITY BRANDS INC.",
+"ACUITY BRANDS INC",
+"ACUITY INC",
+"ACUITY"
+]
+},
+{
+"cik": "0001145197",
+"ticker": "PODD",
+"names": [
+"INSULET CORP",
+"INSULET"
+]
+},
+{
+"cik": "0001156039",
+"ticker": "ELV",
+"names": [
+"ELEVANCE HEALTH INC"
+]
+},
+{
+"cik": "0001156375",
+"ticker": "CME",
+"names": [
+"CME GROUP INC CLASS A",
+"CME GROUP CLASS A"
+]
+},
+{
+"cik": "0001163165",
+"ticker": "COP",
+"names": [
+"CONOCOPHILLIPS"
+]
+},
+{
+"cik": "0001164727",
+"ticker": "NEM",
+"names": [
+"NEWMONT MINING CORP",
+"NEWMONT GOLDCORP CORP",
+"NEWMONT"
+]
+},
+{
+"cik": "0001166003",
+"ticker": "XPO",
+"names": [
+"XPO LOGISTICS INC",
+"XPO INC",
+"XPO"
+]
+},
+{
+"cik": "0001166691",
+"ticker": "CMCSA",
+"names": [
+"COMCAST A CORP",
+"COMCAST CORP CLASS A",
+"COMCAST CLASS A"
+]
+},
+{
+"cik": "0001170010",
+"ticker": "KMX",
+"names": [
+"CARMAX INC"
+]
+},
+{
+"cik": "0001174922",
+"ticker": "WYNN",
+"names": [
+"WYNN RESORTS LTD",
+"WYNN RESORTS"
+]
+},
+{
+"cik": "0001175454",
+"ticker": "CPAY",
+"names": [
+"CORPAY INC",
+"CORPAY"
+]
+},
+{
+"cik": "0001176948",
+"ticker": "ARES",
+"names": [
+"ARES MANAGEMENT CORP CLASS A",
+"ARES MANAGEMENT CLASS A"
+]
+},
+{
+"cik": "0001177394",
+"ticker": "SNX",
+"names": [
+"SYNNEX CORP",
+"TD SYNNEX CORP",
+"TD SYNNEX"
+]
+},
+{
+"cik": "0001177609",
+"ticker": "FIVE",
+"names": [
+"FIVE BELOW INC",
+"FIVE BELOW"
+]
+},
+{
+"cik": "0001177702",
+"ticker": "SAIA",
+"names": [
+"SAIA INC"
+]
+},
+{
+"cik": "0001178670",
+"ticker": "ALNY",
+"names": [
+"ALNYLAM PHARMACEUTICALS INC.",
+"ALNYLAM PHARMACEUTICALS INC",
+"ALNYLAM PHARMACEUTICALS"
+]
+},
+{
+"cik": "0001179929",
+"ticker": "MOH",
+"names": [
+"MOLINA HEALTHCARE INC"
+]
+},
+{
+"cik": "0001212545",
+"ticker": "WAL",
+"names": [
+"WESTERN ALLIANCE"
+]
+},
+{
+"cik": "0001214816",
+"ticker": "AXS",
+"names": [
+"AXIS CAPITAL HOLDINGS LTD",
+"AXIS CAPITAL HOLDINGS"
+]
+},
+{
+"cik": "0001219601",
+"ticker": "CCK",
+"names": [
+"CROWN HOLDINGS INC.",
+"CROWN HOLDINGS INC"
+]
+},
+{
+"cik": "0001232524",
+"ticker": "JAZZ",
+"names": [
+"JAZZ PHARMACEUTICALS PLC"
+]
+},
+{
+"cik": "0001237831",
+"ticker": "GMED",
+"names": [
+"GLOBUS MEDICAL INC CLASS A",
+"GLOBUS MEDICAL CLASS A"
+]
+},
+{
+"cik": "0001260221",
+"ticker": "TDG",
+"names": [
+"TRANSDIGM GROUP INC",
+"TRANSDIGM GROUP"
+]
+},
+{
+"cik": "0001261333",
+"ticker": "DOCU",
+"names": [
+"DOCUSIGN INC",
+"DOCUSIGN"
+]
+},
+{
+"cik": "0001262039",
+"ticker": "FTNT",
+"names": [
+"FORTINET INC.",
+"FORTINET INC",
+"FORTINET"
+]
+},
+{
+"cik": "0001262823",
+"ticker": "WLK",
+"names": [
+"WESTLAKE CHEMICAL CORP",
+"WESTLAKE CORP"
+]
+},
+{
+"cik": "0001267238",
+"ticker": "AIZ",
+"names": [
+"ASSURANT INC"
+]
+},
+{
+"cik": "0001273813",
+"ticker": "AGO",
+"names": [
+"ASSURED GUARANTY LTD.",
+"ASSURED GUARANTY LTD"
+]
+},
+{
+"cik": "0001274494",
+"ticker": "FSLR",
+"names": [
+"FIRST SOLAR INC",
+"FIRST SOLAR"
+]
+},
+{
+"cik": "0001278021",
+"ticker": "MKTX",
+"names": [
+"MARKETAXESS HOLDINGS INC.",
+"MARKETAXESS HOLDINGS INC",
+"MARKETAXESS HOLDINGS"
+]
+},
+{
+"cik": "0001280452",
+"ticker": "MPWR",
+"names": [
+"MONOLITHIC POWER SYSTEMS INC"
+]
+},
+{
+"cik": "0001281761",
+"ticker": "RF",
+"names": [
+"REGIONS FINANCIAL CORP",
+"REGIONS FINANCIAL"
+]
+},
+{
+"cik": "0001282637",
+"ticker": "NEU",
+"names": [
+"NEWMARKET CORPORATION",
+"NEWMARKET CORP",
+"NEWMARKET"
+]
+},
+{
+"cik": "0001283699",
+"ticker": "TMUS",
+"names": [
+"T MOBILE US INC"
+]
+},
+{
+"cik": "0001285785",
+"ticker": "MOS",
+"names": [
+"MOSAIC"
+]
+},
+{
+"cik": "0001286681",
+"ticker": "DPZ",
+"names": [
+"DOMINOS PIZZA INC.",
+"DOMINOS PIZZA INC",
+"DOMINOS PIZZA"
+]
+},
+{
+"cik": "0001289419",
+"ticker": "MORN",
+"names": [
+"MORNINGSTAR INC.",
+"MORNINGSTAR INC",
+"MORNINGSTAR"
+]
+},
+{
+"cik": "0001289460",
+"ticker": "TXRH",
+"names": [
+"TEXAS ROADHOUSE INC"
+]
+},
+{
+"cik": "0001289490",
+"ticker": "EXR",
+"names": [
+"EXTRA SPACE STORAGE INC.",
+"EXTRA SPACE STORAGE REIT INC",
+"EXTRA SPACE STORAGE REIT"
+]
+},
+{
+"cik": "0001297996",
+"ticker": "DLR",
+"names": [
+"DIGITAL REALTY TRUST REIT INC TRUS",
+"DIGITAL REALTY TRUST REIT INC",
+"DIGITAL REALTY TRUST REIT"
+]
+},
+{
+"cik": "0001298675",
+"ticker": "CUBE",
+"names": [
+"CUBESMART",
+"CUBESMART REIT"
+]
+},
+{
+"cik": "0001300514",
+"ticker": "LVS",
+"names": [
+"LAS VEGAS SANDS CORP",
+"LAS VEGAS SANDS"
+]
+},
+{
+"cik": "0001302215",
+"ticker": "HLI",
+"names": [
+"HOULIHAN LOKEY INC CLASS A",
+"HOULIHAN LOKEY CLASS A"
+]
+},
+{
+"cik": "0001306830",
+"ticker": "CE",
+"names": [
+"CELANESE CORP SERIES A",
+"CELANESE CORP"
+]
+},
+{
+"cik": "0001308547",
+"ticker": "DLB",
+"names": [
+"DOLBY LABORATORIES INC. CL A",
+"DOLBY LABORATORIES INC CLASS A",
+"DOLBY LABORATORIES CLASS A"
+]
+},
+{
+"cik": "0001309108",
+"ticker": "WEX",
+"names": [
+"WEX INC.",
+"WEX INC",
+"WEX"
+]
+},
+{
+"cik": "0001311370",
+"ticker": "LAZ",
+"names": [
+"LAZARD LTD CLASS A",
+"LAZARD INC",
+"LAZARD"
+]
+},
+{
+"cik": "0001315098",
+"ticker": "RBLX",
+"names": [
+"ROBLOX CORP CLASS A",
+"ROBLOX CLASS A"
+]
+},
+{
+"cik": "0001316835",
+"ticker": "BLDR",
+"names": [
+"BUILDERS FIRSTSOURCE INC"
+]
+},
+{
+"cik": "0001318605",
+"ticker": "TSLA",
+"names": [
+"TESLA MOTORS INC",
+"TESLA INC"
+]
+},
+{
+"cik": "0001321655",
+"ticker": "PLTR",
+"names": [
+"PALANTIR TECHNOLOGIES INC CLASS A",
+"PALANTIR TECHNOLOGIES CLASS A"
+]
+},
+{
+"cik": "0001321732",
+"ticker": "PEN",
+"names": [
+"PENUMBRA INC",
+"PENUMBRA"
+]
+},
+{
+"cik": "0001324404",
+"ticker": "CF",
+"names": [
+"CF INDUSTRIES HOLDINGS INC"
+]
+},
+{
+"cik": "0001324424",
+"ticker": "EXPE",
+"names": [
+"EXPEDIA INC",
+"EXPEDIA GROUP INC",
+"EXPEDIA GROUP"
+]
+},
+{
+"cik": "0001324948",
+"ticker": "RBC",
+"names": [
+"RBC BEARINGS INC",
+"RBC BEARINGS"
+]
+},
+{
+"cik": "0001326160",
+"ticker": "DUK",
+"names": [
+"DUKE ENERGY CORP"
+]
+},
+{
+"cik": "0001326380",
+"ticker": "GME",
+"names": [
+"GAMESTOP CORP CLASS A",
+"GAMESTOP CLASS A"
+]
+},
+{
+"cik": "0001326801",
+"ticker": "META",
+"names": [
+"META PLATFORMS INC CLASS A",
+"META PLATFORMS CLASS A"
+]
+},
+{
+"cik": "0001327567",
+"ticker": "PANW",
+"names": [
+"PALO ALTO NETWORKS INC.",
+"PALO ALTO NETWORKS INC",
+"PALO ALTO NETWORKS"
+]
+},
+{
+"cik": "0001327811",
+"ticker": "WDAY",
+"names": [
+"WORKDAY INC CLASS A",
+"WORKDAY CLASS A"
+]
+},
+{
+"cik": "0001331875",
+"ticker": "FNF",
+"names": [
+"FIDELITY NATIONAL FINANCIAL INC"
+]
+},
+{
+"cik": "0001333986",
+"ticker": "EQH",
+"names": [
+"AXA EQUITABLE HOLDINGS INC",
+"EQUITABLE HOLDINGS INC",
+"EQUITABLE HOLDINGS"
+]
+},
+{
+"cik": "0001334036",
+"ticker": "CROX",
+"names": [
+"CROCS INC",
+"CROCS"
+]
+},
+{
+"cik": "0001335258",
+"ticker": "LYV",
+"names": [
+"LIVE NATION ENTERTAINMENT INC.",
+"LIVE NATION ENTERTAINMENT INC",
+"LIVE NATION ENTERTAINMENT"
+]
+},
+{
+"cik": "0001336920",
+"ticker": "LDOS",
+"names": [
+"LEIDOS HOLDINGS INC",
+"LEIDOS HOLDINGS"
+]
+},
+{
+"cik": "0001341439",
+"ticker": "ORCL",
+"names": [
+"ORACLE CORP",
+"ORACLE"
+]
+},
+{
+"cik": "0001341766",
+"ticker": "CELH",
+"names": [
+"CELSIUS HOLDINGS INC",
+"CELSIUS HOLDINGS"
+]
+},
+{
+"cik": "0001352010",
+"ticker": "EPAM",
+"names": [
+"EPAM SYSTEMS INC",
+"EPAM SYSTEMS"
+]
+},
+{
+"cik": "0001357615",
+"ticker": "KBR",
+"names": [
+"KBR INC"
+]
+},
+{
+"cik": "0001360604",
+"ticker": "HR",
+"names": [
+"HEALTHCARE REALTY TRUST INC CLASS"
+]
+},
+{
+"cik": "0001360901",
+"ticker": "EVR",
+"names": [
+"EVERCORE INC CLASS A",
+"EVERCORE CLASS A"
+]
+},
+{
+"cik": "0001361658",
+"ticker": "TNL",
+"names": [
+"TRAVEL LEISURE"
+]
+},
+{
+"cik": "0001365135",
+"ticker": "WU",
+"names": [
+"WESTERN UNION"
+]
+},
+{
+"cik": "0001370637",
+"ticker": "ETSY",
+"names": [
+"ETSY INC",
+"ETSY"
+]
+},
+{
+"cik": "0001370946",
+"ticker": "OC",
+"names": [
+"OWENS CORNING"
+]
+},
+{
+"cik": "0001373715",
+"ticker": "NOW",
+"names": [
+"SERVICENOW INC",
+"SERVICENOW"
+]
+},
+{
+"cik": "0001374310",
+"ticker": "CBOE",
+"names": [
+"CBOE GLOBAL MARKETS INC",
+"CBOE GLOBAL MARKETS"
+]
+},
+{
+"cik": "0001375365",
+"ticker": "SMCI",
+"names": [
+"SUPER MICRO COMPUTER INC"
+]
+},
+{
+"cik": "0001381197",
+"ticker": "IBKR",
+"names": [
+"INTERACTIVE BROKERS GROUP INC.",
+"INTERACTIVE BROKERS GROUP INC CLAS"
+]
+},
+{
+"cik": "0001381668",
+"ticker": "TFSL",
+"names": [
+"TFS FINANCIAL CORP.",
+"TFS FINANCIAL CORP"
+]
+},
+{
+"cik": "0001383312",
+"ticker": "BR",
+"names": [
+"BROADRIDGE FINANCIAL SOLUTIONS INC"
+]
+},
+{
+"cik": "0001384905",
+"ticker": "RNG",
+"names": [
+"RINGCENTRAL INC CLASS A",
+"RINGCENTRAL CLASS A"
+]
+},
+{
+"cik": "0001389170",
+"ticker": "TRGP",
+"names": [
+"TARGA RESOURCES CORP.",
+"TARGA RESOURCES CORP",
+"TARGA RESOURCES"
+]
+},
+{
+"cik": "0001393052",
+"ticker": "VEEV",
+"names": [
+"VEEVA SYSTEMS INC CLASS A",
+"VEEVA SYSTEMS CLASS A"
+]
+},
+{
+"cik": "0001393311",
+"ticker": "PSA",
+"names": [
+"PUBLIC STORAGE REIT"
+]
+},
+{
+"cik": "0001393818",
+"ticker": "BX",
+"names": [
+"BLACKSTONE GROUP INC",
+"BLACKSTONE INC",
+"BLACKSTONE"
+]
+},
+{
+"cik": "0001396009",
+"ticker": "VMC",
+"names": [
+"VULCAN MATERIALS"
+]
+},
+{
+"cik": "0001397187",
+"ticker": "LULU",
+"names": [
+"LULULEMON ATHLETICA INC",
+"LULULEMON ATHLETICA"
+]
+},
+{
+"cik": "0001397911",
+"ticker": "LPLA",
+"names": [
+"LPL FINANCIAL HOLDINGS INC.",
+"LPL FINANCIAL HOLDINGS INC",
+"LPL FINANCIAL HOLDINGS"
+]
+},
+{
+"cik": "0001398659",
+"ticker": "G",
+"names": [
+"GENPACT LTD.",
+"GENPACT LTD",
+"GENPACT"
+]
+},
+{
+"cik": "0001402057",
+"ticker": "CDW",
+"names": [
+"CDW CORP",
+"CDW"
+]
+},
+{
+"cik": "0001402436",
+"ticker": "SSNC",
+"names": [
+"SS&C TECHNOLOGIES HOLDINGS INC.",
+"SS AND C TECHNOLOGIES HOLDINGS INC",
+"SS AND C TECHNOLOGIES HOLDINGS"
+]
+},
+{
+"cik": "0001403161",
+"ticker": "V",
+"names": [
+"VISA INC CLASS A",
+"VISA CLASS A"
+]
+},
+{
+"cik": "0001403568",
+"ticker": "ULTA",
+"names": [
+"ULTA BEAUTY INC"
+]
+},
+{
+"cik": "0001404655",
+"ticker": "HUBS",
+"names": [
+"HUBSPOT INC",
+"HUBSPOT"
+]
+},
+{
+"cik": "0001404912",
+"ticker": "KKR",
+"names": [
+"KKR AND CO INC"
+]
+},
+{
+"cik": "0001408075",
+"ticker": "GPK",
+"names": [
+"GRAPHIC PACKAGING HOLDING CO.",
+"GRAPHIC PACKAGING HOLDING"
+]
+},
+{
+"cik": "0001408198",
+"ticker": "MSCI",
+"names": [
+"MSCI INC",
+"MSCI"
+]
+},
+{
+"cik": "0001410636",
+"ticker": "AWK",
+"names": [
+"AMERICAN WATER WORKS INC",
+"AMERICAN WATER WORKS"
+]
+},
+{
+"cik": "0001411207",
+"ticker": "ALSN",
+"names": [
+"ALLISON TRANSMISSION HOLDINGS INC",
+"ALLISON TRANSMISSION HOLDINGS"
+]
+},
+{
+"cik": "0001413329",
+"ticker": "PM",
+"names": [
+"PHILIP MORRIS INTERNATIONAL INC",
+"PHILIP MORRIS INTERNATIONAL"
+]
+},
+{
+"cik": "0001418135",
+"ticker": "KDP",
+"names": [
+"KEURIG DR PEPPER INC"
+]
+},
+{
+"cik": "0001418819",
+"ticker": "IRDM",
+"names": [
+"IRIDIUM COMMUNICATIONS INC",
+"IRIDIUM COMMUNICATIONS"
+]
+},
+{
+"cik": "0001423689",
+"ticker": "AGNC",
+"names": [
+"AGNC INVESTMENT REIT CORP",
+"AGNC INVESTMENT REIT"
+]
+},
+{
+"cik": "0001428439",
+"ticker": "ROKU",
+"names": [
+"ROKU INC CLASS A",
+"ROKU CLASS A"
+]
+},
+{
+"cik": "0001433195",
+"ticker": "APPF",
+"names": [
+"APPFOLIO INC CLASS A",
+"APPFOLIO CLASS A"
+]
+},
+{
+"cik": "0001433270",
+"ticker": "AR",
+"names": [
+"ANTERO RESOURCES CORP",
+"ANTERO RESOURCES"
+]
+},
+{
+"cik": "0001434588",
+"ticker": "LOPE",
+"names": [
+"GRAND CANYON EDUCATION INC"
+]
+},
+{
+"cik": "0001441816",
+"ticker": "MDB",
+"names": [
+"MONGODB INC CLASS A",
+"MONGODB CLASS A"
+]
+},
+{
+"cik": "0001442145",
+"ticker": "VRSK",
+"names": [
+"VERISK ANALYTICS INC",
+"VERISK ANALYTICS"
+]
+},
+{
+"cik": "0001443646",
+"ticker": "BAH",
+"names": [
+"BOOZ ALLEN HAMILTON HOLDING CORP C",
+"BOOZ ALLEN HAMILTON HOLDING CLASS"
+]
+},
+{
+"cik": "0001447669",
+"ticker": "TWLO",
+"names": [
+"TWILIO INC CLASS A",
+"TWILIO CLASS A"
+]
+},
+{
+"cik": "0001455863",
+"ticker": "COLD",
+"names": [
+"AMERICOLD REALTY TRUST",
+"AMERICOLD REALTY INC TRUST"
+]
+},
+{
+"cik": "0001463101",
+"ticker": "ENPH",
+"names": [
+"ENPHASE ENERGY INC",
+"ENPHASE ENERGY"
+]
+},
+{
+"cik": "0001465128",
+"ticker": "STWD",
+"names": [
+"STARWOOD PROPERTY TRUST REIT INC"
+]
+},
+{
+"cik": "0001466258",
+"ticker": "TT",
+"names": [
+"TRANE TECHNOLOGIES PLC"
+]
+},
+{
+"cik": "0001467373",
+"ticker": "ACN",
+"names": [
+"ACCENTURE PLC",
+"ACCENTURE PLC CLASS A"
+]
+},
+{
+"cik": "0001467623",
+"ticker": "DBX",
+"names": [
+"DROPBOX INC CLASS A"
+]
+},
+{
+"cik": "0001467858",
+"ticker": "GM",
+"names": [
+"GENERAL MOTORS"
+]
+},
+{
+"cik": "0001468174",
+"ticker": "H",
+"names": [
+"HYATT HOTELS CORP.",
+"HYATT HOTELS CORP CLASS A"
+]
+},
+{
+"cik": "0001472787",
+"ticker": "FAF",
+"names": [
+"FIRST AMERICAN FINANCIAL CORP.",
+"FIRST AMERICAN FINANCIAL CORP"
+]
+},
+{
+"cik": "0001474735",
+"ticker": "GNRC",
+"names": [
+"GENERAC HOLDINGS INC",
+"GENERAC HOLDINGS"
+]
+},
+{
+"cik": "0001475922",
+"ticker": "PRI",
+"names": [
+"PRIMERICA INC",
+"PRIMERICA"
+]
+},
+{
+"cik": "0001477294",
+"ticker": "ST",
+"names": [
+"SENSATA TECHNOLOGIES HOLDING NV",
+"SENSATA TECHNOLOGIES HOLDING PLC"
+]
+},
+{
+"cik": "0001477333",
+"ticker": "NET",
+"names": [
+"CLOUDFLARE INC CLASS A",
+"CLOUDFLARE CLASS A"
+]
+},
+{
+"cik": "0001478242",
+"ticker": "IQV",
+"names": [
+"IQVIA HOLDINGS INC",
+"IQVIA HOLDINGS"
+]
+},
+{
+"cik": "0001479094",
+"ticker": "STAG",
+"names": [
+"STAG INDUSTRIAL REIT INC",
+"STAG INDUSTRIAL REIT"
+]
+},
+{
+"cik": "0001486159",
+"ticker": "CHRD",
+"names": [
+"CHORD ENERGY CORP",
+"CHORD ENERGY"
+]
+},
+{
+"cik": "0001486957",
+"ticker": "BWXT",
+"names": [
+"BWX TECHNOLOGIES INC"
+]
+},
+{
+"cik": "0001489393",
+"ticker": "LYB",
+"names": [
+"LYONDELLBASELL INDUSTRIES NV CLASS",
+"LYONDELLBASELL INDUSTRIES CLASS A"
+]
+},
+{
+"cik": "0001492691",
+"ticker": "KNX",
+"names": [
+"KNIGHT-SWIFT TRANSPORTATION HOLDIN"
+]
+},
+{
+"cik": "0001493594",
+"ticker": "MTSI",
+"names": [
+"MACOM TECHNOLOGY SOLUTIONS INC",
+"MACOM TECHNOLOGY SOLUTIONS"
+]
+},
+{
+"cik": "0001501585",
+"ticker": "HII",
+"names": [
+"HUNTINGTON INGALLS INDUSTRIES INC.",
+"HUNTINGTON INGALLS INDUSTRIES INC",
+"HUNTINGTON INGALLS INDUSTRIES"
+]
+},
+{
+"cik": "0001506293",
+"ticker": "PINS",
+"names": [
+"PINTEREST INC CLASS A",
+"PINTEREST CLASS A"
+]
+},
+{
+"cik": "0001506307",
+"ticker": "KMI",
+"names": [
+"KINDER MORGAN INC",
+"KINDER MORGAN"
+]
+},
+{
+"cik": "0001507079",
+"ticker": "FND",
+"names": [
+"FLOOR DECOR HOLDINGS INC CLASS A",
+"FLOOR DECOR HOLDINGS CLASS A"
+]
+},
+{
+"cik": "0001510295",
+"ticker": "MPC",
+"names": [
+"MARATHON PETROLEUM CORP",
+"MARATHON PETROLEUM"
+]
+},
+{
+"cik": "0001511737",
+"ticker": "UI",
+"names": [
+"UBIQUITI INC",
+"UBIQUITI"
+]
+},
+{
+"cik": "0001513761",
+"ticker": "NCLH",
+"names": [
+"NORWEGIAN CRUISE LINE HOLDINGS LTD",
+"NORWEGIAN CRUISE LINE HOLDINGS"
+]
+},
+{
+"cik": "0001516513",
+"ticker": "DOCS",
+"names": [
+"DOXIMITY INC CLASS A",
+"DOXIMITY CLASS A"
+]
+},
+{
+"cik": "0001519751",
+"ticker": "FBIN",
+"names": [
+"FORTUNE BRANDS INNOVATIONS INC",
+"FORTUNE BRANDS INNOVATIONS"
+]
+},
+{
+"cik": "0001520006",
+"ticker": "MTDR",
+"names": [
+"MATADOR RESOURCES"
+]
+},
+{
+"cik": "0001521332",
+"ticker": "APTV",
+"names": [
+"APTIV PLC",
+"APTIV LTD"
+]
+},
+{
+"cik": "0001524472",
+"ticker": "XYL",
+"names": [
+"XYLEM INC"
+]
+},
+{
+"cik": "0001527166",
+"ticker": "CG",
+"names": [
+"CARLYLE GROUP INC"
+]
+},
+{
+"cik": "0001528396",
+"ticker": "GWRE",
+"names": [
+"GUIDEWIRE SOFTWARE INC",
+"GUIDEWIRE SOFTWARE"
+]
+},
+{
+"cik": "0001530950",
+"ticker": "POST",
+"names": [
+"POST HOLDINGS INC.",
+"POST HOLDINGS INC",
+"POST HOLDINGS"
+]
+},
+{
+"cik": "0001531152",
+"ticker": "BJ",
+"names": [
+"BJS WHOLESALE CLUB HOLDINGS INC",
+"BJS WHOLESALE CLUB HOLDINGS"
+]
+},
+{
+"cik": "0001534701",
+"ticker": "PSX",
+"names": [
+"PHILLIPS 66",
+"PHILLIPS"
+]
+},
+{
+"cik": "0001535527",
+"ticker": "CRWD",
+"names": [
+"CROWDSTRIKE HOLDINGS INC CLASS A",
+"CROWDSTRIKE HOLDINGS CLASS A"
+]
+},
+{
+"cik": "0001535929",
+"ticker": "VOYA",
+"names": [
+"VOYA FINANCIAL INC",
+"VOYA FINANCIAL"
+]
+},
+{
+"cik": "0001539838",
+"ticker": "FANG",
+"names": [
+"DIAMONDBACK ENERGY INC",
+"DIAMONDBACK ENERGY"
+]
+},
+{
+"cik": "0001543151",
+"ticker": "UBER",
+"names": [
+"UBER TECHNOLOGIES INC",
+"UBER TECHNOLOGIES"
+]
+},
+{
+"cik": "0001551152",
+"ticker": "ABBV",
+"names": [
+"ABBVIE INC",
+"ABBVIE"
+]
+},
+{
+"cik": "0001551182",
+"ticker": "ETN",
+"names": [
+"EATON CORPORATION PLC",
+"EATON PLC"
+]
+},
+{
+"cik": "0001552033",
+"ticker": "TRU",
+"names": [
+"TRANSUNION"
+]
+},
+{
+"cik": "0001555280",
+"ticker": "ZTS",
+"names": [
+"ZOETIS INC CLASS A"
+]
+},
+{
+"cik": "0001556593",
+"ticker": "RITM",
+"names": [
+"RITHM CAPITAL CORP",
+"RITHM CAPITAL"
+]
+},
+{
+"cik": "0001559720",
+"ticker": "ABNB",
+"names": [
+"AIRBNB INC CLASS A",
+"AIRBNB CLASS A"
+]
+},
+{
+"cik": "0001560385",
+"ticker": "FWONK",
+"names": [
+"LIBERTY MEDIA FORMULA ONE CORP SER",
+"LIBERTY MEDIA FORMULA ONE SERIES C",
+"LIBERTY MEDIA SERIES C"
+]
+},
+{
+"cik": "0001560385",
+"ticker": "FWONA",
+"names": [
+"LIBERTY MEDIA FORMULA ONE CORP SER",
+"LIBERTY MEDIA FORMULA ONE SERIES A",
+"LIBERTY MEDIA SERIES A"
+]
+},
+{
+"cik": "0001561550",
+"ticker": "DDOG",
+"names": [
+"DATADOG INC CLASS A"
+]
+},
+{
+"cik": "0001562088",
+"ticker": "DUOL",
+"names": [
+"DUOLINGO INC CLASS A",
+"DUOLINGO CLASS A"
+]
+},
+{
+"cik": "0001562401",
+"ticker": "AMH",
+"names": [
+"AMERICAN HOMES RENT REIT CLASS A"
+]
+},
+{
+"cik": "0001564708",
+"ticker": "NWSA",
+"names": [
+"NEWS CORP CLASS A",
+"NEWS CLASS A"
+]
+},
+{
+"cik": "0001564708",
+"ticker": "NWS",
+"names": [
+"NEWS CORP CLASS B",
+"NEWS CLASS B"
+]
+},
+{
+"cik": "0001567094",
+"ticker": "CNH",
+"names": [
+"CNH INDUSTRIAL N.V. NV",
+"CNH INDUSTRIAL N.V."
+]
+},
+{
+"cik": "0001567683",
+"ticker": "CWEN",
+"names": [
+"CLEARWAY ENERGY INC CLASS C"
+]
+},
+{
+"cik": "0001570585",
+"ticker": "LBTYK",
+"names": [
+"LIBERTY GLOBAL LTD CLASS C"
+]
+},
+{
+"cik": "0001570585",
+"ticker": "LBTYA",
+"names": [
+"LIBERTY GLOBAL LTD CLASS A"
+]
+},
+{
+"cik": "0001571123",
+"ticker": "SAIC",
+"names": [
+"SCIENCE APPLICATIONS INTERNATIONAL"
+]
+},
+{
+"cik": "0001571283",
+"ticker": "REXR",
+"names": [
+"REXFORD INDUSTRIAL REALTY REIT INC",
+"REXFORD INDUSTRIAL REALTY REIT"
+]
+},
+{
+"cik": "0001571949",
+"ticker": "ICE",
+"names": [
+"INTERCONTINENTAL EXCHANGE INC"
+]
+},
+{
+"cik": "0001571996",
+"ticker": "DELL",
+"names": [
+"DELL TECHNOLOGIES INC CLASS C"
+]
+},
+{
+"cik": "0001573516",
+"ticker": "MUSA",
+"names": [
+"MURPHY USA INC",
+"MURPHY USA"
+]
+},
+{
+"cik": "0001575965",
+"ticker": "GLPI",
+"names": [
+"GAMING AND LEISURE PROPERTIES REIT"
+]
+},
+{
+"cik": "0001579091",
+"ticker": "CART",
+"names": [
+"MAPLEBEAR INC",
+"MAPLEBEAR"
+]
+},
+{
+"cik": "0001579241",
+"ticker": "ALLE",
+"names": [
+"ALLEGION PLC"
+]
+},
+{
+"cik": "0001579298",
+"ticker": "BURL",
+"names": [
+"BURLINGTON STORES INC",
+"BURLINGTON STORES"
+]
+},
+{
+"cik": "0001581068",
+"ticker": "BRX",
+"names": [
+"BRIXMOR PROPERTY GROUP INC",
+"BRIXMOR PROPERTY GROUP REIT INC"
+]
+},
+{
+"cik": "0001583708",
+"ticker": "S",
+"names": [
+"SENTINELONE INC CLASS A"
+]
+},
+{
+"cik": "0001584207",
+"ticker": "OMF",
+"names": [
+"ONEMAIN HOLDINGS INC",
+"ONEMAIN HOLDINGS"
+]
+},
+{
+"cik": "0001584509",
+"ticker": "ARMK",
+"names": [
+"ARAMARK"
+]
+},
+{
+"cik": "0001585521",
+"ticker": "ZM",
+"names": [
+"ZOOM VIDEO COMMUNICATIONS INC CLAS",
+"ZOOM COMMUNICATIONS INC CLASS A",
+"ZOOM COMMUNICATIONS CLASS A"
+]
+},
+{
+"cik": "0001585689",
+"ticker": "HLT",
+"names": [
+"HILTON WORLDWIDE HOLDINGS INC",
+"HILTON WORLDWIDE HOLDINGS"
+]
+},
+{
+"cik": "0001590714",
+"ticker": "ESI",
+"names": [
+"ELEMENT SOLUTIONS INC"
+]
+},
+{
+"cik": "0001590895",
+"ticker": "CZR",
+"names": [
+"CAESARS ENTERTAINMENT INC"
+]
+},
+{
+"cik": "0001590955",
+"ticker": "PAYC",
+"names": [
+"PAYCOM SOFTWARE INC",
+"PAYCOM SOFTWARE"
+]
+},
+{
+"cik": "0001591698",
+"ticker": "PCTY",
+"names": [
+"PAYLOCITY HOLDING CORP"
+]
+},
+{
+"cik": "0001592386",
+"ticker": "VIRT",
+"names": [
+"VIRTU FINANCIAL INC CLASS A"
+]
+},
+{
+"cik": "0001596532",
+"ticker": "ANET",
+"names": [
+"ARISTA NETWORKS INC",
+"ARISTA NETWORKS"
+]
+},
+{
+"cik": "0001600033",
+"ticker": "ELF",
+"names": [
+"ELF BEAUTY INC",
+"ELF BEAUTY"
+]
+},
+{
+"cik": "0001601046",
+"ticker": "KEYS",
+"names": [
+"KEYSIGHT TECHNOLOGIES INC",
+"KEYSIGHT TECHNOLOGIES"
+]
+},
+{
+"cik": "0001601712",
+"ticker": "SYF",
+"names": [
+"SYNCHRONY FINANCIAL"
+]
+},
+{
+"cik": "0001603923",
+"ticker": "WFRD",
+"names": [
+"WEATHERFORD INTERNATIONAL PLC"
+]
+},
+{
+"cik": "0001604028",
+"ticker": "WMS",
+"names": [
+"ADVANCED DRAINAGE SYSTEMS INC"
+]
+},
+{
+"cik": "0001604821",
+"ticker": "NTRA",
+"names": [
+"NATERA INC",
+"NATERA"
+]
+},
+{
+"cik": "0001607678",
+"ticker": "VKTX",
+"names": [
+"VIKING THERAPEUTICS INC",
+"VIKING THERAPEUTICS"
+]
+},
+{
+"cik": "0001609711",
+"ticker": "GDDY",
+"names": [
+"GODADDY INC CLASS A",
+"GODADDY CLASS A"
+]
+},
+{
+"cik": "0001611052",
+"ticker": "PCOR",
+"names": [
+"PROCORE TECHNOLOGIES INC"
+]
+},
+{
+"cik": "0001611647",
+"ticker": "FRPT",
+"names": [
+"FRESHPET INC",
+"FRESHPET"
+]
+},
+{
+"cik": "0001613103",
+"ticker": "MDT",
+"names": [
+"MEDTRONIC PLC"
+]
+},
+{
+"cik": "0001616707",
+"ticker": "W",
+"names": [
+"WAYFAIR INC CLASS A",
+"WAYFAIR CLASS A"
+]
+},
+{
+"cik": "0001616862",
+"ticker": "AXTA",
+"names": [
+"AXALTA COATING SYSTEMS LTD",
+"AXALTA COATING SYSTEMS"
+]
+},
+{
+"cik": "0001617640",
+"ticker": "Z",
+"names": [
+"ZILLOW GROUP INC CLASS C",
+"ZILLOW GROUP CLASS C"
+]
+},
+{
+"cik": "0001617640",
+"ticker": "ZG",
+"names": [
+"ZILLOW GROUP INC CLASS A",
+"ZILLOW GROUP CLASS A"
+]
+},
+{
+"cik": "0001618673",
+"ticker": "PFGC",
+"names": [
+"PERFORMANCE FOOD GROUP"
+]
+},
+{
+"cik": "0001618732",
+"ticker": "NTNX",
+"names": [
+"NUTANIX INC CLASS A",
+"NUTANIX CLASS A"
+]
+},
+{
+"cik": "0001623925",
+"ticker": "AM",
+"names": [
+"ANTERO MIDSTREAM CORP",
+"ANTERO MIDSTREAM"
+]
+},
+{
+"cik": "0001633917",
+"ticker": "PYPL",
+"names": [
+"PAYPAL HOLDINGS INC",
+"PAYPAL HOLDINGS"
+]
+},
+{
+"cik": "0001633978",
+"ticker": "LITE",
+"names": [
+"LUMENTUM HOLDINGS INC",
+"LUMENTUM HOLDINGS"
+]
+},
+{
+"cik": "0001635088",
+"ticker": "ROIV",
+"names": [
+"ROIVANT SCIENCES LTD"
+]
+},
+{
+"cik": "0001636222",
+"ticker": "WING",
+"names": [
+"WINGSTOP INC",
+"WINGSTOP"
+]
+},
+{
+"cik": "0001637207",
+"ticker": "PLNT",
+"names": [
+"PLANET FITNESS INC CLASS A"
+]
+},
+{
+"cik": "0001637459",
+"ticker": "KHC",
+"names": [
+"KRAFT HEINZ"
+]
+},
+{
+"cik": "0001639300",
+"ticker": "OLLI",
+"names": [
+"OLLIES BARGAIN OUTLET HOLDINGS INC",
+"OLLIES BARGAIN OUTLET HOLDINGS"
+]
+},
+{
+"cik": "0001639438",
+"ticker": "CAVA",
+"names": [
+"CAVA GROUP INC",
+"CAVA GROUP"
+]
+},
+{
+"cik": "0001640147",
+"ticker": "SNOW",
+"names": [
+"SNOWFLAKE CLASS A",
+"SNOWFLAKE INC CLASS A",
+"SNOWFLAKE INC",
+"SNOWFLAKE"
+]
+},
+{
+"cik": "0001645590",
+"ticker": "HPE",
+"names": [
+"HEWLETT PACKARD ENTERPRISE"
+]
+},
+{
+"cik": "0001646972",
+"ticker": "ACI",
+"names": [
+"ALBERTSONS COMPANY INC CLASS A",
+"ALBERTSONS COMPANY CLASS A"
+]
+},
+{
+"cik": "0001647088",
+"ticker": "WSC",
+"names": [
+"WILLSCOT MOBILE MINI HOLDINGS CORP",
+"WILLSCOT HOLDINGS CORP CLASS A",
+"WILLSCOT HOLDINGS CLASS A"
+]
+},
+{
+"cik": "0001650164",
+"ticker": "TOST",
+"names": [
+"TOAST INC CLASS A",
+"TOAST CLASS A"
+]
+},
+{
+"cik": "0001650372",
+"ticker": "TEAM",
+"names": [
+"ATLASSIAN PLC CLASS A",
+"ATLASSIAN CORP PLC CLASS A",
+"ATLASSIAN CORP CLASS A"
+]
+},
+{
+"cik": "0001650729",
+"ticker": "SITE",
+"names": [
+"SITEONE LANDSCAPE SUPPLY INC"
+]
+},
+{
+"cik": "0001652044",
+"ticker": "GOOGL",
+"names": [
+"ALPHABET INC CLASS A",
+"ALPHABET CLASS A"
+]
+},
+{
+"cik": "0001652044",
+"ticker": "GOOG",
+"names": [
+"ALPHABET INC CLASS C",
+"ALPHABET CLASS C"
+]
+},
+{
+"cik": "0001653482",
+"ticker": "GTLB",
+"names": [
+"GITLAB INC CLASS A",
+"GITLAB CLASS A"
+]
+},
+{
+"cik": "0001658566",
+"ticker": "PR",
+"names": [
+"PERMIAN RESOURCES CORP CLASS A",
+"PERMIAN RESOURCES CLASS A"
+]
+},
+{
+"cik": "0001659166",
+"ticker": "FTV",
+"names": [
+"FORTIVE CORP",
+"FORTIVE"
+]
+},
+{
+"cik": "0001660134",
+"ticker": "OKTA",
+"names": [
+"OKTA INC CLASS A",
+"OKTA CLASS A"
+]
+},
+{
+"cik": "0001665918",
+"ticker": "USFD",
+"names": [
+"US FOODS HOLDING CORP",
+"US FOODS HOLDING"
+]
+},
+{
+"cik": "0001666700",
+"ticker": "DD",
+"names": [
+"DUPONT DE NEMOURS INC",
+"DUPONT DE NEMOURS"
+]
+},
+{
+"cik": "0001668397",
+"ticker": "MEDP",
+"names": [
+"MEDPACE HOLDINGS INC",
+"MEDPACE HOLDINGS"
+]
+},
+{
+"cik": "0001669162",
+"ticker": "KNSL",
+"names": [
+"KINSALE CAPITAL GROUP INC"
+]
+},
+{
+"cik": "0001670592",
+"ticker": "YETI",
+"names": [
+"YETI HOLDINGS INC",
+"YETI HOLDINGS"
+]
+},
+{
+"cik": "0001671933",
+"ticker": "TTD",
+"names": [
+"TRADE DESK INC CLASS A",
+"TRADE DESK CLASS A"
+]
+},
+{
+"cik": "0001674101",
+"ticker": "VRT",
+"names": [
+"VERTIV HOLDINGS CO",
+"VERTIV HOLDINGS CLASS A"
+]
+},
+{
+"cik": "0001674910",
+"ticker": "VVV",
+"names": [
+"VALVOLINE INC",
+"VALVOLINE"
+]
+},
+{
+"cik": "0001675149",
+"ticker": "AA",
+"names": [
+"ALCOA CORP"
+]
+},
+{
+"cik": "0001679273",
+"ticker": "LW",
+"names": [
+"LAMB WESTON HOLDINGS INC",
+"LAMB WESTON HOLDINGS"
+]
+},
+{
+"cik": "0001679788",
+"ticker": "COIN",
+"names": [
+"COINBASE GLOBAL INC CLASS A",
+"COINBASE GLOBAL CLASS A"
+]
+},
+{
+"cik": "0001681459",
+"ticker": "FTI",
+"names": [
+"TECHNIPFMC PLC"
+]
+},
+{
+"cik": "0001682852",
+"ticker": "MRNA",
+"names": [
+"MODERNA INC",
+"MODERNA"
+]
+},
+{
+"cik": "0001687229",
+"ticker": "INVH",
+"names": [
+"INVITATION HOMES INC",
+"INVITATION HOMES"
+]
+},
+{
+"cik": "0001690820",
+"ticker": "CVNA",
+"names": [
+"CARVANA CLASS A"
+]
+},
+{
+"cik": "0001692063",
+"ticker": "SNDR",
+"names": [
+"SCHNEIDER NATIONAL INC CLASS B",
+"SCHNEIDER NATIONAL CLASS B"
+]
+},
+{
+"cik": "0001692819",
+"ticker": "VST",
+"names": [
+"VISTRA ENERGY CORP",
+"VISTRA CORP",
+"VISTRA"
+]
+},
+{
+"cik": "0001699150",
+"ticker": "IR",
+"names": [
+"INGERSOLL RAND INC",
+"INGERSOLL RAND"
+]
+},
+{
+"cik": "0001701605",
+"ticker": "BKR",
+"names": [
+"BAKER HUGHES COMPANY",
+"BAKER HUGHES CLASS A"
+]
+},
+{
+"cik": "0001703056",
+"ticker": "ADT",
+"names": [
+"ADT INC"
+]
+},
+{
+"cik": "0001705696",
+"ticker": "VICI",
+"names": [
+"VICI PPTYS INC"
+]
+},
+{
+"cik": "0001707753",
+"ticker": "ESTC",
+"names": [
+"ELASTIC NV",
+"ELASTIC"
+]
+},
+{
+"cik": "0001707925",
+"ticker": "LIN",
+"names": [
+"LINDE PLC"
+]
+},
+{
+"cik": "0001711269",
+"ticker": "EVRG",
+"names": [
+"EVERGY INC",
+"EVERGY"
+]
+},
+{
+"cik": "0001713683",
+"ticker": "ZS",
+"names": [
+"ZSCALER INC",
+"ZSCALER"
+]
+},
+{
+"cik": "0001718512",
+"ticker": "GTES",
+"names": [
+"GATES INDUSTRIAL PLC"
+]
+},
+{
+"cik": "0001720635",
+"ticker": "NVT",
+"names": [
+"NVENT ELECTRIC PLC"
+]
+},
+{
+"cik": "0001722482",
+"ticker": "AVTR",
+"names": [
+"AVANTOR INC",
+"AVANTOR"
+]
+},
+{
+"cik": "0001722684",
+"ticker": "WH",
+"names": [
+"WYNDHAM HOTELS RESORTS INC",
+"WYNDHAM HOTELS RESORTS"
+]
+},
+{
+"cik": "0001734722",
+"ticker": "PATH",
+"names": [
+"UIPATH INC CLASS A"
+]
+},
+{
+"cik": "0001736297",
+"ticker": "ALAB",
+"names": [
+"ASTERA LABS INC",
+"ASTERA LABS"
+]
+},
+{
+"cik": "0001739104",
+"ticker": "ELAN",
+"names": [
+"ELANCO ANIMAL HEALTH INC",
+"ELANCO ANIMAL HEALTH"
+]
+},
+{
+"cik": "0001748790",
+"ticker": "AMCR",
+"names": [
+"AMCOR PLC"
+]
+},
+{
+"cik": "0001751008",
+"ticker": "APP",
+"names": [
+"APPLOVIN CORP CLASS A",
+"APPLOVIN CLASS A"
+]
+},
+{
+"cik": "0001751788",
+"ticker": "DOW",
+"names": [
+"DOW INC",
+"DOW"
+]
+},
+{
+"cik": "0001754301",
+"ticker": "FOXA",
+"names": [
+"FOX CORP CLASS A",
+"FOX CLASS A"
+]
+},
+{
+"cik": "0001754301",
+"ticker": "FOX",
+"names": [
+"FOX CORP CLASS B",
+"FOX CLASS B"
+]
+},
+{
+"cik": "0001755672",
+"ticker": "CTVA",
+"names": [
+"CORTEVA INC",
+"CORTEVA"
+]
+},
+{
+"cik": "0001757073",
+"ticker": "NVST",
+"names": [
+"ENVISTA HOLDINGS CORP",
+"ENVISTA HOLDINGS"
+]
+},
+{
+"cik": "0001758730",
+"ticker": "TW",
+"names": [
+"TRADEWEB MARKETS INC CLASS A"
+]
+},
+{
+"cik": "0001759509",
+"ticker": "LYFT",
+"names": [
+"LYFT INC CLASS A",
+"LYFT CLASS A"
+]
+},
+{
+"cik": "0001773383",
+"ticker": "DT",
+"names": [
+"DYNATRACE INC"
+]
+},
+{
+"cik": "0001781335",
+"ticker": "OTIS",
+"names": [
+"OTIS WORLDWIDE CORP",
+"OTIS WORLDWIDE"
+]
+},
+{
+"cik": "0001783180",
+"ticker": "CARR",
+"names": [
+"CARRIER GLOBAL CORP",
+"CARRIER GLOBAL"
+]
+},
+{
+"cik": "0001783398",
+"ticker": "UWMC",
+"names": [
+"UWM HOLDINGS CORP CLASS A",
+"UWM HOLDINGS CLASS A"
+]
+},
+{
+"cik": "0001783879",
+"ticker": "HOOD",
+"names": [
+"ROBINHOOD MARKETS INC CLASS A",
+"ROBINHOOD MARKETS CLASS A"
+]
+},
+{
+"cik": "0001786352",
+"ticker": "BILL",
+"names": [
+"BILL COM HOLDINGS INC",
+"BILL HOLDINGS INC",
+"BILL HOLDINGS"
+]
+},
+{
+"cik": "0001786431",
+"ticker": "REYN",
+"names": [
+"REYNOLDS CONSUMER PRODUCTS INC"
+]
+},
+{
+"cik": "0001786842",
+"ticker": "VNT",
+"names": [
+"VONTIER CORP",
+"VONTIER"
+]
+},
+{
+"cik": "0001792044",
+"ticker": "VTRS",
+"names": [
+"VIATRIS INC",
+"VIATRIS"
+]
+},
+{
+"cik": "0001792580",
+"ticker": "OVV",
+"names": [
+"OVINTIV INC",
+"OVINTIV"
+]
+},
+{
+"cik": "0001792789",
+"ticker": "DASH",
+"names": [
+"DOORDASH INC CLASS A",
+"DOORDASH CLASS A"
+]
+},
+{
+"cik": "0001794669",
+"ticker": "FOUR",
+"names": [
+"SHIFT4 PAYMENTS INC CLASS A",
+"SHIFT4 PAYMENTS CLASS A"
+]
+},
+{
+"cik": "0001796209",
+"ticker": "APG",
+"names": [
+"API GROUP CORP",
+"API GROUP"
+]
+},
+{
+"cik": "0001801368",
+"ticker": "MP",
+"names": [
+"MP MATERIALS CORP CLASS A",
+"MP MATERIALS CLASS A"
+]
+},
+{
+"cik": "0001802768",
+"ticker": "RPRX",
+"names": [
+"ROYALTY PHARMA PLC CLASS A"
+]
+},
+{
+"cik": "0001805284",
+"ticker": "RKT",
+"names": [
+"ROCKET COMPANIES INC CLASS A"
+]
+},
+{
+"cik": "0001810806",
+"ticker": "U",
+"names": [
+"UNITY SOFTWARE INC",
+"UNITY SOFTWARE"
+]
+},
+{
+"cik": "0001811074",
+"ticker": "TPL",
+"names": [
+"TEXAS PACIFIC LAND CORP",
+"TEXAS PACIFIC LAND"
+]
+},
+{
+"cik": "0001811414",
+"ticker": "QS",
+"names": [
+"QUANTUMSCAPE CORP CLASS A",
+"QUANTUMSCAPE CLASS A"
+]
+},
+{
+"cik": "0001818874",
+"ticker": "SOFI",
+"names": [
+"SOFI TECHNOLOGIES INC",
+"SOFI TECHNOLOGIES"
+]
+},
+{
+"cik": "0001820953",
+"ticker": "AFRM",
+"names": [
+"AFFIRM HOLDINGS INC CLASS A",
+"AFFIRM HOLDINGS CLASS A"
+]
+},
+{
+"cik": "0001821825",
+"ticker": "OGN",
+"names": [
+"ORGANON"
+]
+},
+{
+"cik": "0001822479",
+"ticker": "SHC",
+"names": [
+"SOTERA HEALTH COMPANY"
+]
+},
+{
+"cik": "0001823945",
+"ticker": "OWL",
+"names": [
+"BLUE OWL CAPITAL INC CLASS A",
+"BLUE OWL CAPITAL CLASS A"
+]
+},
+{
+"cik": "0001834584",
+"ticker": "CPNG",
+"names": [
+"COUPANG INC CLASS A",
+"COUPANG CLASS A"
+]
+},
+{
+"cik": "0001834622",
+"ticker": "HAYW",
+"names": [
+"HAYWARD HOLDINGS INC",
+"HAYWARD HOLDINGS"
+]
+},
+{
+"cik": "0001842022",
+"ticker": "DTM",
+"names": [
+"DT MIDSTREAM INC",
+"DT MIDSTREAM"
+]
+},
+{
+"cik": "0001849253",
+"ticker": "RYAN",
+"names": [
+"RYAN SPECIALTY HOLDINGS INC CLASS",
+"RYAN SPECIALTY HOLDINGS CLASS A"
+]
+},
+{
+"cik": "0001852244",
+"ticker": "GXO",
+"names": [
+"GXO LOGISTICS INC",
+"GXO LOGISTICS"
+]
+},
+{
+"cik": "0001856525",
+"ticker": "CNM",
+"names": [
+"CORE & MAIN INC CLASS A"
+]
+},
+{
+"cik": "0001866581",
+"ticker": "BROS",
+"names": [
+"DUTCH BROS INC CLASS A",
+"DUTCH BROS CLASS A"
+]
+},
+{
+"cik": "0001867072",
+"ticker": "KD",
+"names": [
+"KYNDRYL HOLDINGS INC",
+"KYNDRYL HOLDINGS"
+]
+},
+{
+"cik": "0001868275",
+"ticker": "CEG",
+"names": [
+"CONSTELLATION ENERGY CORP"
+]
+},
+{
+"cik": "0001874178",
+"ticker": "RIVN",
+"names": [
+"RIVIAN AUTOMOTIVE INC CLASS A",
+"RIVIAN AUTOMOTIVE CLASS A"
+]
+},
+{
+"cik": "0001877322",
+"ticker": "ESAB",
+"names": [
+"ESAB CORP"
+]
+},
+{
+"cik": "0001880661",
+"ticker": "TPG",
+"names": [
+"TPG INC CLASS A"
+]
+},
+{
+"cik": "0001915657",
+"ticker": "DINO",
+"names": [
+"HF SINCLAIR CORP",
+"HF SINCLAIR"
+]
+},
+{
+"cik": "0001932393",
+"ticker": "GEHC",
+"names": [
+"GE HEALTHCARE TECHNOLOGIES",
+"GE HEALTHCARE TECHNOLOGIES INC"
+]
+},
+{
+"cik": "0001944013",
+"ticker": "CR",
+"names": [
+"CRANE"
+]
+},
+{
+"cik": "0001944048",
+"ticker": "KVUE",
+"names": [
+"KENVUE INC",
+"KENVUE"
+]
+},
+{
+"cik": "0001957132",
+"ticker": "SN",
+"names": [
+"SHARKNINJA INC",
+"SHARKNINJA"
+]
+},
+{
+"cik": "0001964738",
+"ticker": "SOLV",
+"names": [
+"SOLVENTUM CORP",
+"SOLVENTUM"
+]
+},
+{
+"cik": "0001967680",
+"ticker": "VLTO",
+"names": [
+"VERALTO CORP",
+"VERALTO"
+]
+},
+{
+"cik": "0001973266",
+"ticker": "TKO",
+"names": [
+"TKO GROUP HOLDINGS INC CLASS A"
+]
+},
+{
+"cik": "0001981792",
+"ticker": "HHH",
+"names": [
+"HOWARD HUGHES HOLDINGS INC"
+]
+},
+{
+"cik": "0001996810",
+"ticker": "GEV",
+"names": [
+"GE VERNOVA INC",
+"GE VERNOVA"
+]
+},
+{
+"cik": "0002000178",
+"ticker": "LOAR",
+"names": [
+"LOAR HOLDINGS INC",
+"LOAR HOLDINGS"
+]
+}
+]

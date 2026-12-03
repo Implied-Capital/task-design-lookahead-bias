@@ -1,0 +1,49 @@
+{
+ "task": "forecast_strict",
+ "model": "claude-opus-4-5",
+ "cik": "0001404912",
+ "ticker": "KKR",
+ "cutoff": "2025-06-15",
+ "answer": {
+  "forecast_return_pct": 4.5,
+  "prob_up": 0.58
+ },
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 880,
+  "cache_read_input_tokens": 26557,
+  "output_tokens": 893,
+  "output_tokens_details": {
+   "thinking_tokens": 860
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 880,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 10,
+    "output_tokens": 893,
+    "cache_read_input_tokens": 26557,
+    "cache_creation_input_tokens": 880,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 880
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "models_used": [
+  "claude-opus-4-5"
+ ]
+}

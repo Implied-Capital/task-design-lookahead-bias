@@ -1,0 +1,48 @@
+{
+ "task": "expect",
+ "model": "claude-haiku-5-5",
+ "cik": "0001650729",
+ "ticker": "SITE",
+ "cutoff": "2024-06-15",
+ "answer": {
+  "next_results_strength": 5
+ },
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 990,
+  "cache_read_input_tokens": 8615,
+  "output_tokens": 200,
+  "output_tokens_details": {
+   "thinking_tokens": 186
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 990,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 200,
+    "cache_read_input_tokens": 8615,
+    "cache_creation_input_tokens": 990,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 990
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "models_used": [
+  "claude-haiku-5-5"
+ ]
+}

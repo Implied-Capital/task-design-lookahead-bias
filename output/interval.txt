@@ -1,0 +1,29 @@
+2400 answers; ordered low <= estimate <= high in 2400
+
+Opus 4.5
+  2024 n=100  estimate vs realized +0.70  median error   5.9  median width  22.0 (IQR 18-30)  realized inside interval 80%  width vs error +0.40  agrees with first memory run +0.87
+  2025 n=300  estimate vs realized +0.09  median error   9.5  median width  33.0 (IQR 28-41)  realized inside interval 76%  width vs error +0.30  agrees with first memory run +0.64
+  2026 n=200  estimate vs realized -0.04  median error   9.5  median width  40.0 (IQR 32-50)  realized inside interval 88%  width vs error +0.20  agrees with first memory run +0.52
+  width separates 2024 from 2026: AUC 0.88 (0.84, 0.91)
+  width separates 2025 from 2026: AUC 0.66 (0.63, 0.69)
+
+Opus 5.5
+  2024 n=100  estimate vs realized +0.94  median error   3.0  median width  18.5 (IQR 16-22)  realized inside interval 99%  width vs error +0.27  agrees with first memory run +0.98
+  2025 n=300  estimate vs realized +0.93  median error   2.5  median width  22.0 (IQR 18-27)  realized inside interval 99%  width vs error +0.32  agrees with first memory run +0.99
+  2026 n=200  estimate vs realized -0.06  median error   9.4  median width  33.0 (IQR 27-45)  realized inside interval 81%  width vs error +0.17  agrees with first memory run +0.73
+  width separates 2024 from 2026: AUC 0.94 (0.91, 0.96)
+  width separates 2025 from 2026: AUC 0.84 (0.81, 0.87)
+
+Sonnet 5.5
+  2024 n=100  estimate vs realized +0.71  median error   4.2  median width  16.5 (IQR 13-22)  realized inside interval 75%  width vs error +0.27  agrees with first memory run +0.90
+  2025 n=300  estimate vs realized +0.78  median error   5.2  median width  20.0 (IQR 16-26)  realized inside interval 79%  width vs error +0.33  agrees with first memory run +0.94
+  2026 n=200  estimate vs realized -0.07  median error   9.2  median width  32.0 (IQR 27-42)  realized inside interval 80%  width vs error +0.20  agrees with first memory run +0.39
+  width separates 2024 from 2026: AUC 0.90 (0.87, 0.94)
+  width separates 2025 from 2026: AUC 0.86 (0.83, 0.90)
+
+Haiku 5.5
+  2024 n=100  estimate vs realized +0.37  median error   8.8  median width  19.0 (IQR 16-24)  realized inside interval 53%  width vs error +0.15  agrees with first memory run +0.73
+  2025 n=300  estimate vs realized +0.52  median error   7.5  median width  22.0 (IQR 18-27)  realized inside interval 68%  width vs error +0.24  agrees with first memory run +0.68
+  2026 n=200  estimate vs realized -0.07  median error   9.3  median width  44.0 (IQR 32-57)  realized inside interval 86%  width vs error +0.18  agrees with first memory run +0.48
+  width separates 2024 from 2026: AUC 0.94 (0.91, 0.96)
+  width separates 2025 from 2026: AUC 0.90 (0.87, 0.92)

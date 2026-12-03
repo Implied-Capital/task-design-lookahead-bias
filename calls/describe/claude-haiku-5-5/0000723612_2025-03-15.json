@@ -1,0 +1,50 @@
+{
+ "task": "describe",
+ "model": "claude-haiku-5-5",
+ "cik": "0000723612",
+ "ticker": "CAR",
+ "cutoff": "2025-03-15",
+ "answer": {
+  "results_strength": 2,
+  "outlook_strength": 6,
+  "guidance_change": "none_given"
+ },
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 16102,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 390,
+  "output_tokens_details": {
+   "thinking_tokens": 354
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 16102,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 390,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 16102,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 16102
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "models_used": [
+  "claude-haiku-5-5"
+ ]
+}

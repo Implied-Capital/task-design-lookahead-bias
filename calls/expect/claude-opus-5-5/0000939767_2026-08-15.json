@@ -1,0 +1,48 @@
+{
+ "task": "expect",
+ "model": "claude-opus-5-5",
+ "cik": "0000939767",
+ "ticker": "EXEL",
+ "cutoff": "2026-08-15",
+ "answer": {
+  "next_results_strength": 6
+ },
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 947,
+  "cache_read_input_tokens": 11050,
+  "output_tokens": 189,
+  "output_tokens_details": {
+   "thinking_tokens": 175
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 947,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "global",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 189,
+    "cache_read_input_tokens": 11050,
+    "cache_creation_input_tokens": 947,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 947
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "models_used": [
+  "claude-opus-5-5"
+ ]
+}

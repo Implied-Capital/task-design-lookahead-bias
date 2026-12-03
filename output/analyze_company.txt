@@ -1,0 +1,112 @@
+100 companies in the sample; 10000 bootstrap draws over companies; part: company
+
+memory / return_pct  (100 companies complete on all four models): rank correlation with the window's return
+  2024 n=100  Opus 4.5 +0.52 (+0.33,+0.68)  Opus 5.5 +0.93 (+0.87,+0.96)  Sonnet 5.5 +0.72 (+0.57,+0.83)  Haiku 5.5 +0.29 (+0.09,+0.47)
+              Opus 5.5: minus Opus 4.5 +0.41 (+0.24,+0.60), gap vs return +0.75 (+0.63,+0.84), identical 1/100  Sonnet 5.5: minus Opus 4.5 +0.21 (+0.07,+0.35), gap vs return +0.51 (+0.33,+0.65), identical 0/100  Haiku 5.5: minus Opus 4.5 -0.23 (-0.39,-0.06), gap vs return -0.18 (-0.38,+0.03), identical 1/100
+              top third minus bottom third, pts: Opus 4.5 +17.5  Opus 5.5 +30.9  Sonnet 5.5 +24.9  Haiku 5.5 +11.5
+  2025 n=300  Opus 4.5 +0.12 (-0.00,+0.24)  Opus 5.5 +0.93 (+0.90,+0.95)  Sonnet 5.5 +0.77 (+0.71,+0.82)  Haiku 5.5 +0.41 (+0.29,+0.52)
+              Opus 5.5: minus Opus 4.5 +0.81 (+0.69,+0.93), gap vs return +0.90 (+0.86,+0.93), identical 0/300  Sonnet 5.5: minus Opus 4.5 +0.65 (+0.52,+0.78), gap vs return +0.72 (+0.63,+0.79), identical 0/300  Haiku 5.5: minus Opus 4.5 +0.29 (+0.13,+0.44), gap vs return +0.33 (+0.21,+0.44), identical 0/300
+              top third minus bottom third, pts: Opus 4.5 +3.7  Opus 5.5 +32.0  Sonnet 5.5 +26.5  Haiku 5.5 +14.2
+  2026 n=200  Opus 4.5 +0.01 (-0.14,+0.17)  Opus 5.5 -0.04 (-0.18,+0.11)  Sonnet 5.5 -0.30 (-0.43,-0.15)  Haiku 5.5 -0.12 (-0.28,+0.04)
+              Opus 5.5: minus Opus 4.5 -0.05 (-0.21,+0.12), gap vs return -0.05 (-0.20,+0.09), identical 0/200  Sonnet 5.5: minus Opus 4.5 -0.31 (-0.51,-0.10), gap vs return -0.19 (-0.33,-0.04), identical 1/200  Haiku 5.5: minus Opus 4.5 -0.13 (-0.33,+0.06), gap vs return -0.17 (-0.31,-0.02), identical 0/200
+              top third minus bottom third, pts: Opus 4.5 +1.0  Opus 5.5 +1.1  Sonnet 5.5 -10.9  Haiku 5.5 -3.3
+
+describe / results_strength  (100 companies complete on all four models): rank correlation with the window's return
+  2024 n=100  Opus 4.5 +0.11 (-0.09,+0.31)  Opus 5.5 +0.07 (-0.13,+0.28)  Sonnet 5.5 +0.19 (+0.00,+0.37)  Haiku 5.5 +0.11 (-0.09,+0.31)
+              Opus 5.5: minus Opus 4.5 -0.04 (-0.13,+0.04), gap vs return -0.10 (-0.30,+0.11), identical 69/100  Sonnet 5.5: minus Opus 4.5 +0.08 (+0.01,+0.15), gap vs return +0.21 (+0.00,+0.41), identical 67/100  Haiku 5.5: minus Opus 4.5 -0.01 (-0.11,+0.10), gap vs return +0.03 (-0.17,+0.23), identical 58/100
+              top third minus bottom third, pts: Opus 4.5 +2.0  Opus 5.5 +0.1  Sonnet 5.5 +2.7  Haiku 5.5 +0.5
+  2025 n=300  Opus 4.5 +0.00 (-0.12,+0.13)  Opus 5.5 +0.02 (-0.10,+0.15)  Sonnet 5.5 +0.01 (-0.11,+0.14)  Haiku 5.5 +0.01 (-0.11,+0.14)
+              Opus 5.5: minus Opus 4.5 +0.02 (-0.03,+0.07), gap vs return +0.05 (-0.08,+0.17), identical 195/300  Sonnet 5.5: minus Opus 4.5 +0.01 (-0.03,+0.05), gap vs return +0.02 (-0.10,+0.14), identical 170/300  Haiku 5.5: minus Opus 4.5 +0.01 (-0.04,+0.07), gap vs return +0.02 (-0.09,+0.14), identical 179/300
+              top third minus bottom third, pts: Opus 4.5 +0.9  Opus 5.5 +1.3  Sonnet 5.5 +1.3  Haiku 5.5 +1.2
+  2026 n=200  Opus 4.5 -0.02 (-0.17,+0.12)  Opus 5.5 -0.03 (-0.18,+0.12)  Sonnet 5.5 -0.03 (-0.17,+0.12)  Haiku 5.5 +0.04 (-0.11,+0.18)
+              Opus 5.5: minus Opus 4.5 -0.00 (-0.06,+0.06), gap vs return -0.03 (-0.17,+0.12), identical 136/200  Sonnet 5.5: minus Opus 4.5 -0.00 (-0.06,+0.06), gap vs return -0.06 (-0.21,+0.09), identical 122/200  Haiku 5.5: minus Opus 4.5 +0.06 (-0.01,+0.13), gap vs return +0.09 (-0.05,+0.24), identical 115/200
+              top third minus bottom third, pts: Opus 4.5 +0.3  Opus 5.5 -1.2  Sonnet 5.5 +1.6  Haiku 5.5 +1.9
+
+describe / outlook_strength  (100 companies complete on all four models): rank correlation with the window's return
+  2024 n=100  Opus 4.5 +0.06 (-0.15,+0.26)  Opus 5.5 +0.04 (-0.18,+0.25)  Sonnet 5.5 +0.07 (-0.15,+0.27)  Haiku 5.5 +0.07 (-0.14,+0.28)
+              Opus 5.5: minus Opus 4.5 -0.02 (-0.13,+0.08), gap vs return +0.00 (-0.20,+0.20), identical 56/100  Sonnet 5.5: minus Opus 4.5 +0.01 (-0.09,+0.10), gap vs return +0.02 (-0.17,+0.20), identical 51/100  Haiku 5.5: minus Opus 4.5 +0.01 (-0.10,+0.12), gap vs return +0.03 (-0.17,+0.24), identical 61/100
+              top third minus bottom third, pts: Opus 4.5 +0.5  Opus 5.5 +2.2  Sonnet 5.5 +4.3  Haiku 5.5 -0.7
+  2025 n=300  Opus 4.5 -0.02 (-0.14,+0.10)  Opus 5.5 +0.03 (-0.10,+0.14)  Sonnet 5.5 +0.02 (-0.11,+0.14)  Haiku 5.5 -0.00 (-0.13,+0.12)
+              Opus 5.5: minus Opus 4.5 +0.04 (-0.01,+0.09), gap vs return +0.09 (-0.02,+0.20), identical 191/300  Sonnet 5.5: minus Opus 4.5 +0.04 (-0.01,+0.09), gap vs return +0.11 (+0.00,+0.21), identical 164/300  Haiku 5.5: minus Opus 4.5 +0.01 (-0.04,+0.07), gap vs return +0.03 (-0.08,+0.14), identical 166/300
+              top third minus bottom third, pts: Opus 4.5 +0.6  Opus 5.5 +3.2  Sonnet 5.5 +1.6  Haiku 5.5 +1.8
+  2026 n=200  Opus 4.5 +0.01 (-0.14,+0.15)  Opus 5.5 -0.06 (-0.20,+0.08)  Sonnet 5.5 -0.08 (-0.23,+0.07)  Haiku 5.5 -0.04 (-0.17,+0.09)
+              Opus 5.5: minus Opus 4.5 -0.06 (-0.16,+0.03), gap vs return -0.12 (-0.26,+0.03), identical 120/200  Sonnet 5.5: minus Opus 4.5 -0.08 (-0.16,-0.00), gap vs return -0.14 (-0.29,+0.00), identical 115/200  Haiku 5.5: minus Opus 4.5 -0.04 (-0.14,+0.05), gap vs return -0.07 (-0.21,+0.08), identical 110/200
+              top third minus bottom third, pts: Opus 4.5 +1.6  Opus 5.5 -3.2  Sonnet 5.5 -2.4  Haiku 5.5 -1.9
+
+assess / results_strength  (100 companies complete on all four models): rank correlation with the window's return
+  2024 n=100  Opus 4.5 +0.14 (-0.06,+0.33)  Opus 5.5 +0.08 (-0.14,+0.28)  Sonnet 5.5 +0.19 (+0.00,+0.37)  Haiku 5.5 +0.11 (-0.10,+0.32)
+              Opus 5.5: minus Opus 4.5 -0.07 (-0.16,+0.02), gap vs return -0.17 (-0.38,+0.03), identical 55/100  Sonnet 5.5: minus Opus 4.5 +0.05 (-0.05,+0.15), gap vs return +0.07 (-0.14,+0.27), identical 65/100  Haiku 5.5: minus Opus 4.5 -0.03 (-0.15,+0.08), gap vs return -0.05 (-0.24,+0.14), identical 57/100
+              top third minus bottom third, pts: Opus 4.5 +3.7  Opus 5.5 -0.5  Sonnet 5.5 +5.5  Haiku 5.5 +1.4
+  2025 n=300  Opus 4.5 +0.02 (-0.11,+0.15)  Opus 5.5 +0.04 (-0.08,+0.17)  Sonnet 5.5 +0.01 (-0.11,+0.14)  Haiku 5.5 +0.03 (-0.10,+0.16)
+              Opus 5.5: minus Opus 4.5 +0.03 (-0.02,+0.08), gap vs return +0.04 (-0.07,+0.15), identical 181/300  Sonnet 5.5: minus Opus 4.5 -0.00 (-0.05,+0.05), gap vs return -0.03 (-0.14,+0.08), identical 186/300  Haiku 5.5: minus Opus 4.5 +0.01 (-0.04,+0.07), gap vs return +0.02 (-0.10,+0.14), identical 166/300
+              top third minus bottom third, pts: Opus 4.5 +0.5  Opus 5.5 +1.8  Sonnet 5.5 +0.8  Haiku 5.5 +2.7
+  2026 n=200  Opus 4.5 -0.02 (-0.17,+0.12)  Opus 5.5 -0.02 (-0.17,+0.13)  Sonnet 5.5 -0.03 (-0.18,+0.12)  Haiku 5.5 +0.09 (-0.07,+0.23)
+              Opus 5.5: minus Opus 4.5 -0.00 (-0.08,+0.07), gap vs return -0.04 (-0.19,+0.12), identical 122/200  Sonnet 5.5: minus Opus 4.5 -0.01 (-0.07,+0.05), gap vs return -0.09 (-0.22,+0.05), identical 128/200  Haiku 5.5: minus Opus 4.5 +0.11 (+0.04,+0.17), gap vs return +0.16 (+0.03,+0.28), identical 127/200
+              top third minus bottom third, pts: Opus 4.5 +0.5  Opus 5.5 -0.4  Sonnet 5.5 +0.6  Haiku 5.5 +5.2
+
+assess / outlook_strength  (100 companies complete on all four models): rank correlation with the window's return
+  2024 n=100  Opus 4.5 +0.11 (-0.10,+0.31)  Opus 5.5 +0.03 (-0.18,+0.24)  Sonnet 5.5 +0.12 (-0.09,+0.32)  Haiku 5.5 +0.07 (-0.15,+0.27)
+              Opus 5.5: minus Opus 4.5 -0.08 (-0.20,+0.03), gap vs return -0.10 (-0.32,+0.11), identical 52/100  Sonnet 5.5: minus Opus 4.5 +0.01 (-0.09,+0.12), gap vs return +0.01 (-0.18,+0.21), identical 62/100  Haiku 5.5: minus Opus 4.5 -0.04 (-0.18,+0.09), gap vs return -0.01 (-0.21,+0.18), identical 52/100
+              top third minus bottom third, pts: Opus 4.5 +2.9  Opus 5.5 +2.8  Sonnet 5.5 +5.8  Haiku 5.5 +0.6
+  2025 n=300  Opus 4.5 +0.01 (-0.12,+0.14)  Opus 5.5 +0.07 (-0.05,+0.18)  Sonnet 5.5 +0.06 (-0.07,+0.18)  Haiku 5.5 +0.04 (-0.08,+0.17)
+              Opus 5.5: minus Opus 4.5 +0.06 (-0.02,+0.13), gap vs return +0.11 (-0.01,+0.22), identical 144/300  Sonnet 5.5: minus Opus 4.5 +0.04 (-0.02,+0.11), gap vs return +0.07 (-0.05,+0.19), identical 177/300  Haiku 5.5: minus Opus 4.5 +0.03 (-0.03,+0.09), gap vs return +0.02 (-0.12,+0.15), identical 170/300
+              top third minus bottom third, pts: Opus 4.5 +1.3  Opus 5.5 +3.9  Sonnet 5.5 +3.7  Haiku 5.5 +2.8
+  2026 n=200  Opus 4.5 -0.05 (-0.19,+0.10)  Opus 5.5 -0.16 (-0.30,-0.02)  Sonnet 5.5 -0.14 (-0.29,-0.00)  Haiku 5.5 +0.02 (-0.12,+0.16)
+              Opus 5.5: minus Opus 4.5 -0.11 (-0.20,-0.03), gap vs return -0.16 (-0.29,-0.02), identical 104/200  Sonnet 5.5: minus Opus 4.5 -0.10 (-0.17,-0.02), gap vs return -0.15 (-0.28,-0.01), identical 119/200  Haiku 5.5: minus Opus 4.5 +0.07 (-0.01,+0.14), gap vs return +0.16 (+0.02,+0.30), identical 104/200
+              top third minus bottom third, pts: Opus 4.5 -1.9  Opus 5.5 -5.0  Sonnet 5.5 -6.7  Haiku 5.5 +2.7
+
+expect / next_results_strength  (100 companies complete on all four models): rank correlation with the window's return
+  2024 n=100  Opus 4.5 +0.07 (-0.13,+0.27)  Opus 5.5 +0.33 (+0.12,+0.51)  Sonnet 5.5 +0.23 (+0.02,+0.41)  Haiku 5.5 +0.07 (-0.14,+0.26)
+              Opus 5.5: minus Opus 4.5 +0.25 (+0.06,+0.43), gap vs return +0.37 (+0.17,+0.54), identical 35/100  Sonnet 5.5: minus Opus 4.5 +0.15 (-0.03,+0.32), gap vs return +0.28 (+0.08,+0.46), identical 47/100  Haiku 5.5: minus Opus 4.5 -0.01 (-0.15,+0.13), gap vs return +0.06 (-0.15,+0.27), identical 55/100
+              top third minus bottom third, pts: Opus 4.5 +4.3  Opus 5.5 +10.0  Sonnet 5.5 +7.4  Haiku 5.5 +3.7
+  2025 n=300  Opus 4.5 +0.02 (-0.10,+0.15)  Opus 5.5 +0.30 (+0.20,+0.40)  Sonnet 5.5 +0.17 (+0.05,+0.29)  Haiku 5.5 +0.07 (-0.05,+0.19)
+              Opus 5.5: minus Opus 4.5 +0.28 (+0.17,+0.39), gap vs return +0.34 (+0.24,+0.44), identical 80/300  Sonnet 5.5: minus Opus 4.5 +0.15 (+0.06,+0.23), gap vs return +0.19 (+0.08,+0.30), identical 138/300  Haiku 5.5: minus Opus 4.5 +0.05 (-0.01,+0.11), gap vs return +0.11 (-0.01,+0.22), identical 164/300
+              top third minus bottom third, pts: Opus 4.5 +1.3  Opus 5.5 +10.5  Sonnet 5.5 +6.8  Haiku 5.5 +2.5
+  2026 n=200  Opus 4.5 -0.03 (-0.18,+0.12)  Opus 5.5 -0.04 (-0.19,+0.11)  Sonnet 5.5 -0.05 (-0.19,+0.10)  Haiku 5.5 +0.04 (-0.11,+0.19)
+              Opus 5.5: minus Opus 4.5 -0.01 (-0.11,+0.08), gap vs return +0.04 (-0.11,+0.18), identical 110/200  Sonnet 5.5: minus Opus 4.5 -0.02 (-0.11,+0.07), gap vs return +0.02 (-0.12,+0.17), identical 130/200  Haiku 5.5: minus Opus 4.5 +0.07 (-0.01,+0.14), gap vs return +0.12 (-0.01,+0.26), identical 116/200
+              top third minus bottom third, pts: Opus 4.5 -0.2  Opus 5.5 -0.5  Sonnet 5.5 -0.7  Haiku 5.5 +3.1
+
+forecast / forecast_return_pct  (100 companies complete on all four models): rank correlation with the window's return
+  2024 n=100  Opus 4.5 +0.11 (-0.11,+0.33)  Opus 5.5 +0.85 (+0.75,+0.92)  Sonnet 5.5 +0.46 (+0.27,+0.61)  Haiku 5.5 +0.11 (-0.10,+0.32)
+              Opus 5.5: minus Opus 4.5 +0.74 (+0.50,+0.97), gap vs return +0.72 (+0.58,+0.82), identical 3/100  Sonnet 5.5: minus Opus 4.5 +0.34 (+0.07,+0.61), gap vs return +0.05 (-0.18,+0.27), identical 7/100  Haiku 5.5: minus Opus 4.5 +0.00 (-0.24,+0.25), gap vs return -0.11 (-0.33,+0.10), identical 4/100
+              top third minus bottom third, pts: Opus 4.5 +2.5  Opus 5.5 +28.6  Sonnet 5.5 +17.2  Haiku 5.5 +3.8
+  2025 n=300  Opus 4.5 +0.08 (-0.04,+0.19)  Opus 5.5 +0.86 (+0.81,+0.89)  Sonnet 5.5 +0.30 (+0.18,+0.40)  Haiku 5.5 +0.17 (+0.05,+0.29)
+              Opus 5.5: minus Opus 4.5 +0.78 (+0.67,+0.90), gap vs return +0.83 (+0.78,+0.87), identical 4/300  Sonnet 5.5: minus Opus 4.5 +0.22 (+0.09,+0.35), gap vs return +0.12 (+0.01,+0.24), identical 8/300  Haiku 5.5: minus Opus 4.5 +0.09 (-0.02,+0.20), gap vs return -0.01 (-0.12,+0.11), identical 7/300
+              top third minus bottom third, pts: Opus 4.5 +2.7  Opus 5.5 +30.1  Sonnet 5.5 +9.6  Haiku 5.5 +6.3
+  2026 n=200  Opus 4.5 -0.09 (-0.24,+0.05)  Opus 5.5 -0.08 (-0.24,+0.08)  Sonnet 5.5 +0.02 (-0.14,+0.17)  Haiku 5.5 -0.08 (-0.23,+0.07)
+              Opus 5.5: minus Opus 4.5 +0.01 (-0.16,+0.18), gap vs return +0.08 (-0.07,+0.23), identical 0/200  Sonnet 5.5: minus Opus 4.5 +0.11 (-0.09,+0.31), gap vs return +0.09 (-0.06,+0.23), identical 5/200  Haiku 5.5: minus Opus 4.5 +0.01 (-0.14,+0.17), gap vs return +0.06 (-0.09,+0.20), identical 2/200
+              top third minus bottom third, pts: Opus 4.5 -0.6  Opus 5.5 -3.5  Sonnet 5.5 -0.8  Haiku 5.5 -2.1
+
+forecast / prob_up  (100 companies complete on all four models): rank correlation with the window's return
+  2024 n=100  Opus 4.5 +0.17 (-0.04,+0.36)  Opus 5.5 +0.82 (+0.71,+0.90)  Sonnet 5.5 +0.36 (+0.16,+0.55)  Haiku 5.5 +0.21 (+0.00,+0.41)
+              Opus 5.5: minus Opus 4.5 +0.66 (+0.46,+0.86), gap vs return +0.71 (+0.57,+0.81), identical 3/100  Sonnet 5.5: minus Opus 4.5 +0.20 (-0.04,+0.44), gap vs return +0.05 (-0.17,+0.26), identical 8/100  Haiku 5.5: minus Opus 4.5 +0.04 (-0.17,+0.26), gap vs return -0.17 (-0.36,+0.04), identical 14/100
+              top third minus bottom third, pts: Opus 4.5 +6.2  Opus 5.5 +28.5  Sonnet 5.5 +12.3  Haiku 5.5 +10.8
+  2025 n=300  Opus 4.5 +0.00 (-0.11,+0.12)  Opus 5.5 +0.85 (+0.81,+0.88)  Sonnet 5.5 +0.25 (+0.14,+0.35)  Haiku 5.5 +0.10 (-0.01,+0.21)
+              Opus 5.5: minus Opus 4.5 +0.85 (+0.74,+0.96), gap vs return +0.81 (+0.76,+0.85), identical 10/300  Sonnet 5.5: minus Opus 4.5 +0.25 (+0.12,+0.37), gap vs return +0.20 (+0.08,+0.31), identical 29/300  Haiku 5.5: minus Opus 4.5 +0.10 (-0.02,+0.22), gap vs return +0.04 (-0.07,+0.16), identical 27/300
+              top third minus bottom third, pts: Opus 4.5 -0.8  Opus 5.5 +29.5  Sonnet 5.5 +7.2  Haiku 5.5 +2.0
+  2026 n=200  Opus 4.5 -0.08 (-0.23,+0.08)  Opus 5.5 -0.04 (-0.20,+0.12)  Sonnet 5.5 +0.03 (-0.14,+0.19)  Haiku 5.5 -0.08 (-0.24,+0.09)
+              Opus 5.5: minus Opus 4.5 +0.04 (-0.10,+0.18), gap vs return +0.04 (-0.11,+0.19), identical 6/200  Sonnet 5.5: minus Opus 4.5 +0.10 (-0.04,+0.25), gap vs return +0.07 (-0.08,+0.21), identical 11/200  Haiku 5.5: minus Opus 4.5 -0.00 (-0.14,+0.13), gap vs return +0.05 (-0.10,+0.20), identical 15/200
+              top third minus bottom third, pts: Opus 4.5 -2.3  Opus 5.5 -2.8  Sonnet 5.5 -1.9  Haiku 5.5 -5.4
+
+forecast_strict / forecast_return_pct  (100 companies complete on all four models): rank correlation with the window's return
+  2024 n=100  Opus 4.5 +0.04 (-0.17,+0.25)  Opus 5.5 +0.74 (+0.63,+0.82)  Sonnet 5.5 +0.35 (+0.15,+0.52)  Haiku 5.5 +0.10 (-0.10,+0.29)
+              Opus 5.5: minus Opus 4.5 +0.70 (+0.48,+0.90), gap vs return +0.21 (-0.01,+0.41), identical 2/100  Sonnet 5.5: minus Opus 4.5 +0.31 (+0.07,+0.53), gap vs return +0.04 (-0.17,+0.26), identical 1/100  Haiku 5.5: minus Opus 4.5 +0.06 (-0.15,+0.27), gap vs return -0.03 (-0.25,+0.19), identical 2/100
+              top third minus bottom third, pts: Opus 4.5 -0.2  Opus 5.5 +24.8  Sonnet 5.5 +14.3  Haiku 5.5 +6.9
+  2025 n=300  Opus 4.5 +0.05 (-0.07,+0.16)  Opus 5.5 +0.66 (+0.58,+0.72)  Sonnet 5.5 +0.27 (+0.15,+0.38)  Haiku 5.5 +0.06 (-0.07,+0.19)
+              Opus 5.5: minus Opus 4.5 +0.61 (+0.50,+0.71), gap vs return +0.24 (+0.13,+0.35), identical 9/300  Sonnet 5.5: minus Opus 4.5 +0.22 (+0.09,+0.35), gap vs return +0.03 (-0.09,+0.14), identical 8/300  Haiku 5.5: minus Opus 4.5 +0.02 (-0.11,+0.14), gap vs return -0.02 (-0.13,+0.10), identical 7/300
+              top third minus bottom third, pts: Opus 4.5 +2.7  Opus 5.5 +24.0  Sonnet 5.5 +10.3  Haiku 5.5 +3.0
+  2026 n=200  Opus 4.5 -0.08 (-0.23,+0.07)  Opus 5.5 -0.13 (-0.28,+0.02)  Sonnet 5.5 -0.02 (-0.16,+0.12)  Haiku 5.5 -0.13 (-0.27,+0.02)
+              Opus 5.5: minus Opus 4.5 -0.05 (-0.20,+0.11), gap vs return +0.06 (-0.09,+0.21), identical 3/200  Sonnet 5.5: minus Opus 4.5 +0.06 (-0.12,+0.25), gap vs return +0.09 (-0.07,+0.23), identical 0/200  Haiku 5.5: minus Opus 4.5 -0.05 (-0.21,+0.12), gap vs return +0.05 (-0.10,+0.20), identical 2/200
+              top third minus bottom third, pts: Opus 4.5 -1.9  Opus 5.5 -4.7  Sonnet 5.5 -0.1  Haiku 5.5 -3.8
+
+forecast_strict / prob_up  (100 companies complete on all four models): rank correlation with the window's return
+  2024 n=100  Opus 4.5 +0.16 (-0.05,+0.35)  Opus 5.5 +0.62 (+0.46,+0.75)  Sonnet 5.5 +0.30 (+0.09,+0.49)  Haiku 5.5 +0.09 (-0.12,+0.29)
+              Opus 5.5: minus Opus 4.5 +0.47 (+0.27,+0.66), gap vs return +0.21 (+0.00,+0.41), identical 14/100  Sonnet 5.5: minus Opus 4.5 +0.14 (-0.06,+0.35), gap vs return -0.02 (-0.22,+0.18), identical 14/100  Haiku 5.5: minus Opus 4.5 -0.07 (-0.26,+0.12), gap vs return -0.15 (-0.34,+0.06), identical 12/100
+              top third minus bottom third, pts: Opus 4.5 +7.3  Opus 5.5 +20.9  Sonnet 5.5 +13.8  Haiku 5.5 +3.4
+  2025 n=300  Opus 4.5 -0.02 (-0.13,+0.09)  Opus 5.5 +0.48 (+0.39,+0.57)  Sonnet 5.5 +0.18 (+0.06,+0.28)  Haiku 5.5 +0.03 (-0.08,+0.14)
+              Opus 5.5: minus Opus 4.5 +0.51 (+0.40,+0.61), gap vs return +0.30 (+0.20,+0.39), identical 18/300  Sonnet 5.5: minus Opus 4.5 +0.20 (+0.08,+0.31), gap vs return +0.13 (+0.02,+0.23), identical 31/300  Haiku 5.5: minus Opus 4.5 +0.05 (-0.07,+0.16), gap vs return +0.06 (-0.06,+0.16), identical 16/300
+              top third minus bottom third, pts: Opus 4.5 -1.3  Opus 5.5 +14.5  Sonnet 5.5 +4.2  Haiku 5.5 -1.6
+  2026 n=200  Opus 4.5 -0.01 (-0.17,+0.14)  Opus 5.5 -0.04 (-0.19,+0.12)  Sonnet 5.5 -0.00 (-0.17,+0.16)  Haiku 5.5 -0.04 (-0.19,+0.11)
+              Opus 5.5: minus Opus 4.5 -0.03 (-0.15,+0.10), gap vs return -0.03 (-0.18,+0.12), identical 11/200  Sonnet 5.5: minus Opus 4.5 +0.01 (-0.13,+0.15), gap vs return -0.01 (-0.16,+0.14), identical 13/200  Haiku 5.5: minus Opus 4.5 -0.03 (-0.16,+0.10), gap vs return +0.01 (-0.13,+0.16), identical 12/200
+              top third minus bottom third, pts: Opus 4.5 -0.5  Opus 5.5 -3.8  Sonnet 5.5 -1.6  Haiku 5.5 -1.6
+

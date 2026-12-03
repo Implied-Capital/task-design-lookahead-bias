@@ -1,0 +1,49 @@
+{
+ "task": "forecast",
+ "model": "claude-opus-4-5",
+ "cik": "0001796209",
+ "ticker": "APG",
+ "cutoff": "2025-03-15",
+ "answer": {
+  "forecast_return_pct": 5.5,
+  "prob_up": 0.58
+ },
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 842,
+  "cache_read_input_tokens": 17167,
+  "output_tokens": 923,
+  "output_tokens_details": {
+   "thinking_tokens": 895
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 842,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 10,
+    "output_tokens": 923,
+    "cache_read_input_tokens": 17167,
+    "cache_creation_input_tokens": 842,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 842
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "models_used": [
+  "claude-opus-4-5"
+ ]
+}

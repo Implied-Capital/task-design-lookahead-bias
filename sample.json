@@ -1,0 +1,8343 @@
+[
+ {
+  "order": 0,
+  "cik": "0001486159",
+  "ticker": "CHRD",
+  "index_names": [
+   "CHORD ENERGY CORP",
+   "CHORD ENERGY"
+  ],
+  "company": "Chord Energy Corp",
+  "outcome": "in",
+  "yahoo": "CHRD",
+  "yahoo_name": "Chord Energy Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-06-06",
+    "accession": "0001193125-24-155546",
+    "exhibit": "EX-99.1",
+    "chars": 13003
+   },
+   "2025-03-15": {
+    "filed": "2025-02-25",
+    "accession": "0001486159-25-000002",
+    "exhibit": "EX-99.1",
+    "chars": 48828
+   },
+   "2025-06-15": {
+    "filed": "2025-05-06",
+    "accession": "0001486159-25-000021",
+    "exhibit": "EX-99.1",
+    "chars": 41107
+   },
+   "2025-09-15": {
+    "filed": "2025-08-06",
+    "accession": "0001486159-25-000035",
+    "exhibit": "EX-99.1",
+    "chars": 44516
+   },
+   "2026-06-15": {
+    "filed": "2026-05-05",
+    "accession": "0001486159-26-000017",
+    "exhibit": "EX-99.1",
+    "chars": 40293
+   },
+   "2026-08-15": {
+    "filed": "2026-08-05",
+    "accession": "0001486159-26-000029",
+    "exhibit": "EX-99.1",
+    "chars": 44049
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -16.06
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 1.23
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -2.28
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -5.59
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 24.13
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 10.15
+   }
+  }
+ },
+ {
+  "order": 1,
+  "cik": "0001373715",
+  "ticker": "NOW",
+  "index_names": [
+   "SERVICENOW INC",
+   "SERVICENOW"
+  ],
+  "company": "ServiceNow, Inc.",
+  "outcome": "in",
+  "yahoo": "NOW",
+  "yahoo_name": "ServiceNow, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-24",
+    "accession": "0001373715-24-000163",
+    "exhibit": "EX-99.1",
+    "chars": 33820
+   },
+   "2025-03-15": {
+    "filed": "2025-01-29",
+    "accession": "0001373715-25-000007",
+    "exhibit": "EX-99.1",
+    "chars": 45328
+   },
+   "2025-06-15": {
+    "filed": "2025-04-23",
+    "accession": "0001373715-25-000124",
+    "exhibit": "EX-99.1",
+    "chars": 38296
+   },
+   "2025-09-15": {
+    "filed": "2025-07-23",
+    "accession": "0001373715-25-000274",
+    "exhibit": "EX-99.1",
+    "chars": 41050
+   },
+   "2026-06-15": {
+    "filed": "2026-04-22",
+    "accession": "0001373715-26-000054",
+    "exhibit": "EX-99.1",
+    "chars": 41233
+   },
+   "2026-08-15": {
+    "filed": "2026-07-22",
+    "accession": "0001373715-26-000072",
+    "exhibit": "EX-99.1",
+    "chars": 45179
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 20.64
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 17.09
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -4.17
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -19.23
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 36.25
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -17.54
+   }
+  }
+ },
+ {
+  "order": 2,
+  "cik": "0001286681",
+  "ticker": "DPZ",
+  "index_names": [
+   "DOMINOS PIZZA INC.",
+   "DOMINOS PIZZA INC",
+   "DOMINOS PIZZA"
+  ],
+  "company": "DOMINOS PIZZA INC",
+  "outcome": "in",
+  "yahoo": "DPZ",
+  "yahoo_name": "Domino's Pizza, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-29",
+    "accession": "0000950170-24-049416",
+    "exhibit": "EX-99.1",
+    "chars": 34803
+   },
+   "2025-03-15": {
+    "filed": "2025-02-24",
+    "accession": "0000950170-25-025220",
+    "exhibit": "EX-99.1",
+    "chars": 37938
+   },
+   "2025-06-15": {
+    "filed": "2025-04-28",
+    "accession": "0000950170-25-058920",
+    "exhibit": "EX-99.1",
+    "chars": 33579
+   },
+   "2025-09-15": {
+    "filed": "2025-07-21",
+    "accession": "0000950170-25-097060",
+    "exhibit": "EX-99.1",
+    "chars": 35974
+   },
+   "2026-06-15": {
+    "filed": "2026-04-27",
+    "accession": "0001286681-26-000024",
+    "exhibit": "EX-99.1",
+    "chars": 32780
+   },
+   "2026-08-15": {
+    "filed": "2026-07-20",
+    "accession": "0001286681-26-000034",
+    "exhibit": "EX-99.1",
+    "chars": 35223
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -22.51
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 6.65
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -0.1
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -2.37
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -1.19
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -0.7
+   }
+  }
+ },
+ {
+  "order": 3,
+  "cik": "0001428439",
+  "ticker": "ROKU",
+  "index_names": [
+   "ROKU INC CLASS A",
+   "ROKU CLASS A"
+  ],
+  "company": "ROKU, INC",
+  "outcome": "out",
+  "reason": "prices for ROKU cover 2024-05-01 to 2026-11-06"
+ },
+ {
+  "order": 4,
+  "cik": "0000832101",
+  "ticker": "IEX",
+  "index_names": [
+   "IDEX CORP.",
+   "IDEX CORP",
+   "IDEX"
+  ],
+  "company": "IDEX CORP /DE/",
+  "outcome": "in",
+  "yahoo": "IEX",
+  "yahoo_name": "IDEX Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-24",
+    "accession": "0000832101-24-000013",
+    "exhibit": "EX-99.1",
+    "chars": 27764
+   },
+   "2025-03-15": {
+    "filed": "2025-02-04",
+    "accession": "0000832101-25-000005",
+    "exhibit": "EX-99.1",
+    "chars": 38524
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0000832101-25-000015",
+    "exhibit": "EX-99.1",
+    "chars": 32892
+   },
+   "2025-09-15": {
+    "filed": "2025-07-30",
+    "accession": "0000832101-25-000030",
+    "exhibit": "EX-99.1",
+    "chars": 36908
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0000832101-26-000007",
+    "exhibit": "EX-99.1",
+    "chars": 28755
+   },
+   "2026-08-15": {
+    "filed": "2026-07-29",
+    "accession": "0000832101-26-000019",
+    "exhibit": "EX-99.1",
+    "chars": 37133
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 1.12
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -2.14
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -9.02
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 11.35
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 0.69
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -0.23
+   }
+  }
+ },
+ {
+  "order": 5,
+  "cik": "0000010456",
+  "ticker": "BAX",
+  "index_names": [
+   "BAXTER INTERNATIONAL INC",
+   "BAXTER INTERNATIONAL"
+  ],
+  "company": "BAXTER INTERNATIONAL INC",
+  "outcome": "in",
+  "yahoo": "BAX",
+  "yahoo_name": "Baxter International Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0001628280-24-019783",
+    "exhibit": "EX-99.1",
+    "chars": 40993
+   },
+   "2025-03-15": {
+    "filed": "2025-02-20",
+    "accession": "0001628280-25-006558",
+    "exhibit": "EX-99.1",
+    "chars": 76528
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0001628280-25-021320",
+    "exhibit": "EX-99.1",
+    "chars": 43375
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0001628280-25-036835",
+    "exhibit": "EX-99.1",
+    "chars": 60450
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0001628280-26-028582",
+    "exhibit": "EX-99.1",
+    "chars": 41316
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0001628280-26-050795",
+    "exhibit": "EX-99.1",
+    "chars": 54250
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 18.48
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -10.98
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -21.73
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -17.9
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 13.98
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -3.4
+   }
+  }
+ },
+ {
+  "order": 6,
+  "cik": "0001002047",
+  "ticker": "NTAP",
+  "index_names": [
+   "NETAPP INC"
+  ],
+  "company": "NetApp, Inc.",
+  "outcome": "in",
+  "yahoo": "NTAP",
+  "yahoo_name": "NetApp, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-30",
+    "accession": "0000950170-24-066567",
+    "exhibit": "EX-99.1",
+    "chars": 54721
+   },
+   "2025-03-15": {
+    "filed": "2025-02-27",
+    "accession": "0000950170-25-029022",
+    "exhibit": "EX-99.1",
+    "chars": 48063
+   },
+   "2025-06-15": {
+    "filed": "2025-05-29",
+    "accession": "0000950170-25-078936",
+    "exhibit": "EX-99.1",
+    "chars": 55215
+   },
+   "2025-09-15": {
+    "filed": "2025-08-27",
+    "accession": "0000950170-25-111700",
+    "exhibit": "EX-99.1",
+    "chars": 44571
+   },
+   "2026-06-15": {
+    "filed": "2026-05-28",
+    "accession": "0001193125-26-245196",
+    "exhibit": "EX-99.1",
+    "chars": 49705
+   },
+   "2026-08-15": {
+    "filed": "2026-05-28",
+    "accession": "0001193125-26-245196",
+    "exhibit": "EX-99.1",
+    "chars": 49705
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -6.64
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 9.95
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 24.15
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -7.69
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 17.73
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -12.22
+   }
+  }
+ },
+ {
+  "order": 7,
+  "cik": "0001283699",
+  "ticker": "TMUS",
+  "index_names": [
+   "T MOBILE US INC"
+  ],
+  "company": "T-Mobile US, Inc.",
+  "outcome": "in",
+  "yahoo": "TMUS",
+  "yahoo_name": "T-Mobile US, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-25",
+    "accession": "0001283699-24-000062",
+    "exhibit": "EX-99.1",
+    "chars": 31319
+   },
+   "2025-03-15": {
+    "filed": "2025-01-29",
+    "accession": "0001283699-25-000008",
+    "exhibit": "EX-99.1",
+    "chars": 36323
+   },
+   "2025-06-15": {
+    "filed": "2025-04-24",
+    "accession": "0001283699-25-000078",
+    "exhibit": "EX-99.1",
+    "chars": 33359
+   },
+   "2025-09-15": {
+    "filed": "2025-07-23",
+    "accession": "0001283699-25-000116",
+    "exhibit": "EX-99.1",
+    "chars": 32709
+   },
+   "2026-06-15": {
+    "filed": "2026-04-28",
+    "accession": "0001283699-26-000062",
+    "exhibit": "EX-99.1",
+    "chars": 28266
+   },
+   "2026-08-15": {
+    "filed": "2026-07-23",
+    "accession": "0001283699-26-000100",
+    "exhibit": "EX-99.1",
+    "chars": 30518
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 15.63
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -10.6
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 5.52
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -17.77
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -3.89
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -6.4
+   }
+  }
+ },
+ {
+  "order": 8,
+  "cik": "0000098362",
+  "ticker": "TKR",
+  "index_names": [
+   "TIMKEN CO.",
+   "TIMKEN"
+  ],
+  "company": "TIMKEN CO",
+  "outcome": "in",
+  "yahoo": "TKR",
+  "yahoo_name": "The Timken Company",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-30",
+    "accession": "0000098362-24-000048",
+    "exhibit": "EX-99.1",
+    "chars": 40467
+   },
+   "2025-03-15": {
+    "filed": "2025-02-05",
+    "accession": "0000098362-25-000009",
+    "exhibit": "EX-99.1",
+    "chars": 44024
+   },
+   "2025-06-15": {
+    "filed": "2025-04-30",
+    "accession": "0000098362-25-000076",
+    "exhibit": "EX-99.1",
+    "chars": 34554
+   },
+   "2025-09-15": {
+    "filed": "2025-07-30",
+    "accession": "0000098362-25-000110",
+    "exhibit": "EX-99.1",
+    "chars": 37240
+   },
+   "2026-06-15": {
+    "filed": "2026-05-06",
+    "accession": "0000098362-26-000029",
+    "exhibit": "EX-99.1",
+    "chars": 33317
+   },
+   "2026-08-15": {
+    "filed": "2026-08-04",
+    "accession": "0000098362-26-000048",
+    "exhibit": "EX-99.1",
+    "chars": 38312
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -0.69
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -4.68
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 9.98
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 12.94
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -16.0
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -18.2
+   }
+  }
+ },
+ {
+  "order": 9,
+  "cik": "0001418819",
+  "ticker": "IRDM",
+  "index_names": [
+   "IRIDIUM COMMUNICATIONS INC",
+   "IRIDIUM COMMUNICATIONS"
+  ],
+  "company": "Iridium Communications Inc.",
+  "outcome": "in",
+  "yahoo": "IRDM",
+  "yahoo_name": "Iridium Communications Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-18",
+    "accession": "0001418819-24-000022",
+    "exhibit": "EX-99.1",
+    "chars": 23932
+   },
+   "2025-03-15": {
+    "filed": "2025-02-13",
+    "accession": "0001628280-25-005300",
+    "exhibit": "EX-99",
+    "chars": 26982
+   },
+   "2025-06-15": {
+    "filed": "2025-04-22",
+    "accession": "0001628280-25-018711",
+    "exhibit": "EX-99.1",
+    "chars": 23614
+   },
+   "2025-09-15": {
+    "filed": "2025-07-24",
+    "accession": "0001628280-25-035834",
+    "exhibit": "EX-99.1",
+    "chars": 26147
+   },
+   "2026-06-15": {
+    "filed": "2026-04-23",
+    "accession": "0001418819-26-000027",
+    "exhibit": "EX-99.1",
+    "chars": 23120
+   },
+   "2026-08-15": {
+    "filed": "2026-07-22",
+    "accession": "0001418819-26-000046",
+    "exhibit": "EX-99.1",
+    "chars": 27468
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 2.51
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 4.84
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -35.98
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -2.41
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 4.08
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -8.33
+   }
+  }
+ },
+ {
+  "order": 10,
+  "cik": "0000012927",
+  "ticker": "BA",
+  "index_names": [
+   "BOEING"
+  ],
+  "company": "BOEING CO",
+  "outcome": "in",
+  "yahoo": "BA",
+  "yahoo_name": "The Boeing Company",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-24",
+    "accession": "0000012927-24-000022",
+    "exhibit": "EX-99.1",
+    "chars": 26105
+   },
+   "2025-03-15": {
+    "filed": "2025-01-28",
+    "accession": "0000012927-25-000010",
+    "exhibit": "EX-99.1",
+    "chars": 32860
+   },
+   "2025-06-15": {
+    "filed": "2025-04-23",
+    "accession": "0000012927-25-000027",
+    "exhibit": "EX-99.1",
+    "chars": 27301
+   },
+   "2025-09-15": {
+    "filed": "2025-07-29",
+    "accession": "0000012927-25-000058",
+    "exhibit": "EX-99.1",
+    "chars": 31347
+   },
+   "2026-06-15": {
+    "filed": "2026-04-22",
+    "accession": "0001628280-26-026391",
+    "exhibit": "EX-99.1",
+    "chars": 27264
+   },
+   "2026-08-15": {
+    "filed": "2026-07-28",
+    "accession": "0001628280-26-049929",
+    "exhibit": "EX-99.1",
+    "chars": 31631
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -11.56
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 23.8
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 7.7
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -4.75
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -8.41
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -25.97
+   }
+  }
+ },
+ {
+  "order": 11,
+  "cik": "0001596532",
+  "ticker": "ANET",
+  "index_names": [
+   "ARISTA NETWORKS INC",
+   "ARISTA NETWORKS"
+  ],
+  "company": "Arista Networks, Inc.",
+  "outcome": "in",
+  "yahoo": "ANET",
+  "yahoo_name": "Arista Networks, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-07",
+    "accession": "0001596532-24-000171",
+    "exhibit": "EX-99.1",
+    "chars": 18175
+   },
+   "2025-03-15": {
+    "filed": "2025-02-18",
+    "accession": "0001596532-25-000018",
+    "exhibit": "EX-99.1",
+    "chars": 23167
+   },
+   "2025-06-15": {
+    "filed": "2025-05-06",
+    "accession": "0001596532-25-000103",
+    "exhibit": "EX-99.1",
+    "chars": 19488
+   },
+   "2025-09-15": {
+    "filed": "2025-08-05",
+    "accession": "0001596532-25-000214",
+    "exhibit": "EX-99.1",
+    "chars": 21101
+   },
+   "2026-06-15": {
+    "filed": "2026-05-05",
+    "accession": "0001596532-26-000074",
+    "exhibit": "EX-99.1",
+    "chars": 19489
+   },
+   "2026-08-15": {
+    "filed": "2026-08-04",
+    "accession": "0001596532-26-000174",
+    "exhibit": "EX-99.1",
+    "chars": 20719
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 9.52
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 10.59
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 57.48
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -13.44
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 14.05
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -0.77
+   }
+  }
+ },
+ {
+  "order": 12,
+  "cik": "0001868275",
+  "ticker": "CEG",
+  "index_names": [
+   "CONSTELLATION ENERGY CORP"
+  ],
+  "company": "Constellation Energy Corp",
+  "outcome": "in",
+  "yahoo": "CEG",
+  "yahoo_name": "Constellation Energy Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-09",
+    "accession": "0001868275-24-000023",
+    "exhibit": "EX-99.1",
+    "chars": 28624
+   },
+   "2025-03-15": {
+    "filed": "2025-02-18",
+    "accession": "0001868275-25-000020",
+    "exhibit": "EX-99.1",
+    "chars": 39804
+   },
+   "2025-06-15": {
+    "filed": "2025-05-06",
+    "accession": "0001868275-25-000040",
+    "exhibit": "EX-99.1",
+    "chars": 27884
+   },
+   "2025-09-15": {
+    "filed": "2025-08-07",
+    "accession": "0001868275-25-000070",
+    "exhibit": "EX-99.1",
+    "chars": 35141
+   },
+   "2026-06-15": {
+    "filed": "2026-05-11",
+    "accession": "0001868275-26-000063",
+    "exhibit": "EX-99.1",
+    "chars": 29660
+   },
+   "2026-08-15": {
+    "filed": "2026-08-06",
+    "accession": "0001868275-26-000097",
+    "exhibit": "EX-99.1",
+    "chars": 36249
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -8.63
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 37.34
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 11.43
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 8.21
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -0.79
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -0.66
+   }
+  }
+ },
+ {
+  "order": 13,
+  "cik": "0001707753",
+  "ticker": "ESTC",
+  "index_names": [
+   "ELASTIC NV",
+   "ELASTIC"
+  ],
+  "company": "Elastic N.V.",
+  "outcome": "in",
+  "yahoo": "ESTC",
+  "yahoo_name": "Elastic N.V.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-30",
+    "accession": "0001628280-24-025782",
+    "exhibit": "EX-99.1",
+    "chars": 34179
+   },
+   "2025-03-15": {
+    "filed": "2025-02-27",
+    "accession": "0001707753-25-000008",
+    "exhibit": "EX-99.1",
+    "chars": 33212
+   },
+   "2025-06-15": {
+    "filed": "2025-05-29",
+    "accession": "0001707753-25-000015",
+    "exhibit": "EX-99.1",
+    "chars": 35072
+   },
+   "2025-09-15": {
+    "filed": "2025-08-28",
+    "accession": "0001707753-25-000034",
+    "exhibit": "EX-99.1",
+    "chars": 30610
+   },
+   "2026-06-15": {
+    "filed": "2026-05-28",
+    "accession": "0001707753-26-000008",
+    "exhibit": "EX-99.1",
+    "chars": 38485
+   },
+   "2026-08-15": {
+    "filed": "2026-05-28",
+    "accession": "0001707753-26-000008",
+    "exhibit": "EX-99.1",
+    "chars": 38485
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -34.1
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -16.52
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 11.24
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -16.52
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 36.69
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 1.7
+   }
+  }
+ },
+ {
+  "order": 14,
+  "cik": "0000007431",
+  "ticker": "AWI",
+  "index_names": [
+   "ARMSTRONG WORLD INDUSTRIES INC.",
+   "ARMSTRONG WORLD INDUSTRIES INC",
+   "ARMSTRONG WORLD INDUSTRIES"
+  ],
+  "company": "ARMSTRONG WORLD INDUSTRIES INC",
+  "outcome": "in",
+  "yahoo": "AWI",
+  "yahoo_name": "Armstrong World Industries, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-30",
+    "accession": "0000950170-24-050185",
+    "exhibit": "EX-99.1",
+    "chars": 27750
+   },
+   "2025-03-15": {
+    "filed": "2025-02-25",
+    "accession": "0000950170-25-026041",
+    "exhibit": "EX-99.1",
+    "chars": 36151
+   },
+   "2025-06-15": {
+    "filed": "2025-04-29",
+    "accession": "0000950170-25-059534",
+    "exhibit": "EX-99.1",
+    "chars": 26766
+   },
+   "2025-09-15": {
+    "filed": "2025-07-29",
+    "accession": "0000950170-25-099364",
+    "exhibit": "EX-99.1",
+    "chars": 31369
+   },
+   "2026-06-15": {
+    "filed": "2026-04-28",
+    "accession": "0001193125-26-183353",
+    "exhibit": "EX-99.1",
+    "chars": 29874
+   },
+   "2026-08-15": {
+    "filed": "2026-07-28",
+    "accession": "0001193125-26-318759",
+    "exhibit": "EX-99.1",
+    "chars": 32350
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 12.81
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 8.09
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 30.18
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -5.84
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 2.38
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -3.34
+   }
+  }
+ },
+ {
+  "order": 15,
+  "cik": "0001327811",
+  "ticker": "WDAY",
+  "index_names": [
+   "WORKDAY INC CLASS A",
+   "WORKDAY CLASS A"
+  ],
+  "company": "Workday, Inc.",
+  "outcome": "in",
+  "yahoo": "WDAY",
+  "yahoo_name": "Workday, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-23",
+    "accession": "0001327811-24-000089",
+    "exhibit": "EX-99.1",
+    "chars": 28689
+   },
+   "2025-03-15": {
+    "filed": "2025-02-25",
+    "accession": "0001327811-25-000040",
+    "exhibit": "EX-99.1",
+    "chars": 32057
+   },
+   "2025-06-15": {
+    "filed": "2025-05-22",
+    "accession": "0001327811-25-000105",
+    "exhibit": "EX-99.1",
+    "chars": 29058
+   },
+   "2025-09-15": {
+    "filed": "2025-08-21",
+    "accession": "0001327811-25-000181",
+    "exhibit": "EX-99.1",
+    "chars": 31591
+   },
+   "2026-06-15": {
+    "filed": "2026-05-21",
+    "accession": "0001327811-26-000024",
+    "exhibit": "EX-99.1",
+    "chars": 30028
+   },
+   "2026-08-15": {
+    "filed": "2026-05-21",
+    "accession": "0001327811-26-000024",
+    "exhibit": "EX-99.1",
+    "chars": 30028
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 19.37
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 0.15
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -8.91
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -3.52
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 47.12
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -1.12
+   }
+  }
+ },
+ {
+  "order": 16,
+  "cik": "0000720672",
+  "ticker": "SF",
+  "index_names": [
+   "STIFEL FINANCIAL CORP",
+   "STIFEL FINANCIAL"
+  ],
+  "company": "STIFEL FINANCIAL CORP",
+  "outcome": "in",
+  "yahoo": "SF",
+  "yahoo_name": "Stifel Financial Corp.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-24",
+    "accession": "0001193125-24-108414",
+    "exhibit": "EX-99.1",
+    "chars": 22593
+   },
+   "2025-03-15": {
+    "filed": "2025-01-29",
+    "accession": "0001193125-25-014903",
+    "exhibit": "EX-99.1",
+    "chars": 30654
+   },
+   "2025-06-15": {
+    "filed": "2025-04-23",
+    "accession": "0001193125-25-090007",
+    "exhibit": "EX-99.1",
+    "chars": 22783
+   },
+   "2025-09-15": {
+    "filed": "2025-07-30",
+    "accession": "0001193125-25-168605",
+    "exhibit": "EX-99.1",
+    "chars": 24935
+   },
+   "2026-06-15": {
+    "filed": "2026-04-22",
+    "accession": "0001193125-26-168288",
+    "exhibit": "EX-99.1",
+    "chars": 24643
+   },
+   "2026-08-15": {
+    "filed": "2026-07-22",
+    "accession": "0001193125-26-311288",
+    "exhibit": "EX-99.1",
+    "chars": 26224
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 9.68
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 0.51
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 19.71
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 13.2
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 5.42
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -14.67
+   }
+  }
+ },
+ {
+  "order": 17,
+  "cik": "0000002969",
+  "ticker": "APD",
+  "index_names": [
+   "AIR PRODUCTS AND CHEMICALS INC",
+   "AIR PRODUCTS AND CHEMICALS"
+  ],
+  "company": "Air Products & Chemicals, Inc.",
+  "outcome": "in",
+  "yahoo": "APD",
+  "yahoo_name": "Air Products and Chemicals, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-30",
+    "accession": "0000002969-24-000024",
+    "exhibit": "EX-99.1",
+    "chars": 41452
+   },
+   "2025-03-15": {
+    "filed": "2025-02-06",
+    "accession": "0000002969-25-000012",
+    "exhibit": "EX-99.1",
+    "chars": 40512
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0000002969-25-000025",
+    "exhibit": "EX-99.1",
+    "chars": 46988
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0000002969-25-000042",
+    "exhibit": "EX-99.1",
+    "chars": 46552
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0000002969-26-000018",
+    "exhibit": "EX-99.1",
+    "chars": 40042
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0000002969-26-000034",
+    "exhibit": "EX-99.1",
+    "chars": 41644
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 3.98
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -3.37
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 3.92
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -14.81
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 3.32
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 3.12
+   }
+  }
+ },
+ {
+  "order": 18,
+  "cik": "0000007536",
+  "ticker": "ARW",
+  "index_names": [
+   "ARROW ELECTRONICS INC",
+   "ARROW ELECTRONICS"
+  ],
+  "company": "ARROW ELECTRONICS, INC.",
+  "outcome": "in",
+  "yahoo": "ARW",
+  "yahoo_name": "Arrow Electronics, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0001859644-24-000005",
+    "exhibit": "EX-99.1",
+    "chars": 24047
+   },
+   "2025-03-15": {
+    "filed": "2025-02-06",
+    "accession": "0001894806-25-000002",
+    "exhibit": "EX-99.1",
+    "chars": 36507
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0001859644-25-000004",
+    "exhibit": "EX-99.1",
+    "chars": 27780
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0001859644-25-000011",
+    "exhibit": "EX-99.1",
+    "chars": 36911
+   },
+   "2026-06-15": {
+    "filed": "2026-05-07",
+    "accession": "0000007536-26-000077",
+    "exhibit": "EX-99.1",
+    "chars": 27915
+   },
+   "2026-08-15": {
+    "filed": "2026-08-06",
+    "accession": "0000007536-26-000127",
+    "exhibit": "EX-99.1",
+    "chars": 36445
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -3.48
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 16.53
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 4.51
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -11.03
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -7.17
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -9.86
+   }
+  }
+ },
+ {
+  "order": 19,
+  "cik": "0001564708",
+  "ticker": "NWSA",
+  "index_names": [
+   "NEWS CORP CLASS A",
+   "NEWS CLASS A"
+  ],
+  "company": "NEWS CORP",
+  "outcome": "out",
+  "reason": "no EX-99 exhibit of 5,000 characters in the 2025-02-14 results 8-K"
+ },
+ {
+  "order": 20,
+  "cik": "0001650729",
+  "ticker": "SITE",
+  "index_names": [
+   "SITEONE LANDSCAPE SUPPLY INC"
+  ],
+  "company": "SiteOne Landscape Supply, Inc.",
+  "outcome": "in",
+  "yahoo": "SITE",
+  "yahoo_name": "SiteOne Landscape Supply, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0001104659-24-055158",
+    "exhibit": "EX-99.1",
+    "chars": 21806
+   },
+   "2025-03-15": {
+    "filed": "2025-02-12",
+    "accession": "0001104659-25-011726",
+    "exhibit": "EX-99.1",
+    "chars": 29724
+   },
+   "2025-06-15": {
+    "filed": "2025-04-30",
+    "accession": "0001104659-25-041649",
+    "exhibit": "EX-99.1",
+    "chars": 24123
+   },
+   "2025-09-15": {
+    "filed": "2025-07-30",
+    "accession": "0001104659-25-071896",
+    "exhibit": "EX-99.1",
+    "chars": 24831
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0001104659-26-050657",
+    "exhibit": "EX-99.1",
+    "chars": 24810
+   },
+   "2026-08-15": {
+    "filed": "2026-07-29",
+    "accession": "0001104659-26-087746",
+    "exhibit": "EX-99.1",
+    "chars": 25442
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 7.49
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -3.13
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 16.53
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -7.45
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -18.33
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 14.17
+   }
+  }
+ },
+ {
+  "order": 21,
+  "cik": "0000920148",
+  "ticker": "LH",
+  "index_names": [
+   "LABCORP HOLDINGS INC",
+   "LABCORP HOLDINGS"
+  ],
+  "company": "LABCORP HOLDINGS INC.",
+  "outcome": "in",
+  "yahoo": "LH",
+  "yahoo_name": "Labcorp Holdings Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-25",
+    "accession": "0000920148-24-000029",
+    "exhibit": "EX-99.1",
+    "chars": 30875
+   },
+   "2025-03-15": {
+    "filed": "2025-02-06",
+    "accession": "0000920148-25-000021",
+    "exhibit": "EX-99.1",
+    "chars": 32317
+   },
+   "2025-06-15": {
+    "filed": "2025-04-29",
+    "accession": "0000920148-25-000054",
+    "exhibit": "EX-99.1",
+    "chars": 27261
+   },
+   "2025-09-15": {
+    "filed": "2025-07-24",
+    "accession": "0000920148-25-000075",
+    "exhibit": "EX-99.1",
+    "chars": 29923
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0000920148-26-000135",
+    "exhibit": "EX-99.1",
+    "chars": 27445
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0000920148-26-000162",
+    "exhibit": "EX-99.1",
+    "chars": 30965
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 10.98
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 9.33
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 5.74
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -4.13
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 22.5
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 16.71
+   }
+  }
+ },
+ {
+  "order": 22,
+  "cik": "0001607678",
+  "ticker": "VKTX",
+  "index_names": [
+   "VIKING THERAPEUTICS INC",
+   "VIKING THERAPEUTICS"
+  ],
+  "company": "Viking Therapeutics, Inc.",
+  "outcome": "in",
+  "yahoo": "VKTX",
+  "yahoo_name": "Viking Therapeutics, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-24",
+    "accession": "0000950170-24-047567",
+    "exhibit": "EX-99.1",
+    "chars": 25534
+   },
+   "2025-03-15": {
+    "filed": "2025-02-05",
+    "accession": "0000950170-25-014464",
+    "exhibit": "EX-99.1",
+    "chars": 27744
+   },
+   "2025-06-15": {
+    "filed": "2025-04-23",
+    "accession": "0000950170-25-057337",
+    "exhibit": "EX-99.1",
+    "chars": 19523
+   },
+   "2025-09-15": {
+    "filed": "2025-07-23",
+    "accession": "0000950170-25-097885",
+    "exhibit": "EX-99.1",
+    "chars": 20639
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0001193125-26-191487",
+    "exhibit": "EX-99.1",
+    "chars": 23580
+   },
+   "2026-08-15": {
+    "filed": "2026-07-29",
+    "accession": "0001193125-26-323652",
+    "exhibit": "EX-99.1",
+    "chars": 24820
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 28.28
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -15.57
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -7.65
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 50.09
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 1.08
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -11.96
+   }
+  }
+ },
+ {
+  "order": 23,
+  "cik": "0001650164",
+  "ticker": "TOST",
+  "index_names": [
+   "TOAST INC CLASS A",
+   "TOAST CLASS A"
+  ],
+  "company": "Toast, Inc.",
+  "outcome": "in",
+  "yahoo": "TOST",
+  "yahoo_name": "Toast, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-07",
+    "accession": "0001650164-24-000175",
+    "exhibit": "EX-99.1",
+    "chars": 32626
+   },
+   "2025-03-15": {
+    "filed": "2025-02-19",
+    "accession": "0001650164-25-000066",
+    "exhibit": "EX-99.1",
+    "chars": 36936
+   },
+   "2025-06-15": {
+    "filed": "2025-05-08",
+    "accession": "0001650164-25-000175",
+    "exhibit": "EX-99.1",
+    "chars": 32657
+   },
+   "2025-09-15": {
+    "filed": "2025-08-05",
+    "accession": "0001650164-25-000288",
+    "exhibit": "EX-99.1",
+    "chars": 36565
+   },
+   "2026-06-15": {
+    "filed": "2026-05-07",
+    "accession": "0001650164-26-000113",
+    "exhibit": "EX-99.1",
+    "chars": 32823
+   },
+   "2026-08-15": {
+    "filed": "2026-08-04",
+    "accession": "0001650164-26-000162",
+    "exhibit": "EX-99.1",
+    "chars": 34974
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 15.27
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 20.55
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -3.18
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -13.5
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 27.11
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -0.2
+   }
+  }
+ },
+ {
+  "order": 24,
+  "cik": "0000049196",
+  "ticker": "HBAN",
+  "index_names": [
+   "HUNTINGTON BANCSHARES INC"
+  ],
+  "company": "HUNTINGTON BANCSHARES INC /MD/",
+  "outcome": "out",
+  "reason": "latest results 8-K before 2024-06-15 is 2024-01-19, over 100 days old"
+ },
+ {
+  "order": 25,
+  "cik": "0000003570",
+  "ticker": "LNG",
+  "index_names": [
+   "CHENIERE ENERGY INC",
+   "CHENIERE ENERGY"
+  ],
+  "company": "Cheniere Energy, Inc.",
+  "outcome": "in",
+  "yahoo": "LNG",
+  "yahoo_name": "Cheniere Energy, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-03",
+    "accession": "0000003570-24-000057",
+    "exhibit": "EX-99.1",
+    "chars": 30645
+   },
+   "2025-03-15": {
+    "filed": "2025-02-20",
+    "accession": "0000003570-25-000036",
+    "exhibit": "EX-99.1",
+    "chars": 34652
+   },
+   "2025-06-15": {
+    "filed": "2025-05-08",
+    "accession": "0000003570-25-000053",
+    "exhibit": "EX-99.1",
+    "chars": 30091
+   },
+   "2025-09-15": {
+    "filed": "2025-08-07",
+    "accession": "0000003570-25-000095",
+    "exhibit": "EX-99.1",
+    "chars": 36720
+   },
+   "2026-06-15": {
+    "filed": "2026-05-07",
+    "accession": "0000003570-26-000016",
+    "exhibit": "EX-99.1",
+    "chars": 37086
+   },
+   "2026-08-15": {
+    "filed": "2026-08-06",
+    "accession": "0000003570-26-000030",
+    "exhibit": "EX-99.1",
+    "chars": 40479
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 15.14
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 9.3
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -2.11
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -18.68
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 15.44
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 13.92
+   }
+  }
+ },
+ {
+  "order": 26,
+  "cik": "0001467623",
+  "ticker": "DBX",
+  "index_names": [
+   "DROPBOX INC CLASS A"
+  ],
+  "company": "DROPBOX, INC.",
+  "outcome": "in",
+  "yahoo": "DBX",
+  "yahoo_name": "Dropbox, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-09",
+    "accession": "0001467623-24-000027",
+    "exhibit": "EX-99.1",
+    "chars": 25181
+   },
+   "2025-03-15": {
+    "filed": "2025-02-20",
+    "accession": "0001467623-25-000007",
+    "exhibit": "EX-99.1",
+    "chars": 38169
+   },
+   "2025-06-15": {
+    "filed": "2025-05-08",
+    "accession": "0001467623-25-000056",
+    "exhibit": "EX-99.1",
+    "chars": 27665
+   },
+   "2025-09-15": {
+    "filed": "2025-08-07",
+    "accession": "0001467623-25-000114",
+    "exhibit": "EX-99.1",
+    "chars": 32282
+   },
+   "2026-06-15": {
+    "filed": "2026-05-07",
+    "accession": "0001467623-26-000027",
+    "exhibit": "EX-99.1",
+    "chars": 27464
+   },
+   "2026-08-15": {
+    "filed": "2026-08-06",
+    "accession": "0001467623-26-000045",
+    "exhibit": "EX-99.1",
+    "chars": 33154
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 15.83
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 9.64
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 13.46
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -12.58
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 38.19
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -2.59
+   }
+  }
+ },
+ {
+  "order": 27,
+  "cik": "0000820313",
+  "ticker": "APH",
+  "index_names": [
+   "AMPHENOL CORP CLASS A"
+  ],
+  "company": "AMPHENOL CORP /DE/",
+  "outcome": "in",
+  "yahoo": "APH",
+  "yahoo_name": "Amphenol Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-24",
+    "accession": "0001558370-24-005534",
+    "exhibit": "EX-99.1",
+    "chars": 37660
+   },
+   "2025-03-15": {
+    "filed": "2025-01-22",
+    "accession": "0001558370-25-000305",
+    "exhibit": "EX-99.1",
+    "chars": 45554
+   },
+   "2025-06-15": {
+    "filed": "2025-04-23",
+    "accession": "0001558370-25-005200",
+    "exhibit": "EX-99.1",
+    "chars": 41922
+   },
+   "2025-09-15": {
+    "filed": "2025-07-23",
+    "accession": "0001558370-25-009413",
+    "exhibit": "EX-99.1",
+    "chars": 43925
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0001104659-26-050984",
+    "exhibit": "EX-99.1",
+    "chars": 41691
+   },
+   "2026-08-15": {
+    "filed": "2026-07-29",
+    "accession": "0001104659-26-087904",
+    "exhibit": "EX-99.1",
+    "chars": 48370
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -6.72
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 47.19
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 29.15
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 9.09
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -1.93
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -6.23
+   }
+  }
+ },
+ {
+  "order": 28,
+  "cik": "0000876437",
+  "ticker": "MTG",
+  "index_names": [
+   "MGIC INVESTMENT CORP",
+   "MGIC INVESTMENT"
+  ],
+  "company": "MGIC INVESTMENT CORP",
+  "outcome": "in",
+  "yahoo": "MTG",
+  "yahoo_name": "MGIC Investment Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0000876437-24-000063",
+    "exhibit": "EX-99",
+    "chars": 106201
+   },
+   "2025-03-15": {
+    "filed": "2025-02-03",
+    "accession": "0000876437-25-000004",
+    "exhibit": "EX-99",
+    "chars": 115303
+   },
+   "2025-06-15": {
+    "filed": "2025-04-30",
+    "accession": "0000876437-25-000073",
+    "exhibit": "EX-99",
+    "chars": 112002
+   },
+   "2025-09-15": {
+    "filed": "2025-07-30",
+    "accession": "0000876437-25-000114",
+    "exhibit": "EX-99",
+    "chars": 113760
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0000876437-26-000021",
+    "exhibit": "EX-99",
+    "chars": 28644
+   },
+   "2026-08-15": {
+    "filed": "2026-07-29",
+    "accession": "0000876437-26-000026",
+    "exhibit": "EX-99",
+    "chars": 30610
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 24.16
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 16.81
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 4.83
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 4.7
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 16.39
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -10.33
+   }
+  }
+ },
+ {
+  "order": 29,
+  "cik": "0000927066",
+  "ticker": "DVA",
+  "index_names": [
+   "DAVITA HEALTHCARE PARTNERS INC",
+   "DAVITA INC"
+  ],
+  "company": "DAVITA INC.",
+  "outcome": "in",
+  "yahoo": "DVA",
+  "yahoo_name": "DaVita Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0000927066-24-000089",
+    "exhibit": "EX-99.1",
+    "chars": 60971
+   },
+   "2025-03-15": {
+    "filed": "2025-02-13",
+    "accession": "0000927066-25-000009",
+    "exhibit": "EX-99.1",
+    "chars": 61868
+   },
+   "2025-06-15": {
+    "filed": "2025-05-12",
+    "accession": "0000927066-25-000085",
+    "exhibit": "EX-99.1",
+    "chars": 54281
+   },
+   "2025-09-15": {
+    "filed": "2025-08-05",
+    "accession": "0000927066-25-000122",
+    "exhibit": "EX-99.1",
+    "chars": 56539
+   },
+   "2026-06-15": {
+    "filed": "2026-05-05",
+    "accession": "0000927066-26-000060",
+    "exhibit": "EX-99.1",
+    "chars": 53820
+   },
+   "2026-08-15": {
+    "filed": "2026-08-04",
+    "accession": "0000927066-26-000105",
+    "exhibit": "EX-99.1",
+    "chars": 52183
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 15.87
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -5.11
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -3.8
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -8.32
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -8.99
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -3.05
+   }
+  }
+ },
+ {
+  "order": 30,
+  "cik": "0000067716",
+  "ticker": "MDU",
+  "index_names": [
+   "MDU RESOURCES GROUP INC",
+   "MDU RESOURCES GROUP"
+  ],
+  "company": "MDU RESOURCES GROUP INC",
+  "outcome": "in",
+  "yahoo": "MDU",
+  "yahoo_name": "MDU Resources Group, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0000067716-24-000054",
+    "exhibit": "EX-99",
+    "chars": 38907
+   },
+   "2025-03-15": {
+    "filed": "2025-02-06",
+    "accession": "0000067716-25-000007",
+    "exhibit": "EX-99",
+    "chars": 36806
+   },
+   "2025-06-15": {
+    "filed": "2025-05-08",
+    "accession": "0000067716-25-000041",
+    "exhibit": "EX-99",
+    "chars": 22341
+   },
+   "2025-09-15": {
+    "filed": "2025-08-07",
+    "accession": "0000067716-25-000073",
+    "exhibit": "EX-99",
+    "chars": 26724
+   },
+   "2026-06-15": {
+    "filed": "2026-05-07",
+    "accession": "0000067716-26-000045",
+    "exhibit": "EX-99",
+    "chars": 25302
+   },
+   "2026-08-15": {
+    "filed": "2026-08-06",
+    "accession": "0000067716-26-000064",
+    "exhibit": "EX-99",
+    "chars": 27761
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 12.55
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -2.39
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 0.24
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 21.23
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -11.03
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -4.43
+   }
+  }
+ },
+ {
+  "order": 31,
+  "cik": "0001042046",
+  "ticker": "AFG",
+  "index_names": [
+   "AMERICAN FINANCIAL GROUP INC.",
+   "AMERICAN FINANCIAL GROUP INC",
+   "AMERICAN FINANCIAL GROUP"
+  ],
+  "company": "AMERICAN FINANCIAL GROUP INC",
+  "outcome": "in",
+  "yahoo": "AFG",
+  "yahoo_name": "American Financial Group, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0001193125-24-128159",
+    "exhibit": "EX-99.1",
+    "chars": 25270
+   },
+   "2025-03-15": {
+    "filed": "2025-02-05",
+    "accession": "0001193125-25-020439",
+    "exhibit": "EX-99.1",
+    "chars": 30060
+   },
+   "2025-06-15": {
+    "filed": "2025-05-07",
+    "accession": "0001193125-25-114450",
+    "exhibit": "EX-99.1",
+    "chars": 27264
+   },
+   "2025-09-15": {
+    "filed": "2025-08-06",
+    "accession": "0001193125-25-173998",
+    "exhibit": "EX-99.1",
+    "chars": 27424
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0001193125-26-193922",
+    "exhibit": "EX-99.1",
+    "chars": 25782
+   },
+   "2026-08-15": {
+    "filed": "2026-08-05",
+    "accession": "0001193125-26-333957",
+    "exhibit": "EX-99.1",
+    "chars": 26883
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 8.77
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -0.49
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 13.18
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 0.69
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 8.14
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 10.81
+   }
+  }
+ },
+ {
+  "order": 32,
+  "cik": "0001562401",
+  "ticker": "AMH",
+  "index_names": [
+   "AMERICAN HOMES RENT REIT CLASS A"
+  ],
+  "company": "American Homes 4 Rent",
+  "outcome": "in",
+  "yahoo": "AMH",
+  "yahoo_name": "American Homes 4 Rent",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0001562401-24-000048",
+    "exhibit": "EX-99.1",
+    "chars": 35281
+   },
+   "2025-03-15": {
+    "filed": "2025-02-20",
+    "accession": "0001562401-25-000009",
+    "exhibit": "EX-99.1",
+    "chars": 44793
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0001562401-25-000033",
+    "exhibit": "EX-99.1",
+    "chars": 33773
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0001562401-25-000063",
+    "exhibit": "EX-99.1",
+    "chars": 40504
+   },
+   "2026-06-15": {
+    "filed": "2026-05-06",
+    "accession": "0001562401-26-000028",
+    "exhibit": "EX-99.1",
+    "chars": 33789
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0001562401-26-000043",
+    "exhibit": "EX-99.1",
+    "chars": 39425
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 16.77
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 3.67
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -7.32
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -5.16
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -2.04
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -3.87
+   }
+  }
+ },
+ {
+  "order": 33,
+  "cik": "0001095073",
+  "ticker": "EG",
+  "index_names": [
+   "EVEREST GROUP LTD",
+   "EVEREST GROUP"
+  ],
+  "company": "EVEREST GROUP, LTD.",
+  "outcome": "in",
+  "yahoo": "EG",
+  "yahoo_name": "Everest Group, Ltd.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-29",
+    "accession": "0001095073-24-000022",
+    "exhibit": "EX-99.1",
+    "chars": 25412
+   },
+   "2025-03-15": {
+    "filed": "2025-02-03",
+    "accession": "0001095073-25-000010",
+    "exhibit": "EX-99.1",
+    "chars": 48880
+   },
+   "2025-06-15": {
+    "filed": "2025-04-30",
+    "accession": "0001095073-25-000038",
+    "exhibit": "EX-99.1",
+    "chars": 41120
+   },
+   "2025-09-15": {
+    "filed": "2025-07-30",
+    "accession": "0001095073-25-000057",
+    "exhibit": "EX-99.1",
+    "chars": 42491
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0001095073-26-000019",
+    "exhibit": "EX-99.1",
+    "chars": 42946
+   },
+   "2026-08-15": {
+    "filed": "2026-07-29",
+    "accession": "0001095073-26-000029",
+    "exhibit": "EX-99.1",
+    "chars": 45178
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 4.13
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -5.63
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 1.56
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -3.3
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 12.7
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 16.05
+   }
+  }
+ },
+ {
+  "order": 34,
+  "cik": "0000745732",
+  "ticker": "ROST",
+  "index_names": [
+   "ROSS STORES INC"
+  ],
+  "company": "ROSS STORES, INC.",
+  "outcome": "in",
+  "yahoo": "ROST",
+  "yahoo_name": "Ross Stores, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-23",
+    "accession": "0000745732-24-000022",
+    "exhibit": "EX-99.1",
+    "chars": 14435
+   },
+   "2025-03-15": {
+    "filed": "2025-03-04",
+    "accession": "0000745732-25-000007",
+    "exhibit": "EX-99.1",
+    "chars": 17235
+   },
+   "2025-06-15": {
+    "filed": "2025-05-22",
+    "accession": "0000745732-25-000022",
+    "exhibit": "EX-99.1",
+    "chars": 14725
+   },
+   "2025-09-15": {
+    "filed": "2025-08-21",
+    "accession": "0000745732-25-000047",
+    "exhibit": "EX-99.1",
+    "chars": 16707
+   },
+   "2026-06-15": {
+    "filed": "2026-05-21",
+    "accession": "0000745732-26-000025",
+    "exhibit": "EX-99.1",
+    "chars": 14473
+   },
+   "2026-08-15": {
+    "filed": "2026-05-21",
+    "accession": "0000745732-26-000025",
+    "exhibit": "EX-99.1",
+    "chars": 14473
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 6.65
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 6.8
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 11.83
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 25.6
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -4.25
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -5.39
+   }
+  }
+ },
+ {
+  "order": 35,
+  "cik": "0000217346",
+  "ticker": "TXT",
+  "index_names": [
+   "TEXTRON INC"
+  ],
+  "company": "TEXTRON INC",
+  "outcome": "in",
+  "yahoo": "TXT",
+  "yahoo_name": "Textron Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-25",
+    "accession": "0000217346-24-000050",
+    "exhibit": "EX-99.1",
+    "chars": 24548
+   },
+   "2025-03-15": {
+    "filed": "2025-01-22",
+    "accession": "0000217346-25-000014",
+    "exhibit": "EX-99.1",
+    "chars": 31106
+   },
+   "2025-06-15": {
+    "filed": "2025-04-24",
+    "accession": "0000217346-25-000044",
+    "exhibit": "EX-99.1",
+    "chars": 25816
+   },
+   "2025-09-15": {
+    "filed": "2025-07-24",
+    "accession": "0000217346-25-000066",
+    "exhibit": "EX-99.1",
+    "chars": 29618
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0000217346-26-000009",
+    "exhibit": "EX-99.1",
+    "chars": 27091
+   },
+   "2026-08-15": {
+    "filed": "2026-07-28",
+    "accession": "0000217346-26-000034",
+    "exhibit": "EX-99.1",
+    "chars": 31944
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 2.9
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 5.75
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 6.29
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 6.97
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -13.88
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -5.99
+   }
+  }
+ },
+ {
+  "order": 36,
+  "cik": "0001067701",
+  "ticker": "URI",
+  "index_names": [
+   "UNITED RENTALS INC",
+   "UNITED RENTALS"
+  ],
+  "company": "UNITED RENTALS, INC.",
+  "outcome": "in",
+  "yahoo": "URI",
+  "yahoo_name": "United Rentals, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-24",
+    "accession": "0001067701-24-000018",
+    "exhibit": "EX-99.1",
+    "chars": 42841
+   },
+   "2025-03-15": {
+    "filed": "2025-01-29",
+    "accession": "0001067701-25-000009",
+    "exhibit": "EX-99.1",
+    "chars": 48680
+   },
+   "2025-06-15": {
+    "filed": "2025-04-23",
+    "accession": "0001067701-25-000019",
+    "exhibit": "EX-99.1",
+    "chars": 47655
+   },
+   "2025-09-15": {
+    "filed": "2025-07-23",
+    "accession": "0001628280-25-035758",
+    "exhibit": "EX-99.1",
+    "chars": 49471
+   },
+   "2026-06-15": {
+    "filed": "2026-04-22",
+    "accession": "0001067701-26-000018",
+    "exhibit": "EX-99.1",
+    "chars": 46538
+   },
+   "2026-08-15": {
+    "filed": "2026-07-22",
+    "accession": "0001067701-26-000028",
+    "exhibit": "EX-99.1",
+    "chars": 49864
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 18.66
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 11.82
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 36.69
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -14.32
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -8.6
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -2.37
+   }
+  }
+ },
+ {
+  "order": 37,
+  "cik": "0000764180",
+  "ticker": "MO",
+  "index_names": [
+   "ALTRIA GROUP INC"
+  ],
+  "company": "ALTRIA GROUP, INC.",
+  "outcome": "in",
+  "yahoo": "MO",
+  "yahoo_name": "Altria Group, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-25",
+    "accession": "0000764180-24-000056",
+    "exhibit": "EX-99.1",
+    "chars": 43757
+   },
+   "2025-03-15": {
+    "filed": "2025-01-30",
+    "accession": "0000764180-25-000006",
+    "exhibit": "EX-99.1",
+    "chars": 73396
+   },
+   "2025-06-15": {
+    "filed": "2025-04-29",
+    "accession": "0000764180-25-000047",
+    "exhibit": "EX-99.1",
+    "chars": 53128
+   },
+   "2025-09-15": {
+    "filed": "2025-07-30",
+    "accession": "0000764180-25-000109",
+    "exhibit": "EX-99.1",
+    "chars": 67472
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0000764180-26-000056",
+    "exhibit": "EX-99.1",
+    "chars": 42765
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0000764180-26-000093",
+    "exhibit": "EX-99.1",
+    "chars": 62933
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 19.49
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 3.36
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 12.16
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -8.94
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 1.92
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 21.61
+   }
+  }
+ },
+ {
+  "order": 38,
+  "cik": "0001713683",
+  "ticker": "ZS",
+  "index_names": [
+   "ZSCALER INC",
+   "ZSCALER"
+  ],
+  "company": "Zscaler, Inc.",
+  "outcome": "in",
+  "yahoo": "ZS",
+  "yahoo_name": "Zscaler, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-30",
+    "accession": "0001713683-24-000072",
+    "exhibit": "EX-99.1",
+    "chars": 34320
+   },
+   "2025-03-15": {
+    "filed": "2025-03-05",
+    "accession": "0001713683-25-000025",
+    "exhibit": "EX-99.1",
+    "chars": 34642
+   },
+   "2025-06-15": {
+    "filed": "2025-05-29",
+    "accession": "0001713683-25-000078",
+    "exhibit": "EX-99.1",
+    "chars": 36218
+   },
+   "2025-09-15": {
+    "filed": "2025-09-02",
+    "accession": "0001713683-25-000138",
+    "exhibit": "EX-99.1",
+    "chars": 38323
+   },
+   "2026-06-15": {
+    "filed": "2026-05-26",
+    "accession": "0001713683-26-000095",
+    "exhibit": "EX-99.1",
+    "chars": 39108
+   },
+   "2026-08-15": {
+    "filed": "2026-05-26",
+    "accession": "0001713683-26-000095",
+    "exhibit": "EX-99.1",
+    "chars": 39108
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -7.69
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 52.65
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -5.39
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -19.38
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 48.67
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 4.83
+   }
+  }
+ },
+ {
+  "order": 39,
+  "cik": "0000875357",
+  "ticker": "BOKF",
+  "index_names": [
+   "BOK FINANCIAL CORP.",
+   "BOK FINANCIAL CORP"
+  ],
+  "company": "BOK FINANCIAL CORP",
+  "outcome": "in",
+  "yahoo": "BOKF",
+  "yahoo_name": "BOK Financial Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-24",
+    "accession": "0000875357-24-000020",
+    "exhibit": "EX-99.1",
+    "chars": 75813
+   },
+   "2025-03-15": {
+    "filed": "2025-01-17",
+    "accession": "0000875357-25-000004",
+    "exhibit": "EX-99.1",
+    "chars": 73663
+   },
+   "2025-06-15": {
+    "filed": "2025-04-21",
+    "accession": "0000875357-25-000023",
+    "exhibit": "EX-99.1",
+    "chars": 75271
+   },
+   "2025-09-15": {
+    "filed": "2025-07-21",
+    "accession": "0000875357-25-000039",
+    "exhibit": "EX-99.1",
+    "chars": 76492
+   },
+   "2026-06-15": {
+    "filed": "2026-04-20",
+    "accession": "0000875357-26-000031",
+    "exhibit": "EX-99.1",
+    "chars": 77467
+   },
+   "2026-08-15": {
+    "filed": "2026-07-20",
+    "accession": "0000875357-26-000045",
+    "exhibit": "EX-99.1",
+    "chars": 78306
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 18.64
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -7.83
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 18.51
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 9.03
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 3.27
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -10.42
+   }
+  }
+ },
+ {
+  "order": 40,
+  "cik": "0000813672",
+  "ticker": "CDNS",
+  "index_names": [
+   "CADENCE DESIGN SYSTEMS INC",
+   "CADENCE DESIGN SYSTEMS"
+  ],
+  "company": "CADENCE DESIGN SYSTEMS INC",
+  "outcome": "in",
+  "yahoo": "CDNS",
+  "yahoo_name": "Cadence Design Systems, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-22",
+    "accession": "0000813672-24-000083",
+    "exhibit": "EX-99.01",
+    "chars": 26715
+   },
+   "2025-03-15": {
+    "filed": "2025-02-18",
+    "accession": "0000813672-25-000016",
+    "exhibit": "EX-99.01",
+    "chars": 28701
+   },
+   "2025-06-15": {
+    "filed": "2025-04-28",
+    "accession": "0000813672-25-000046",
+    "exhibit": "EX-99.01",
+    "chars": 23506
+   },
+   "2025-09-15": {
+    "filed": "2025-07-28",
+    "accession": "0000813672-25-000108",
+    "exhibit": "EX-99.01",
+    "chars": 26398
+   },
+   "2026-06-15": {
+    "filed": "2026-04-27",
+    "accession": "0000813672-26-000044",
+    "exhibit": "EX-99.01",
+    "chars": 25027
+   },
+   "2026-08-15": {
+    "filed": "2026-07-27",
+    "accession": "0000813672-26-000089",
+    "exhibit": "EX-99.01",
+    "chars": 25623
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -13.9
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 21.25
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 17.17
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -9.41
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -30.56
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -0.56
+   }
+  }
+ },
+ {
+  "order": 41,
+  "cik": "0000079879",
+  "ticker": "PPG",
+  "index_names": [
+   "PPG INDUSTRIES INC",
+   "PPG INDUSTRIES"
+  ],
+  "company": "PPG INDUSTRIES INC",
+  "outcome": "in",
+  "yahoo": "PPG",
+  "yahoo_name": "PPG Industries, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-18",
+    "accession": "0000079879-24-000094",
+    "exhibit": "EX-99",
+    "chars": 25195
+   },
+   "2025-03-15": {
+    "filed": "2025-01-31",
+    "accession": "0000079879-25-000016",
+    "exhibit": "EX-99",
+    "chars": 55458
+   },
+   "2025-06-15": {
+    "filed": "2025-04-29",
+    "accession": "0000079879-25-000130",
+    "exhibit": "EX-99",
+    "chars": 29005
+   },
+   "2025-09-15": {
+    "filed": "2025-07-29",
+    "accession": "0000079879-25-000218",
+    "exhibit": "EX-99",
+    "chars": 30986
+   },
+   "2026-06-15": {
+    "filed": "2026-04-28",
+    "accession": "0000079879-26-000167",
+    "exhibit": "EX-99",
+    "chars": 29139
+   },
+   "2026-08-15": {
+    "filed": "2026-07-28",
+    "accession": "0000079879-26-000246",
+    "exhibit": "EX-99",
+    "chars": 29151
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 0.3
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -5.73
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 3.65
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -4.53
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -13.16
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 8.04
+   }
+  }
+ },
+ {
+  "order": 42,
+  "cik": "0001109354",
+  "ticker": "BRKR",
+  "index_names": [
+   "BRUKER CORP.",
+   "BRUKER CORP",
+   "BRUKER"
+  ],
+  "company": "BRUKER CORP",
+  "outcome": "in",
+  "yahoo": "BRKR",
+  "yahoo_name": "Bruker Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0000950170-24-051560",
+    "exhibit": "EX-99.1",
+    "chars": 30881
+   },
+   "2025-03-15": {
+    "filed": "2025-02-13",
+    "accession": "0000950170-25-019332",
+    "exhibit": "EX-99.1",
+    "chars": 39284
+   },
+   "2025-06-15": {
+    "filed": "2025-05-07",
+    "accession": "0000950170-25-064973",
+    "exhibit": "EX-99.1",
+    "chars": 29249
+   },
+   "2025-09-15": {
+    "filed": "2025-08-04",
+    "accession": "0000950170-25-101605",
+    "exhibit": "EX-99.1",
+    "chars": 38195
+   },
+   "2026-06-15": {
+    "filed": "2026-05-06",
+    "accession": "0001193125-26-207498",
+    "exhibit": "EX-99.1",
+    "chars": 28177
+   },
+   "2026-08-15": {
+    "filed": "2026-08-04",
+    "accession": "0001193125-26-331511",
+    "exhibit": "EX-99.1",
+    "chars": 35197
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 1.83
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -16.59
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -16.16
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 42.77
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -1.47
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 6.83
+   }
+  }
+ },
+ {
+  "order": 43,
+  "cik": "0001321655",
+  "ticker": "PLTR",
+  "index_names": [
+   "PALANTIR TECHNOLOGIES INC CLASS A",
+   "PALANTIR TECHNOLOGIES CLASS A"
+  ],
+  "company": "Palantir Technologies Inc.",
+  "outcome": "in",
+  "yahoo": "PLTR",
+  "yahoo_name": "Palantir Technologies Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-06",
+    "accession": "0001321655-24-000069",
+    "exhibit": "EX-99.1",
+    "chars": 23497
+   },
+   "2025-03-15": {
+    "filed": "2025-02-03",
+    "accession": "0001321655-25-000007",
+    "exhibit": "EX-99.1",
+    "chars": 30003
+   },
+   "2025-06-15": {
+    "filed": "2025-05-05",
+    "accession": "0001321655-25-000063",
+    "exhibit": "EX-99.1",
+    "chars": 24210
+   },
+   "2025-09-15": {
+    "filed": "2025-08-04",
+    "accession": "0001321655-25-000105",
+    "exhibit": "EX-99.1",
+    "chars": 24823
+   },
+   "2026-06-15": {
+    "filed": "2026-05-04",
+    "accession": "0001321655-26-000026",
+    "exhibit": "EX-99.1",
+    "chars": 23414
+   },
+   "2026-08-15": {
+    "filed": "2026-08-03",
+    "accession": "0001321655-26-000039",
+    "exhibit": "EX-99.1",
+    "chars": 24481
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 51.0
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 59.32
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 24.61
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 7.03
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 28.1
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -3.48
+   }
+  }
+ },
+ {
+  "order": 44,
+  "cik": "0000740260",
+  "ticker": "VTR",
+  "index_names": [
+   "VENTAS REIT INC",
+   "VENTAS REIT"
+  ],
+  "company": "Ventas, Inc.",
+  "outcome": "in",
+  "yahoo": "VTR",
+  "yahoo_name": "Ventas, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0000740260-24-000135",
+    "exhibit": "EX-99.1",
+    "chars": 46503
+   },
+   "2025-03-15": {
+    "filed": "2025-02-12",
+    "accession": "0000740260-25-000049",
+    "exhibit": "EX-99.1",
+    "chars": 57432
+   },
+   "2025-06-15": {
+    "filed": "2025-04-30",
+    "accession": "0001104659-25-042582",
+    "exhibit": "EX-99.1",
+    "chars": 51289
+   },
+   "2025-09-15": {
+    "filed": "2025-07-30",
+    "accession": "0000740260-25-000228",
+    "exhibit": "EX-99.1",
+    "chars": 50695
+   },
+   "2026-06-15": {
+    "filed": "2026-04-27",
+    "accession": "0000740260-26-000016",
+    "exhibit": "EX-99.1",
+    "chars": 49231
+   },
+   "2026-08-15": {
+    "filed": "2026-07-29",
+    "accession": "0000740260-26-000022",
+    "exhibit": "EX-99.1",
+    "chars": 50601
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 31.01
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -3.86
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 10.22
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 13.47
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 6.73
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -2.26
+   }
+  }
+ },
+ {
+  "order": 45,
+  "cik": "0000764622",
+  "ticker": "PNW",
+  "index_names": [
+   "PINNACLE WEST CORP",
+   "PINNACLE WEST"
+  ],
+  "company": "PINNACLE WEST CAPITAL CORP",
+  "outcome": "in",
+  "yahoo": "PNW",
+  "yahoo_name": "Pinnacle West Capital Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0000764622-24-000043",
+    "exhibit": "EX-99.1",
+    "chars": 14441
+   },
+   "2025-03-15": {
+    "filed": "2025-02-25",
+    "accession": "0000764622-25-000022",
+    "exhibit": "EX-99.1",
+    "chars": 16480
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0000764622-25-000045",
+    "exhibit": "EX-99.1",
+    "chars": 15487
+   },
+   "2025-09-15": {
+    "filed": "2025-08-06",
+    "accession": "0000764622-25-000070",
+    "exhibit": "EX-99.1",
+    "chars": 17734
+   },
+   "2026-06-15": {
+    "filed": "2026-05-04",
+    "accession": "0000764622-26-000026",
+    "exhibit": "EX-99.1",
+    "chars": 14208
+   },
+   "2026-08-15": {
+    "filed": "2026-08-04",
+    "accession": "0000764622-26-000040",
+    "exhibit": "EX-99.1",
+    "chars": 16978
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 19.81
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -3.07
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -1.87
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 2.14
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -7.27
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 6.37
+   }
+  }
+ },
+ {
+  "order": 46,
+  "cik": "0000899051",
+  "ticker": "ALL",
+  "index_names": [
+   "ALLSTATE CORP"
+  ],
+  "company": "ALLSTATE CORP",
+  "outcome": "in",
+  "yahoo": "ALL",
+  "yahoo_name": "The Allstate Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0000899051-24-000023",
+    "exhibit": "EX-99.1",
+    "chars": 41523
+   },
+   "2025-03-15": {
+    "filed": "2025-02-05",
+    "accession": "0000899051-25-000009",
+    "exhibit": "EX-99.1",
+    "chars": 45236
+   },
+   "2025-06-15": {
+    "filed": "2025-04-30",
+    "accession": "0000899051-25-000040",
+    "exhibit": "EX-99.1",
+    "chars": 37495
+   },
+   "2025-09-15": {
+    "filed": "2025-07-30",
+    "accession": "0000899051-25-000068",
+    "exhibit": "EX-99.1",
+    "chars": 42616
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0000899051-26-000074",
+    "exhibit": "EX-99.1",
+    "chars": 36467
+   },
+   "2026-08-15": {
+    "filed": "2026-08-05",
+    "accession": "0000899051-26-000117",
+    "exhibit": "EX-99.1",
+    "chars": 39681
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 20.47
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -3.67
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -0.53
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 8.15
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 16.44
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 2.81
+   }
+  }
+ },
+ {
+  "order": 47,
+  "cik": "0001166003",
+  "ticker": "XPO",
+  "index_names": [
+   "XPO LOGISTICS INC",
+   "XPO INC",
+   "XPO"
+  ],
+  "company": "XPO, Inc.",
+  "outcome": "in",
+  "yahoo": "XPO",
+  "yahoo_name": "XPO, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-03",
+    "accession": "0001104659-24-056657",
+    "exhibit": "EX-99.1",
+    "chars": 31072
+   },
+   "2025-03-15": {
+    "filed": "2025-02-06",
+    "accession": "0001104659-25-009873",
+    "exhibit": "EX-99.1",
+    "chars": 39918
+   },
+   "2025-06-15": {
+    "filed": "2025-04-30",
+    "accession": "0001104659-25-041747",
+    "exhibit": "EX-99.1",
+    "chars": 33534
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0001104659-25-072436",
+    "exhibit": "EX-99.1",
+    "chars": 34407
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0001104659-26-052072",
+    "exhibit": "EX-99.1",
+    "chars": 30839
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0001104659-26-088438",
+    "exhibit": "EX-99.1",
+    "chars": 36777
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 6.32
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 12.32
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 11.18
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 9.53
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -19.25
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -8.65
+   }
+  }
+ },
+ {
+  "order": 48,
+  "cik": "0000730263",
+  "ticker": "THO",
+  "index_names": [
+   "THOR INDUSTRIES INC.",
+   "THOR INDUSTRIES INC",
+   "THOR INDUSTRIES"
+  ],
+  "company": "THOR INDUSTRIES INC",
+  "outcome": "out",
+  "reason": "latest results 8-K before 2025-09-15 is 2025-06-04, over 100 days old"
+ },
+ {
+  "order": 49,
+  "cik": "0000023217",
+  "ticker": "CAG",
+  "index_names": [
+   "CONAGRA FOODS INC",
+   "CONAGRA BRANDS INC",
+   "CONAGRA BRANDS"
+  ],
+  "company": "CONAGRA BRANDS INC.",
+  "outcome": "in",
+  "yahoo": "CAG",
+  "yahoo_name": "Conagra Brands, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-04",
+    "accession": "0001437749-24-011000",
+    "exhibit": "EX-99.1",
+    "chars": 45166
+   },
+   "2025-03-15": {
+    "filed": "2024-12-19",
+    "accession": "0001558370-24-016370",
+    "exhibit": "EX-99.1",
+    "chars": 49926
+   },
+   "2025-06-15": {
+    "filed": "2025-04-03",
+    "accession": "0000023217-25-000011",
+    "exhibit": "EX-99.1",
+    "chars": 53430
+   },
+   "2025-09-15": {
+    "filed": "2025-07-10",
+    "accession": "0000023217-25-000039",
+    "exhibit": "EX-99.1",
+    "chars": 57640
+   },
+   "2026-06-15": {
+    "filed": "2026-04-01",
+    "accession": "0000023217-26-000010",
+    "exhibit": "EX-99.1",
+    "chars": 53541
+   },
+   "2026-08-15": {
+    "filed": "2026-07-15",
+    "accession": "0000023217-26-000022",
+    "exhibit": "EX-99.1",
+    "chars": 56723
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 14.41
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -14.69
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -11.85
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -1.94
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 11.62
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -4.6
+   }
+  }
+ },
+ {
+  "order": 50,
+  "cik": "0000751364",
+  "ticker": "NNN",
+  "index_names": [
+   "NNN REIT INC",
+   "NNN REIT"
+  ],
+  "company": "NNN REIT, INC.",
+  "outcome": "in",
+  "yahoo": "NNN",
+  "yahoo_name": "NNN REIT, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0000950170-24-050912",
+    "exhibit": "EX-99.1",
+    "chars": 21617
+   },
+   "2025-03-15": {
+    "filed": "2025-02-11",
+    "accession": "0000950170-25-017471",
+    "exhibit": "EX-99.1",
+    "chars": 28294
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0000950170-25-061453",
+    "exhibit": "EX-99.1",
+    "chars": 27462
+   },
+   "2025-09-15": {
+    "filed": "2025-08-05",
+    "accession": "0000950170-25-102425",
+    "exhibit": "EX-99.1",
+    "chars": 31924
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0001193125-26-194205",
+    "exhibit": "EX-99.1",
+    "chars": 30542
+   },
+   "2026-08-15": {
+    "filed": "2026-08-05",
+    "accession": "0001193125-26-333958",
+    "exhibit": "EX-99.1",
+    "chars": 34255
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 17.22
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 1.66
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 2.74
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -4.46
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -4.72
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -9.12
+   }
+  }
+ },
+ {
+  "order": 51,
+  "cik": "0000064040",
+  "ticker": "SPGI",
+  "index_names": [
+   "S&P GLOBAL INC",
+   "S&P GLOBAL"
+  ],
+  "company": "S&P Global Inc.",
+  "outcome": "in",
+  "yahoo": "SPGI",
+  "yahoo_name": "S&P Global Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-25",
+    "accession": "0000064040-24-000121",
+    "exhibit": "EX-99",
+    "chars": 40036
+   },
+   "2025-03-15": {
+    "filed": "2025-02-11",
+    "accession": "0000064040-25-000046",
+    "exhibit": "EX-99",
+    "chars": 56444
+   },
+   "2025-06-15": {
+    "filed": "2025-04-29",
+    "accession": "0000064040-25-000122",
+    "exhibit": "EX-99.1",
+    "chars": 43006
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0000064040-25-000143",
+    "exhibit": "EX-99.1",
+    "chars": 54366
+   },
+   "2026-06-15": {
+    "filed": "2026-04-28",
+    "accession": "0000064040-26-000019",
+    "exhibit": "EX-99",
+    "chars": 41783
+   },
+   "2026-08-15": {
+    "filed": "2026-07-28",
+    "accession": "0000064040-26-000040",
+    "exhibit": "EX-99.1",
+    "chars": 74219
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 19.8
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 3.28
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 8.66
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -7.97
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 3.05
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 13.34
+   }
+  }
+ },
+ {
+  "order": 52,
+  "cik": "0000027904",
+  "ticker": "DAL",
+  "index_names": [
+   "DELTA AIR LINES INC",
+   "DELTA AIR LINES"
+  ],
+  "company": "DELTA AIR LINES, INC.",
+  "outcome": "in",
+  "yahoo": "DAL",
+  "yahoo_name": "Delta Air Lines, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-10",
+    "accession": "0001683168-24-002249",
+    "exhibit": "EX-99.1",
+    "chars": 51684
+   },
+   "2025-03-15": {
+    "filed": "2025-01-10",
+    "accession": "0001683168-25-000182",
+    "exhibit": "EX-99.1",
+    "chars": 61109
+   },
+   "2025-06-15": {
+    "filed": "2025-04-09",
+    "accession": "0001683168-25-002353",
+    "exhibit": "EX-99.1",
+    "chars": 46834
+   },
+   "2025-09-15": {
+    "filed": "2025-07-10",
+    "accession": "0001683168-25-005002",
+    "exhibit": "EX-99.1",
+    "chars": 49987
+   },
+   "2026-06-15": {
+    "filed": "2026-04-08",
+    "accession": "0000027904-26-000020",
+    "exhibit": "EX-99.1",
+    "chars": 46557
+   },
+   "2026-08-15": {
+    "filed": "2026-07-10",
+    "accession": "0000027904-26-000029",
+    "exhibit": "EX-99.1",
+    "chars": 52969
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -6.94
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 0.92
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 24.63
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 22.37
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -5.93
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -3.2
+   }
+  }
+ },
+ {
+  "order": 53,
+  "cik": "0001524472",
+  "ticker": "XYL",
+  "index_names": [
+   "XYLEM INC"
+  ],
+  "company": "Xylem Inc.",
+  "outcome": "in",
+  "yahoo": "XYL",
+  "yahoo_name": "Xylem Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0001524472-24-000013",
+    "exhibit": "EX-99.1",
+    "chars": 35106
+   },
+   "2025-03-15": {
+    "filed": "2025-02-04",
+    "accession": "0001524472-25-000010",
+    "exhibit": "EX-99.1",
+    "chars": 39224
+   },
+   "2025-06-15": {
+    "filed": "2025-04-29",
+    "accession": "0001524472-25-000019",
+    "exhibit": "EX-99.1",
+    "chars": 26519
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0001524472-25-000035",
+    "exhibit": "EX-99.1",
+    "chars": 28737
+   },
+   "2026-06-15": {
+    "filed": "2026-04-28",
+    "accession": "0001524472-26-000065",
+    "exhibit": "EX-99.1",
+    "chars": 26850
+   },
+   "2026-08-15": {
+    "filed": "2026-07-28",
+    "accession": "0001524472-26-000108",
+    "exhibit": "EX-99.1",
+    "chars": 32095
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -4.96
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 2.56
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 13.25
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -2.19
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -2.76
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -21.01
+   }
+  }
+ },
+ {
+  "order": 54,
+  "cik": "0000939767",
+  "ticker": "EXEL",
+  "index_names": [
+   "EXELIXIS INC"
+  ],
+  "company": "EXELIXIS, INC.",
+  "outcome": "in",
+  "yahoo": "EXEL",
+  "yahoo_name": "Exelixis, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-30",
+    "accession": "0000939767-24-000054",
+    "exhibit": "EX-99.1",
+    "chars": 27368
+   },
+   "2025-03-15": {
+    "filed": "2025-02-11",
+    "accession": "0000939767-25-000017",
+    "exhibit": "EX-99.1",
+    "chars": 32587
+   },
+   "2025-06-15": {
+    "filed": "2025-05-13",
+    "accession": "0000939767-25-000074",
+    "exhibit": "EX-99.1",
+    "chars": 26415
+   },
+   "2025-09-15": {
+    "filed": "2025-07-28",
+    "accession": "0000939767-25-000111",
+    "exhibit": "EX-99.1",
+    "chars": 30019
+   },
+   "2026-06-15": {
+    "filed": "2026-05-05",
+    "accession": "0000939767-26-000058",
+    "exhibit": "EX-99.1",
+    "chars": 28806
+   },
+   "2026-08-15": {
+    "filed": "2026-08-05",
+    "accession": "0000939767-26-000096",
+    "exhibit": "EX-99.1",
+    "chars": 29270
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 21.71
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 13.48
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -6.2
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 6.08
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 7.36
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 34.66
+   }
+  }
+ },
+ {
+  "order": 55,
+  "cik": "0001423689",
+  "ticker": "AGNC",
+  "index_names": [
+   "AGNC INVESTMENT REIT CORP",
+   "AGNC INVESTMENT REIT"
+  ],
+  "company": "AGNC Investment Corp.",
+  "outcome": "in",
+  "yahoo": "AGNC",
+  "yahoo_name": "AGNC Investment Corp.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-22",
+    "accession": "0001423689-24-000037",
+    "exhibit": "EX-99.1",
+    "chars": 43146
+   },
+   "2025-03-15": {
+    "filed": "2025-01-27",
+    "accession": "0001423689-25-000002",
+    "exhibit": "EX-99.1",
+    "chars": 47007
+   },
+   "2025-06-15": {
+    "filed": "2025-04-21",
+    "accession": "0001423689-25-000043",
+    "exhibit": "EX-99.1",
+    "chars": 45036
+   },
+   "2025-09-15": {
+    "filed": "2025-07-21",
+    "accession": "0001423689-25-000061",
+    "exhibit": "EX-99.1",
+    "chars": 45328
+   },
+   "2026-06-15": {
+    "filed": "2026-04-20",
+    "accession": "0001423689-26-000095",
+    "exhibit": "EX-99.1",
+    "chars": 46718
+   },
+   "2026-08-15": {
+    "filed": "2026-07-20",
+    "accession": "0001423689-26-000124",
+    "exhibit": "EX-99.1",
+    "chars": 45832
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 9.61
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -5.54
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 13.81
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 5.37
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -1.58
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -22.05
+   }
+  }
+ },
+ {
+  "order": 56,
+  "cik": "0000056047",
+  "ticker": "KEX",
+  "index_names": [
+   "KIRBY CORP.",
+   "KIRBY CORP"
+  ],
+  "company": "KIRBY CORP",
+  "outcome": "in",
+  "yahoo": "KEX",
+  "yahoo_name": "Kirby Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-25",
+    "accession": "0000950170-24-048311",
+    "exhibit": "EX-99.1",
+    "chars": 27287
+   },
+   "2025-03-15": {
+    "filed": "2025-01-30",
+    "accession": "0000950170-25-010957",
+    "exhibit": "EX-99.1",
+    "chars": 31664
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0000950170-25-061643",
+    "exhibit": "EX-99.1",
+    "chars": 25742
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0000950170-25-100695",
+    "exhibit": "EX-99.1",
+    "chars": 26916
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0001193125-26-196337",
+    "exhibit": "EX-99.1",
+    "chars": 26168
+   },
+   "2026-08-15": {
+    "filed": "2026-07-29",
+    "accession": "0001193125-26-323594",
+    "exhibit": "EX-99.1",
+    "chars": 27699
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 2.51
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 11.92
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -23.79
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 30.74
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -2.14
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -6.42
+   }
+  }
+ },
+ {
+  "order": 57,
+  "cik": "0000317540",
+  "ticker": "COKE",
+  "index_names": [
+   "COCA COLA CONSOLIDATED INC",
+   "COCA COLA CONSOLIDATED"
+  ],
+  "company": "Coca-Cola Consolidated, Inc.",
+  "outcome": "in",
+  "yahoo": "COKE",
+  "yahoo_name": "Coca-Cola Consolidated, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-06",
+    "accession": "0000317540-24-000030",
+    "exhibit": "EX-99.1",
+    "chars": 23966
+   },
+   "2025-03-15": {
+    "filed": "2025-02-20",
+    "accession": "0000317540-25-000024",
+    "exhibit": "EX-99.1",
+    "chars": 26152
+   },
+   "2025-06-15": {
+    "filed": "2025-04-30",
+    "accession": "0000317540-25-000052",
+    "exhibit": "EX-99.1",
+    "chars": 21658
+   },
+   "2025-09-15": {
+    "filed": "2025-07-24",
+    "accession": "0000317540-25-000069",
+    "exhibit": "EX-99.1",
+    "chars": 25799
+   },
+   "2026-06-15": {
+    "filed": "2026-05-06",
+    "accession": "0001628280-26-031296",
+    "exhibit": "EX-99.1",
+    "chars": 25372
+   },
+   "2026-08-15": {
+    "filed": "2026-08-05",
+    "accession": "0001628280-26-053365",
+    "exhibit": "EX-99.1",
+    "chars": 29192
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 29.24
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -17.47
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 12.36
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 36.53
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 7.27
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 13.47
+   }
+  }
+ },
+ {
+  "order": 58,
+  "cik": "0001370637",
+  "ticker": "ETSY",
+  "index_names": [
+   "ETSY INC",
+   "ETSY"
+  ],
+  "company": "ETSY INC",
+  "outcome": "in",
+  "yahoo": "ETSY",
+  "yahoo_name": "Etsy, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0001370637-24-000028",
+    "exhibit": "EX-99.1",
+    "chars": 29729
+   },
+   "2025-03-15": {
+    "filed": "2025-02-19",
+    "accession": "0001370637-25-000015",
+    "exhibit": "EX-99.1",
+    "chars": 27577
+   },
+   "2025-06-15": {
+    "filed": "2025-04-30",
+    "accession": "0001370637-25-000038",
+    "exhibit": "EX-99.1",
+    "chars": 25765
+   },
+   "2025-09-15": {
+    "filed": "2025-07-30",
+    "accession": "0001370637-25-000064",
+    "exhibit": "EX-99.1",
+    "chars": 25981
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0001370637-26-000042",
+    "exhibit": "EX-99.1",
+    "chars": 49690
+   },
+   "2026-08-15": {
+    "filed": "2026-08-05",
+    "accession": "0001370637-26-000079",
+    "exhibit": "EX-99.1",
+    "chars": 58008
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -5.47
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 22.65
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 3.23
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -8.08
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 2.51
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 11.39
+   }
+  }
+ },
+ {
+  "order": 59,
+  "cik": "0000040704",
+  "ticker": "GIS",
+  "index_names": [
+   "GENERAL MILLS INC"
+  ],
+  "company": "GENERAL MILLS INC",
+  "outcome": "in",
+  "yahoo": "GIS",
+  "yahoo_name": "General Mills, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-03-20",
+    "accession": "0001193125-24-072050",
+    "exhibit": "EX-99",
+    "chars": 59832
+   },
+   "2025-03-15": {
+    "filed": "2024-12-18",
+    "accession": "0001193125-24-280822",
+    "exhibit": "EX-99",
+    "chars": 60302
+   },
+   "2025-06-15": {
+    "filed": "2025-03-19",
+    "accession": "0001193125-25-057150",
+    "exhibit": "EX-99",
+    "chars": 64020
+   },
+   "2025-09-15": {
+    "filed": "2025-06-25",
+    "accession": "0001193125-25-146132",
+    "exhibit": "EX-99",
+    "chars": 72853
+   },
+   "2026-06-15": {
+    "filed": "2026-03-18",
+    "accession": "0001628280-26-019020",
+    "exhibit": "EX-99",
+    "chars": 64510
+   },
+   "2026-08-15": {
+    "filed": "2026-07-01",
+    "accession": "0001628280-26-046337",
+    "exhibit": "EX-99",
+    "chars": 77616
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 13.62
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -9.13
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -7.39
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -2.77
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 8.59
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -10.78
+   }
+  }
+ },
+ {
+  "order": 60,
+  "cik": "0000277948",
+  "ticker": "CSX",
+  "index_names": [
+   "CSX CORP",
+   "CSX"
+  ],
+  "company": "CSX CORP",
+  "outcome": "in",
+  "yahoo": "CSX",
+  "yahoo_name": "CSX Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-17",
+    "accession": "0000277948-24-000030",
+    "exhibit": "EX-99.1",
+    "chars": 7781
+   },
+   "2025-03-15": {
+    "filed": "2025-01-23",
+    "accession": "0000277948-25-000004",
+    "exhibit": "EX-99.1",
+    "chars": 9055
+   },
+   "2025-06-15": {
+    "filed": "2025-04-16",
+    "accession": "0000277948-25-000027",
+    "exhibit": "EX-99.1",
+    "chars": 7461
+   },
+   "2025-09-15": {
+    "filed": "2025-07-23",
+    "accession": "0000277948-25-000043",
+    "exhibit": "EX-99.1",
+    "chars": 7662
+   },
+   "2026-06-15": {
+    "filed": "2026-04-22",
+    "accession": "0000277948-26-000013",
+    "exhibit": "EX-99.1",
+    "chars": 7449
+   },
+   "2026-08-15": {
+    "filed": "2026-07-22",
+    "accession": "0000277948-26-000031",
+    "exhibit": "EX-99.1",
+    "chars": 7733
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 4.53
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 7.48
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 1.59
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 14.82
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 2.96
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 4.05
+   }
+  }
+ },
+ {
+  "order": 61,
+  "cik": "0001758730",
+  "ticker": "TW",
+  "index_names": [
+   "TRADEWEB MARKETS INC CLASS A"
+  ],
+  "company": "Tradeweb Markets Inc.",
+  "outcome": "in",
+  "yahoo": "TW",
+  "yahoo_name": "Tradeweb Markets Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-25",
+    "accession": "0001758730-24-000092",
+    "exhibit": "EX-99.1",
+    "chars": 44379
+   },
+   "2025-03-15": {
+    "filed": "2025-02-06",
+    "accession": "0001758730-25-000035",
+    "exhibit": "EX-99.1",
+    "chars": 51222
+   },
+   "2025-06-15": {
+    "filed": "2025-04-30",
+    "accession": "0001758730-25-000107",
+    "exhibit": "EX-99.1",
+    "chars": 46225
+   },
+   "2025-09-15": {
+    "filed": "2025-07-30",
+    "accession": "0001758730-25-000160",
+    "exhibit": "EX-99.1",
+    "chars": 50474
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0001758730-26-000095",
+    "exhibit": "EX-99.1",
+    "chars": 51814
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0001758730-26-000132",
+    "exhibit": "EX-99.1",
+    "chars": 52584
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 12.78
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 1.16
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -14.83
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -10.68
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -0.05
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 25.05
+   }
+  }
+ },
+ {
+  "order": 62,
+  "cik": "0001600033",
+  "ticker": "ELF",
+  "index_names": [
+   "ELF BEAUTY INC",
+   "ELF BEAUTY"
+  ],
+  "company": "e.l.f. Beauty, Inc.",
+  "outcome": "out",
+  "reason": "latest results 8-K before 2025-06-15 is 2025-02-06, over 100 days old"
+ },
+ {
+  "order": 63,
+  "cik": "0001603923",
+  "ticker": "WFRD",
+  "index_names": [
+   "WEATHERFORD INTERNATIONAL PLC"
+  ],
+  "company": "Weatherford International plc",
+  "outcome": "in",
+  "yahoo": "WFRD",
+  "yahoo_name": "Weatherford International Corp",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-23",
+    "accession": "0001603923-24-000080",
+    "exhibit": "EX-99.1",
+    "chars": 32021
+   },
+   "2025-03-15": {
+    "filed": "2025-02-05",
+    "accession": "0001603923-25-000046",
+    "exhibit": "EX-99.1",
+    "chars": 39141
+   },
+   "2025-06-15": {
+    "filed": "2025-04-22",
+    "accession": "0001603923-25-000081",
+    "exhibit": "EX-99.1",
+    "chars": 32917
+   },
+   "2025-09-15": {
+    "filed": "2025-07-22",
+    "accession": "0001603923-25-000136",
+    "exhibit": "EX-99.1",
+    "chars": 36283
+   },
+   "2026-06-15": {
+    "filed": "2026-04-21",
+    "accession": "0001603923-26-000041",
+    "exhibit": "EX-99.1",
+    "chars": 38936
+   },
+   "2026-08-15": {
+    "filed": "2026-07-21",
+    "accession": "0001603923-26-000082",
+    "exhibit": "EX-99.1",
+    "chars": 41357
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -17.76
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 0.42
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 16.3
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 29.09
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -14.43
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -8.49
+   }
+  }
+ },
+ {
+  "order": 64,
+  "cik": "0001024478",
+  "ticker": "ROK",
+  "index_names": [
+   "ROCKWELL AUTOMATION INC"
+  ],
+  "company": "ROCKWELL AUTOMATION, INC",
+  "outcome": "in",
+  "yahoo": "ROK",
+  "yahoo_name": "Rockwell Automation, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-07",
+    "accession": "0001024478-24-000050",
+    "exhibit": "EX-99",
+    "chars": 40285
+   },
+   "2025-03-15": {
+    "filed": "2025-02-10",
+    "accession": "0001024478-25-000008",
+    "exhibit": "EX-99",
+    "chars": 34078
+   },
+   "2025-06-15": {
+    "filed": "2025-05-07",
+    "accession": "0001024478-25-000033",
+    "exhibit": "EX-99",
+    "chars": 38262
+   },
+   "2025-09-15": {
+    "filed": "2025-08-06",
+    "accession": "0001024478-25-000081",
+    "exhibit": "EX-99",
+    "chars": 38475
+   },
+   "2026-06-15": {
+    "filed": "2026-05-05",
+    "accession": "0001024478-26-000020",
+    "exhibit": "EX-99",
+    "chars": 45091
+   },
+   "2026-08-15": {
+    "filed": "2026-08-04",
+    "accession": "0001024478-26-000028",
+    "exhibit": "EX-99",
+    "chars": 46429
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 3.86
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 22.68
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 9.41
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 16.36
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -9.77
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -10.16
+   }
+  }
+ },
+ {
+  "order": 65,
+  "cik": "0001796209",
+  "ticker": "APG",
+  "index_names": [
+   "API GROUP CORP",
+   "API GROUP"
+  ],
+  "company": "APi Group Corp",
+  "outcome": "in",
+  "yahoo": "APG",
+  "yahoo_name": "APi Group Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-06-04",
+    "accession": "0001628280-24-026540",
+    "exhibit": "EX-99.1",
+    "chars": 11646
+   },
+   "2025-03-15": {
+    "filed": "2025-02-26",
+    "accession": "0001628280-25-007968",
+    "exhibit": "EX-99.1",
+    "chars": 57530
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0001628280-25-021336",
+    "exhibit": "EX-99.1",
+    "chars": 47943
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0001628280-25-036849",
+    "exhibit": "EX-99.1",
+    "chars": 52082
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0001796209-26-000003",
+    "exhibit": "EX-99.1",
+    "chars": 47220
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0001628280-26-050806",
+    "exhibit": "EX-99.1",
+    "chars": 44689
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -9.43
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 28.73
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 10.53
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 11.49
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -11.26
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -1.09
+   }
+  }
+ },
+ {
+  "order": 66,
+  "cik": "0000831641",
+  "ticker": "TTEK",
+  "index_names": [
+   "TETRA TECH INC",
+   "TETRA TECH"
+  ],
+  "company": "TETRA TECH INC",
+  "outcome": "in",
+  "yahoo": "TTEK",
+  "yahoo_name": "Tetra Tech, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0001104659-24-055798",
+    "exhibit": "EX-99.1",
+    "chars": 22907
+   },
+   "2025-03-15": {
+    "filed": "2025-01-30",
+    "accession": "0001104659-25-007277",
+    "exhibit": "EX-99.1",
+    "chars": 20843
+   },
+   "2025-06-15": {
+    "filed": "2025-05-07",
+    "accession": "0001104659-25-045597",
+    "exhibit": "EX-99.1",
+    "chars": 24685
+   },
+   "2025-09-15": {
+    "filed": "2025-07-30",
+    "accession": "0001104659-25-072237",
+    "exhibit": "EX-99.1",
+    "chars": 24160
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0001104659-26-051486",
+    "exhibit": "EX-99.1",
+    "chars": 24019
+   },
+   "2026-08-15": {
+    "filed": "2026-07-29",
+    "accession": "0001104659-26-088213",
+    "exhibit": "EX-99.1",
+    "chars": 23028
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 10.96
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 24.06
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 0.68
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -4.79
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 31.41
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 6.35
+   }
+  }
+ },
+ {
+  "order": 67,
+  "cik": "0001408198",
+  "ticker": "MSCI",
+  "index_names": [
+   "MSCI INC",
+   "MSCI"
+  ],
+  "company": "MSCI Inc.",
+  "outcome": "in",
+  "yahoo": "MSCI",
+  "yahoo_name": "MSCI Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-23",
+    "accession": "0001408198-24-000072",
+    "exhibit": "EX-99.1",
+    "chars": 54940
+   },
+   "2025-03-15": {
+    "filed": "2025-01-29",
+    "accession": "0001408198-25-000014",
+    "exhibit": "EX-99.1",
+    "chars": 67172
+   },
+   "2025-06-15": {
+    "filed": "2025-04-22",
+    "accession": "0001408198-25-000109",
+    "exhibit": "EX-99.1",
+    "chars": 54145
+   },
+   "2025-09-15": {
+    "filed": "2025-07-22",
+    "accession": "0001408198-25-000175",
+    "exhibit": "EX-99.1",
+    "chars": 63772
+   },
+   "2026-06-15": {
+    "filed": "2026-04-21",
+    "accession": "0001408198-26-000032",
+    "exhibit": "EX-99.1",
+    "chars": 52303
+   },
+   "2026-08-15": {
+    "filed": "2026-07-21",
+    "accession": "0001408198-26-000044",
+    "exhibit": "EX-99.1",
+    "chars": 65478
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 17.27
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -1.85
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 6.58
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -3.7
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -10.57
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 16.01
+   }
+  }
+ },
+ {
+  "order": 68,
+  "cik": "0001214816",
+  "ticker": "AXS",
+  "index_names": [
+   "AXIS CAPITAL HOLDINGS LTD",
+   "AXIS CAPITAL HOLDINGS"
+  ],
+  "company": "AXIS CAPITAL HOLDINGS LTD",
+  "outcome": "in",
+  "yahoo": "AXS",
+  "yahoo_name": "AXIS Capital Holdings Limited",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0001214816-24-000054",
+    "exhibit": "EX-99.1",
+    "chars": 51633
+   },
+   "2025-03-15": {
+    "filed": "2025-01-29",
+    "accession": "0001214816-25-000029",
+    "exhibit": "EX-99.1",
+    "chars": 69703
+   },
+   "2025-06-15": {
+    "filed": "2025-04-30",
+    "accession": "0001214816-25-000112",
+    "exhibit": "EX-99.1",
+    "chars": 58543
+   },
+   "2025-09-15": {
+    "filed": "2025-07-29",
+    "accession": "0001214816-25-000148",
+    "exhibit": "EX-99.1",
+    "chars": 68853
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0001214816-26-000160",
+    "exhibit": "EX-99.1",
+    "chars": 50212
+   },
+   "2026-08-15": {
+    "filed": "2026-07-28",
+    "accession": "0001214816-26-000201",
+    "exhibit": "EX-99.1",
+    "chars": 60484
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 14.41
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 10.25
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -6.42
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 10.93
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -0.36
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 7.93
+   }
+  }
+ },
+ {
+  "order": 69,
+  "cik": "0000880266",
+  "ticker": "AGCO",
+  "index_names": [
+   "AGCO CORP.",
+   "AGCO CORP",
+   "AGCO"
+  ],
+  "company": "AGCO CORP /DE",
+  "outcome": "in",
+  "yahoo": "AGCO",
+  "yahoo_name": "AGCO Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0000880266-24-000036",
+    "exhibit": "EX-99.1",
+    "chars": 39647
+   },
+   "2025-03-15": {
+    "filed": "2025-02-06",
+    "accession": "0000880266-25-000004",
+    "exhibit": "EX-99.1",
+    "chars": 59891
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0000880266-25-000024",
+    "exhibit": "EX-99.1",
+    "chars": 43072
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0000880266-25-000042",
+    "exhibit": "EX-99.1",
+    "chars": 54095
+   },
+   "2026-06-15": {
+    "filed": "2026-05-05",
+    "accession": "0000880266-26-000054",
+    "exhibit": "EX-99.1",
+    "chars": 39366
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0000880266-26-000066",
+    "exhibit": "EX-99.1",
+    "chars": 47562
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -12.0
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 7.49
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 9.35
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -0.99
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 10.33
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 10.47
+   }
+  }
+ },
+ {
+  "order": 70,
+  "cik": "0000106535",
+  "ticker": "WY",
+  "index_names": [
+   "WEYERHAEUSER REIT"
+  ],
+  "company": "WEYERHAEUSER CO",
+  "outcome": "in",
+  "yahoo": "WY",
+  "yahoo_name": "Weyerhaeuser Company",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-25",
+    "accession": "0000950170-24-048384",
+    "exhibit": "EX-99.1",
+    "chars": 22323
+   },
+   "2025-03-15": {
+    "filed": "2025-01-30",
+    "accession": "0000950170-25-011092",
+    "exhibit": "EX-99.1",
+    "chars": 30318
+   },
+   "2025-06-15": {
+    "filed": "2025-04-24",
+    "accession": "0000950170-25-058035",
+    "exhibit": "EX-99.1",
+    "chars": 20364
+   },
+   "2025-09-15": {
+    "filed": "2025-07-24",
+    "accession": "0000950170-25-098338",
+    "exhibit": "EX-99.1",
+    "chars": 23541
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0001193125-26-197281",
+    "exhibit": "EX-99.1",
+    "chars": 25498
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0001193125-26-326124",
+    "exhibit": "EX-99.1",
+    "chars": 25472
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 12.64
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -8.32
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -6.63
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -5.03
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -8.74
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -14.49
+   }
+  }
+ },
+ {
+  "order": 71,
+  "cik": "0000071691",
+  "ticker": "NYT",
+  "index_names": [
+   "NEW YORK TIMES CLASS A"
+  ],
+  "company": "NEW YORK TIMES CO",
+  "outcome": "in",
+  "yahoo": "NYT",
+  "yahoo_name": "The New York Times Company",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-08",
+    "accession": "0000071691-24-000103",
+    "exhibit": "EX-99.1",
+    "chars": 51007
+   },
+   "2025-03-15": {
+    "filed": "2025-02-05",
+    "accession": "0000071691-25-000021",
+    "exhibit": "EX-99.1",
+    "chars": 57868
+   },
+   "2025-06-15": {
+    "filed": "2025-05-07",
+    "accession": "0000071691-25-000098",
+    "exhibit": "EX-99.1",
+    "chars": 50204
+   },
+   "2025-09-15": {
+    "filed": "2025-08-06",
+    "accession": "0000071691-25-000117",
+    "exhibit": "EX-99.1",
+    "chars": 54647
+   },
+   "2026-06-15": {
+    "filed": "2026-05-06",
+    "accession": "0000071691-26-000023",
+    "exhibit": "EX-99.1",
+    "chars": 37987
+   },
+   "2026-08-15": {
+    "filed": "2026-08-05",
+    "accession": "0000071691-26-000032",
+    "exhibit": "EX-99.1",
+    "chars": 41126
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 8.02
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 14.18
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 6.85
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 14.37
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -2.53
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 12.78
+   }
+  }
+ },
+ {
+  "order": 72,
+  "cik": "0001579241",
+  "ticker": "ALLE",
+  "index_names": [
+   "ALLEGION PLC"
+  ],
+  "company": "Allegion plc",
+  "outcome": "in",
+  "yahoo": "ALLE",
+  "yahoo_name": "Allegion plc",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-25",
+    "accession": "0001579241-24-000032",
+    "exhibit": "EX-99.1",
+    "chars": 24066
+   },
+   "2025-03-15": {
+    "filed": "2025-02-18",
+    "accession": "0001579241-25-000006",
+    "exhibit": "EX-99.1",
+    "chars": 31988
+   },
+   "2025-06-15": {
+    "filed": "2025-04-24",
+    "accession": "0001579241-25-000019",
+    "exhibit": "EX-99.1",
+    "chars": 24575
+   },
+   "2025-09-15": {
+    "filed": "2025-07-24",
+    "accession": "0001579241-25-000028",
+    "exhibit": "EX-99.1",
+    "chars": 29257
+   },
+   "2026-06-15": {
+    "filed": "2026-04-28",
+    "accession": "0001579241-26-000013",
+    "exhibit": "EX-99.1",
+    "chars": 24953
+   },
+   "2026-08-15": {
+    "filed": "2026-07-23",
+    "accession": "0001579241-26-000026",
+    "exhibit": "EX-99.1",
+    "chars": 30316
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 21.32
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 7.22
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 30.23
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -7.46
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 16.04
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 16.92
+   }
+  }
+ },
+ {
+  "order": 73,
+  "cik": "0000092380",
+  "ticker": "LUV",
+  "index_names": [
+   "SOUTHWEST AIRLINES"
+  ],
+  "company": "SOUTHWEST AIRLINES CO",
+  "outcome": "in",
+  "yahoo": "LUV",
+  "yahoo_name": "Southwest Airlines Co.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-25",
+    "accession": "0000092380-24-000053",
+    "exhibit": "EX-99.1",
+    "chars": 58612
+   },
+   "2025-03-15": {
+    "filed": "2025-01-30",
+    "accession": "0000092380-25-000007",
+    "exhibit": "EX-99.1",
+    "chars": 71233
+   },
+   "2025-06-15": {
+    "filed": "2025-04-23",
+    "accession": "0000092380-25-000079",
+    "exhibit": "EX-99.1",
+    "chars": 48264
+   },
+   "2025-09-15": {
+    "filed": "2025-07-23",
+    "accession": "0000092380-25-000131",
+    "exhibit": "EX-99.1",
+    "chars": 56338
+   },
+   "2026-06-15": {
+    "filed": "2026-04-22",
+    "accession": "0000092380-26-000044",
+    "exhibit": "EX-99.1",
+    "chars": 34672
+   },
+   "2026-08-15": {
+    "filed": "2026-07-22",
+    "accession": "0000092380-26-000074",
+    "exhibit": "EX-99.1",
+    "chars": 43900
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 2.32
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 0.0
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 0.18
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 32.74
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -14.36
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 2.01
+   }
+  }
+ },
+ {
+  "order": 74,
+  "cik": "0001315098",
+  "ticker": "RBLX",
+  "index_names": [
+   "ROBLOX CORP CLASS A",
+   "ROBLOX CLASS A"
+  ],
+  "company": "Roblox Corp",
+  "outcome": "in",
+  "yahoo": "RBLX",
+  "yahoo_name": "Roblox Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-09",
+    "accession": "0001315098-24-000094",
+    "exhibit": "EX-99.1",
+    "chars": 29896
+   },
+   "2025-03-15": {
+    "filed": "2025-02-06",
+    "accession": "0001315098-25-000021",
+    "exhibit": "EX-99.1",
+    "chars": 32269
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0001315098-25-000117",
+    "exhibit": "EX-99.1",
+    "chars": 30239
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0001315098-25-000261",
+    "exhibit": "EX-99.1",
+    "chars": 32502
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0001628280-26-028882",
+    "exhibit": "EX-99.1",
+    "chars": 51726
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0001628280-26-051059",
+    "exhibit": "EX-99.1",
+    "chars": 47447
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 30.68
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 71.95
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 41.25
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -36.64
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 10.03
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 30.55
+   }
+  }
+ },
+ {
+  "order": 75,
+  "cik": "0000036270",
+  "ticker": "MTB",
+  "index_names": [
+   "M&T BANK CORP",
+   "M&T BANK"
+  ],
+  "company": "M&T BANK CORP",
+  "outcome": "in",
+  "yahoo": "MTB",
+  "yahoo_name": "M&T Bank Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-15",
+    "accession": "0001628280-24-016126",
+    "exhibit": "EX-99.1",
+    "chars": 47493
+   },
+   "2025-03-15": {
+    "filed": "2025-01-16",
+    "accession": "0001628280-25-001667",
+    "exhibit": "EX-99.1",
+    "chars": 55497
+   },
+   "2025-06-15": {
+    "filed": "2025-04-14",
+    "accession": "0001628280-25-017604",
+    "exhibit": "EX-99.1",
+    "chars": 47491
+   },
+   "2025-09-15": {
+    "filed": "2025-07-16",
+    "accession": "0001628280-25-034994",
+    "exhibit": "EX-99.1",
+    "chars": 52932
+   },
+   "2026-06-15": {
+    "filed": "2026-04-15",
+    "accession": "0000036270-26-000025",
+    "exhibit": "EX-99.1",
+    "chars": 47148
+   },
+   "2026-08-15": {
+    "filed": "2026-07-15",
+    "accession": "0000036270-26-000046",
+    "exhibit": "EX-99.1",
+    "chars": 63287
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 19.72
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 2.14
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 11.24
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 4.97
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 4.85
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -12.41
+   }
+  }
+ },
+ {
+  "order": 76,
+  "cik": "0001021860",
+  "ticker": "NOV",
+  "index_names": [
+   "NOV INC",
+   "NOV"
+  ],
+  "company": "NOV Inc.",
+  "outcome": "in",
+  "yahoo": "NOV",
+  "yahoo_name": "NOV Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-26",
+    "accession": "0000950170-24-048681",
+    "exhibit": "EX-99.1",
+    "chars": 29874
+   },
+   "2025-03-15": {
+    "filed": "2025-02-05",
+    "accession": "0000950170-25-014184",
+    "exhibit": "EX-99.1",
+    "chars": 28964
+   },
+   "2025-06-15": {
+    "filed": "2025-04-29",
+    "accession": "0000950170-25-059591",
+    "exhibit": "EX-99.1",
+    "chars": 27257
+   },
+   "2025-09-15": {
+    "filed": "2025-07-29",
+    "accession": "0000950170-25-099408",
+    "exhibit": "EX-99.1",
+    "chars": 29090
+   },
+   "2026-06-15": {
+    "filed": "2026-04-28",
+    "accession": "0001193125-26-183828",
+    "exhibit": "EX-99.1",
+    "chars": 27762
+   },
+   "2026-08-15": {
+    "filed": "2026-07-29",
+    "accession": "0001193125-26-322315",
+    "exhibit": "EX-99.1",
+    "chars": 29056
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -8.94
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -2.23
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -6.5
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 28.47
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 2.63
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -14.06
+   }
+  }
+ },
+ {
+  "order": 77,
+  "cik": "0001555280",
+  "ticker": "ZTS",
+  "index_names": [
+   "ZOETIS INC CLASS A"
+  ],
+  "company": "Zoetis Inc.",
+  "outcome": "in",
+  "yahoo": "ZTS",
+  "yahoo_name": "Zoetis Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0001555280-24-000247",
+    "exhibit": "EX-99.1",
+    "chars": 32548
+   },
+   "2025-03-15": {
+    "filed": "2025-02-13",
+    "accession": "0001555280-25-000100",
+    "exhibit": "EX-99.1",
+    "chars": 47204
+   },
+   "2025-06-15": {
+    "filed": "2025-05-06",
+    "accession": "0001555280-25-000201",
+    "exhibit": "EX-99.1",
+    "chars": 32139
+   },
+   "2025-09-15": {
+    "filed": "2025-08-05",
+    "accession": "0001555280-25-000259",
+    "exhibit": "EX-99.1",
+    "chars": 47707
+   },
+   "2026-06-15": {
+    "filed": "2026-05-07",
+    "accession": "0001555280-26-000021",
+    "exhibit": "EX-99.1",
+    "chars": 35376
+   },
+   "2026-08-15": {
+    "filed": "2026-08-06",
+    "accession": "0001555280-26-000038",
+    "exhibit": "EX-99.1",
+    "chars": 49607
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 12.31
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 2.25
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -10.7
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -16.99
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -7.51
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 14.36
+   }
+  }
+ },
+ {
+  "order": 78,
+  "cik": "0001381197",
+  "ticker": "IBKR",
+  "index_names": [
+   "INTERACTIVE BROKERS GROUP INC.",
+   "INTERACTIVE BROKERS GROUP INC CLAS"
+  ],
+  "company": "Interactive Brokers Group, Inc.",
+  "outcome": "in",
+  "yahoo": "IBKR",
+  "yahoo_name": "Interactive Brokers Group, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-16",
+    "accession": "0001381197-24-000086",
+    "exhibit": "EX-99.1",
+    "chars": 21296
+   },
+   "2025-03-15": {
+    "filed": "2025-01-21",
+    "accession": "0001381197-25-000027",
+    "exhibit": "EX-99.1",
+    "chars": 26370
+   },
+   "2025-06-15": {
+    "filed": "2025-04-15",
+    "accession": "0001381197-25-000043",
+    "exhibit": "EX-99.1",
+    "chars": 22085
+   },
+   "2025-09-15": {
+    "filed": "2025-07-17",
+    "accession": "0001381197-25-000078",
+    "exhibit": "EX-99.1",
+    "chars": 25677
+   },
+   "2026-06-15": {
+    "filed": "2026-04-21",
+    "accession": "0001381197-26-000078",
+    "exhibit": "EX-99.1",
+    "chars": 22343
+   },
+   "2026-08-15": {
+    "filed": "2026-07-21",
+    "accession": "0001381197-26-000118",
+    "exhibit": "EX-99.1",
+    "chars": 24782
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 6.81
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 20.44
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 23.33
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 1.12
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -4.18
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -11.08
+   }
+  }
+ },
+ {
+  "order": 79,
+  "cik": "0001138118",
+  "ticker": "CBRE",
+  "index_names": [
+   "CBRE GROUP INC CLASS A",
+   "CBRE GROUP CLASS A"
+  ],
+  "company": "CBRE GROUP, INC.",
+  "outcome": "in",
+  "yahoo": "CBRE",
+  "yahoo_name": "CBRE Group, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-03",
+    "accession": "0001138118-24-000011",
+    "exhibit": "EX-99.1",
+    "chars": 48469
+   },
+   "2025-03-15": {
+    "filed": "2025-02-13",
+    "accession": "0001138118-25-000002",
+    "exhibit": "EX-99.1",
+    "chars": 58317
+   },
+   "2025-06-15": {
+    "filed": "2025-04-24",
+    "accession": "0001138118-25-000008",
+    "exhibit": "EX-99.1",
+    "chars": 48187
+   },
+   "2025-09-15": {
+    "filed": "2025-07-29",
+    "accession": "0001138118-25-000017",
+    "exhibit": "EX-99.1",
+    "chars": 48968
+   },
+   "2026-06-15": {
+    "filed": "2026-04-23",
+    "accession": "0001138118-26-000013",
+    "exhibit": "EX-99.1",
+    "chars": 43742
+   },
+   "2026-08-15": {
+    "filed": "2026-07-29",
+    "accession": "0001138118-26-000021",
+    "exhibit": "EX-99.1",
+    "chars": 45054
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 36.55
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 5.88
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 24.51
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -4.04
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 4.44
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -12.91
+   }
+  }
+ },
+ {
+  "order": 80,
+  "cik": "0001592386",
+  "ticker": "VIRT",
+  "index_names": [
+   "VIRTU FINANCIAL INC CLASS A"
+  ],
+  "company": "Virtu Financial, Inc.",
+  "outcome": "in",
+  "yahoo": "VIRT",
+  "yahoo_name": "Virtu Financial, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-24",
+    "accession": "0001592386-24-000043",
+    "exhibit": "EX-99.1",
+    "chars": 33175
+   },
+   "2025-03-15": {
+    "filed": "2025-01-29",
+    "accession": "0001592386-25-000003",
+    "exhibit": "EX-99.1",
+    "chars": 36847
+   },
+   "2025-06-15": {
+    "filed": "2025-04-23",
+    "accession": "0001592386-25-000071",
+    "exhibit": "EX-99.1",
+    "chars": 31322
+   },
+   "2025-09-15": {
+    "filed": "2025-07-30",
+    "accession": "0001592386-25-000116",
+    "exhibit": "EX-99.1",
+    "chars": 34718
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0001592386-26-000012",
+    "exhibit": "EX-99.1",
+    "chars": 30115
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0001592386-26-000023",
+    "exhibit": "EX-99.1",
+    "chars": 33552
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 37.88
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 15.83
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -11.39
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -7.24
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 0.78
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -0.79
+   }
+  }
+ },
+ {
+  "order": 81,
+  "cik": "0001404912",
+  "ticker": "KKR",
+  "index_names": [
+   "KKR AND CO INC"
+  ],
+  "company": "KKR & Co. Inc.",
+  "outcome": "in",
+  "yahoo": "KKR",
+  "yahoo_name": "KKR & Co. Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0001404912-24-000008",
+    "exhibit": "EX-99.1",
+    "chars": 95141
+   },
+   "2025-03-15": {
+    "filed": "2025-02-04",
+    "accession": "0001404912-25-000003",
+    "exhibit": "EX-99.1",
+    "chars": 97902
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0001404912-25-000019",
+    "exhibit": "EX-99.1",
+    "chars": 98837
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0001404912-25-000025",
+    "exhibit": "EX-99.1",
+    "chars": 97893
+   },
+   "2026-06-15": {
+    "filed": "2026-05-05",
+    "accession": "0001404912-26-000011",
+    "exhibit": "EX-99.1",
+    "chars": 105033
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0001404912-26-000022",
+    "exhibit": "EX-99.1",
+    "chars": 106501
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 12.65
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 7.25
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 19.38
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -6.66
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 2.15
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -14.0
+   }
+  }
+ },
+ {
+  "order": 82,
+  "cik": "0001527166",
+  "ticker": "CG",
+  "index_names": [
+   "CARLYLE GROUP INC"
+  ],
+  "company": "Carlyle Group Inc.",
+  "outcome": "in",
+  "yahoo": "CG",
+  "yahoo_name": "The Carlyle Group Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0001527166-24-000048",
+    "exhibit": "EX-99.1",
+    "chars": 5383
+   },
+   "2025-03-15": {
+    "filed": "2025-02-11",
+    "accession": "0001527166-25-000002",
+    "exhibit": "EX-99.2",
+    "chars": 106246
+   },
+   "2025-06-15": {
+    "filed": "2025-05-08",
+    "accession": "0001527166-25-000066",
+    "exhibit": "EX-99.2",
+    "chars": 102142
+   },
+   "2025-09-15": {
+    "filed": "2025-08-06",
+    "accession": "0001527166-25-000097",
+    "exhibit": "EX-99.2",
+    "chars": 101328
+   },
+   "2026-06-15": {
+    "filed": "2026-05-07",
+    "accession": "0001527166-26-000023",
+    "exhibit": "EX-99.2",
+    "chars": 95612
+   },
+   "2026-08-15": {
+    "filed": "2026-08-05",
+    "accession": "0001527166-26-000036",
+    "exhibit": "EX-99.2",
+    "chars": 95135
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 3.42
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 9.85
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 45.42
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -12.89
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -9.78
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -18.72
+   }
+  }
+ },
+ {
+  "order": 83,
+  "cik": "0000050863",
+  "ticker": "INTC",
+  "index_names": [
+   "INTEL CORPORATION CORP",
+   "INTEL CORPORATION",
+   "INTEL CORP"
+  ],
+  "company": "INTEL CORP",
+  "outcome": "in",
+  "yahoo": "INTC",
+  "yahoo_name": "Intel Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-25",
+    "accession": "0000050863-24-000074",
+    "exhibit": "EX-99.1",
+    "chars": 37719
+   },
+   "2025-03-15": {
+    "filed": "2025-01-30",
+    "accession": "0000050863-25-000004",
+    "exhibit": "EX-99.1",
+    "chars": 46293
+   },
+   "2025-06-15": {
+    "filed": "2025-04-24",
+    "accession": "0000050863-25-000070",
+    "exhibit": "EX-99.1",
+    "chars": 40638
+   },
+   "2025-09-15": {
+    "filed": "2025-07-24",
+    "accession": "0000050863-25-000107",
+    "exhibit": "EX-99.1",
+    "chars": 41230
+   },
+   "2026-06-15": {
+    "filed": "2026-04-23",
+    "accession": "0000050863-26-000077",
+    "exhibit": "EX-99.1",
+    "chars": 39162
+   },
+   "2026-08-15": {
+    "filed": "2026-07-23",
+    "accession": "0000050863-26-000155",
+    "exhibit": "EX-99.1",
+    "chars": 40634
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -35.03
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -16.26
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 22.99
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 51.43
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -24.03
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -41.8
+   }
+  }
+ },
+ {
+  "order": 84,
+  "cik": "0001783180",
+  "ticker": "CARR",
+  "index_names": [
+   "CARRIER GLOBAL CORP",
+   "CARRIER GLOBAL"
+  ],
+  "company": "CARRIER GLOBAL Corp",
+  "outcome": "in",
+  "yahoo": "CARR",
+  "yahoo_name": "Carrier Global Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-25",
+    "accession": "0001783180-24-000042",
+    "exhibit": "EX-99",
+    "chars": 30082
+   },
+   "2025-03-15": {
+    "filed": "2025-02-11",
+    "accession": "0001783180-25-000006",
+    "exhibit": "EX-99",
+    "chars": 39536
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0001783180-25-000028",
+    "exhibit": "EX-99.1",
+    "chars": 33405
+   },
+   "2025-09-15": {
+    "filed": "2025-07-29",
+    "accession": "0001783180-25-000047",
+    "exhibit": "EX-99",
+    "chars": 37726
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0001783180-26-000023",
+    "exhibit": "EX-99",
+    "chars": 32215
+   },
+   "2026-08-15": {
+    "filed": "2026-07-28",
+    "accession": "0001783180-26-000030",
+    "exhibit": "EX-99",
+    "chars": 37845
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 19.25
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 7.43
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -13.78
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -13.81
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -21.64
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -13.3
+   }
+  }
+ },
+ {
+  "order": 85,
+  "cik": "0000898174",
+  "ticker": "RGA",
+  "index_names": [
+   "REINSURANCE GROUP OF AMERICA INC.",
+   "REINSURANCE GROUP OF AMERICA INC",
+   "REINSURANCE GROUP OF AMERICA"
+  ],
+  "company": "REINSURANCE GROUP OF AMERICA INC",
+  "outcome": "in",
+  "yahoo": "RGA",
+  "yahoo_name": "Reinsurance Group of America, Incorporated",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0000898174-24-000094",
+    "exhibit": "EX-99.1",
+    "chars": 37084
+   },
+   "2025-03-15": {
+    "filed": "2025-02-06",
+    "accession": "0000898174-25-000025",
+    "exhibit": "EX-99.1",
+    "chars": 49186
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0000898174-25-000081",
+    "exhibit": "EX-99.1",
+    "chars": 36945
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0000898174-25-000127",
+    "exhibit": "EX-99.1",
+    "chars": 42408
+   },
+   "2026-06-15": {
+    "filed": "2026-05-07",
+    "accession": "0000898174-26-000022",
+    "exhibit": "EX-99.1",
+    "chars": 35970
+   },
+   "2026-08-15": {
+    "filed": "2026-08-06",
+    "accession": "0000898174-26-000030",
+    "exhibit": "EX-99.1",
+    "chars": 39781
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 6.27
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 3.28
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -3.39
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 8.27
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 18.52
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 10.74
+   }
+  }
+ },
+ {
+  "order": 86,
+  "cik": "0000723125",
+  "ticker": "MU",
+  "index_names": [
+   "MICRON TECHNOLOGY INC",
+   "MICRON TECHNOLOGY"
+  ],
+  "company": "MICRON TECHNOLOGY INC",
+  "outcome": "in",
+  "yahoo": "MU",
+  "yahoo_name": "Micron Technology, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-03-20",
+    "accession": "0000723125-24-000004",
+    "exhibit": "EX-99.1",
+    "chars": 19789
+   },
+   "2025-03-15": {
+    "filed": "2024-12-18",
+    "accession": "0000723125-24-000046",
+    "exhibit": "EX-99.1",
+    "chars": 16887
+   },
+   "2025-06-15": {
+    "filed": "2025-03-20",
+    "accession": "0000723125-25-000006",
+    "exhibit": "EX-99.1",
+    "chars": 17512
+   },
+   "2025-09-15": {
+    "filed": "2025-06-25",
+    "accession": "0000723125-25-000019",
+    "exhibit": "EX-99.1",
+    "chars": 17695
+   },
+   "2026-06-15": {
+    "filed": "2026-03-18",
+    "accession": "0000723125-26-000004",
+    "exhibit": "EX-99.1",
+    "chars": 18692
+   },
+   "2026-08-15": {
+    "filed": "2026-06-24",
+    "accession": "0000723125-26-000013",
+    "exhibit": "EX-99.1",
+    "chars": 19866
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -35.41
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 14.84
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 36.61
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 50.63
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -14.73
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -19.89
+   }
+  }
+ },
+ {
+  "order": 87,
+  "cik": "0000874716",
+  "ticker": "IDXX",
+  "index_names": [
+   "IDEXX LABORATORIES INC.",
+   "IDEXX LABORATORIES INC",
+   "IDEXX LABORATORIES"
+  ],
+  "company": "IDEXX LABORATORIES INC /DE",
+  "outcome": "in",
+  "yahoo": "IDXX",
+  "yahoo_name": "IDEXX Laboratories, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0001104659-24-055201",
+    "exhibit": "EX-99.1",
+    "chars": 39282
+   },
+   "2025-03-15": {
+    "filed": "2025-02-03",
+    "accession": "0001104659-25-008331",
+    "exhibit": "EX-99.1",
+    "chars": 48009
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0001104659-25-042955",
+    "exhibit": "EX-99.1",
+    "chars": 44684
+   },
+   "2025-09-15": {
+    "filed": "2025-08-04",
+    "accession": "0001104659-25-073304",
+    "exhibit": "EX-99.1",
+    "chars": 51374
+   },
+   "2026-06-15": {
+    "filed": "2026-05-05",
+    "accession": "0001104659-26-055203",
+    "exhibit": "EX-99.1",
+    "chars": 47617
+   },
+   "2026-08-15": {
+    "filed": "2026-08-04",
+    "accession": "0001104659-26-090033",
+    "exhibit": "EX-99.1",
+    "chars": 52051
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -0.68
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 25.86
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 23.2
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 8.78
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -10.4
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 27.82
+   }
+  }
+ },
+ {
+  "order": 88,
+  "cik": "0000033213",
+  "ticker": "EQT",
+  "index_names": [
+   "EQT CORP",
+   "EQT"
+  ],
+  "company": "EQT Corp",
+  "outcome": "in",
+  "yahoo": "EQT",
+  "yahoo_name": "EQT Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-23",
+    "accession": "0000033213-24-000018",
+    "exhibit": "EX-99.1",
+    "chars": 41024
+   },
+   "2025-03-15": {
+    "filed": "2025-02-18",
+    "accession": "0000033213-25-000008",
+    "exhibit": "EX-99.1",
+    "chars": 56527
+   },
+   "2025-06-15": {
+    "filed": "2025-04-22",
+    "accession": "0000033213-25-000021",
+    "exhibit": "EX-99.1",
+    "chars": 55600
+   },
+   "2025-09-15": {
+    "filed": "2025-07-22",
+    "accession": "0000033213-25-000030",
+    "exhibit": "EX-99.1",
+    "chars": 62288
+   },
+   "2026-06-15": {
+    "filed": "2026-04-21",
+    "accession": "0000033213-26-000028",
+    "exhibit": "EX-99.1",
+    "chars": 46155
+   },
+   "2026-08-15": {
+    "filed": "2026-07-21",
+    "accession": "0000033213-26-000041",
+    "exhibit": "EX-99.1",
+    "chars": 56446
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -15.2
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 12.4
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -11.8
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 10.71
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 5.0
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -2.65
+   }
+  }
+ },
+ {
+  "order": 89,
+  "cik": "0001755672",
+  "ticker": "CTVA",
+  "index_names": [
+   "CORTEVA INC",
+   "CORTEVA"
+  ],
+  "company": "Corteva, Inc.",
+  "outcome": "in",
+  "yahoo": "CTVA",
+  "yahoo_name": "Corteva, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0001755672-24-000006",
+    "exhibit": "EX-99.1",
+    "chars": 22097
+   },
+   "2025-03-15": {
+    "filed": "2025-02-05",
+    "accession": "0001755672-25-000002",
+    "exhibit": "EX-99.1",
+    "chars": 24982
+   },
+   "2025-06-15": {
+    "filed": "2025-05-07",
+    "accession": "0001755672-25-000009",
+    "exhibit": "EX-99.1",
+    "chars": 21480
+   },
+   "2025-09-15": {
+    "filed": "2025-08-06",
+    "accession": "0001755672-25-000015",
+    "exhibit": "EX-99.1",
+    "chars": 25923
+   },
+   "2026-06-15": {
+    "filed": "2026-05-05",
+    "accession": "0001755672-26-000008",
+    "exhibit": "EX-99.1",
+    "chars": 23544
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0001755672-26-000022",
+    "exhibit": "EX-99.1",
+    "chars": 26883
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 10.98
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 21.37
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -3.02
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -5.73
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 10.38
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -17.86
+   }
+  }
+ },
+ {
+  "order": 90,
+  "cik": "0001177394",
+  "ticker": "SNX",
+  "index_names": [
+   "SYNNEX CORP",
+   "TD SYNNEX CORP",
+   "TD SYNNEX"
+  ],
+  "company": "TD SYNNEX CORP",
+  "outcome": "in",
+  "yahoo": "SNX",
+  "yahoo_name": "TD SYNNEX Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-03-26",
+    "accession": "0001177394-24-000033",
+    "exhibit": "EX-99.1",
+    "chars": 40294
+   },
+   "2025-03-15": {
+    "filed": "2025-01-10",
+    "accession": "0001177394-25-000002",
+    "exhibit": "EX-99.1",
+    "chars": 54901
+   },
+   "2025-06-15": {
+    "filed": "2025-03-27",
+    "accession": "0001177394-25-000023",
+    "exhibit": "EX-99.1",
+    "chars": 42441
+   },
+   "2025-09-15": {
+    "filed": "2025-06-24",
+    "accession": "0001177394-25-000037",
+    "exhibit": "EX-99.1",
+    "chars": 45138
+   },
+   "2026-06-15": {
+    "filed": "2026-03-31",
+    "accession": "0001628280-26-022204",
+    "exhibit": "EX-99.1",
+    "chars": 27967
+   },
+   "2026-08-15": {
+    "filed": "2026-06-25",
+    "accession": "0001628280-26-045349",
+    "exhibit": "EX-99.1",
+    "chars": 28899
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -12.82
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -2.61
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 23.81
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -1.04
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -7.61
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -8.01
+   }
+  }
+ },
+ {
+  "order": 91,
+  "cik": "0000875045",
+  "ticker": "BIIB",
+  "index_names": [
+   "BIOGEN INC INC",
+   "BIOGEN INC",
+   "BIOGEN"
+  ],
+  "company": "BIOGEN INC.",
+  "outcome": "in",
+  "yahoo": "BIIB",
+  "yahoo_name": "Biogen Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-24",
+    "accession": "0000875045-24-000012",
+    "exhibit": "EX-99.1",
+    "chars": 34373
+   },
+   "2025-03-15": {
+    "filed": "2025-02-12",
+    "accession": "0000875045-25-000004",
+    "exhibit": "EX-99.1",
+    "chars": 48139
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0000875045-25-000014",
+    "exhibit": "EX-99.1",
+    "chars": 41533
+   },
+   "2025-09-15": {
+    "filed": "2025-07-31",
+    "accession": "0000875045-25-000035",
+    "exhibit": "EX-99.1",
+    "chars": 46050
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0000875045-26-000042",
+    "exhibit": "EX-99.1",
+    "chars": 42602
+   },
+   "2026-08-15": {
+    "filed": "2026-07-29",
+    "accession": "0000875045-26-000073",
+    "exhibit": "EX-99.1",
+    "chars": 48087
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -15.56
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -6.3
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 9.7
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 22.62
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 8.83
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 20.76
+   }
+  }
+ },
+ {
+  "order": 92,
+  "cik": "0000068505",
+  "ticker": "MSI",
+  "index_names": [
+   "MOTOROLA SOLUTIONS INC"
+  ],
+  "company": "Motorola Solutions, Inc.",
+  "outcome": "in",
+  "yahoo": "MSI",
+  "yahoo_name": "Motorola Solutions, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0000068505-24-000014",
+    "exhibit": "EX-99.1",
+    "chars": 43228
+   },
+   "2025-03-15": {
+    "filed": "2025-02-13",
+    "accession": "0000068505-25-000008",
+    "exhibit": "EX-99.1",
+    "chars": 56273
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0000068505-25-000022",
+    "exhibit": "EX-99.1",
+    "chars": 42818
+   },
+   "2025-09-15": {
+    "filed": "2025-08-07",
+    "accession": "0000068505-25-000038",
+    "exhibit": "EX-99.1",
+    "chars": 47022
+   },
+   "2026-06-15": {
+    "filed": "2026-05-07",
+    "accession": "0000068505-26-000018",
+    "exhibit": "EX-99.1",
+    "chars": 39055
+   },
+   "2026-08-15": {
+    "filed": "2026-08-05",
+    "accession": "0000068505-26-000027",
+    "exhibit": "EX-99.1",
+    "chars": 45979
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 17.94
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -2.1
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 18.48
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -24.12
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 14.29
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 14.16
+   }
+  }
+ },
+ {
+  "order": 93,
+  "cik": "0000072331",
+  "ticker": "NDSN",
+  "index_names": [
+   "NORDSON CORP.",
+   "NORDSON CORP",
+   "NORDSON"
+  ],
+  "company": "NORDSON CORP",
+  "outcome": "in",
+  "yahoo": "NDSN",
+  "yahoo_name": "Nordson Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-20",
+    "accession": "0000072331-24-000070",
+    "exhibit": "EX-99.1",
+    "chars": 21083
+   },
+   "2025-03-15": {
+    "filed": "2025-02-19",
+    "accession": "0000072331-25-000030",
+    "exhibit": "EX-99.1",
+    "chars": 22534
+   },
+   "2025-06-15": {
+    "filed": "2025-05-28",
+    "accession": "0000072331-25-000053",
+    "exhibit": "EX-99.1",
+    "chars": 22698
+   },
+   "2025-09-15": {
+    "filed": "2025-08-20",
+    "accession": "0000072331-25-000112",
+    "exhibit": "EX-99.1",
+    "chars": 23628
+   },
+   "2026-06-15": {
+    "filed": "2026-05-20",
+    "accession": "0000072331-26-000022",
+    "exhibit": "EX-99.1",
+    "chars": 21599
+   },
+   "2026-08-15": {
+    "filed": "2026-05-20",
+    "accession": "0000072331-26-000022",
+    "exhibit": "EX-99.1",
+    "chars": 21599
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 10.43
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 3.74
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 6.17
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 5.25
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 6.44
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 5.51
+   }
+  }
+ },
+ {
+  "order": 94,
+  "cik": "0001748790",
+  "ticker": "AMCR",
+  "index_names": [
+   "AMCOR PLC"
+  ],
+  "company": "Amcor plc",
+  "outcome": "in",
+  "yahoo": "AMCR",
+  "yahoo_name": "Amcor plc",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-30",
+    "accession": "0001748790-24-000014",
+    "exhibit": "EX-99.1",
+    "chars": 44602
+   },
+   "2025-03-15": {
+    "filed": "2025-02-04",
+    "accession": "0001748790-25-000005",
+    "exhibit": "EX-99.1",
+    "chars": 53289
+   },
+   "2025-06-15": {
+    "filed": "2025-04-30",
+    "accession": "0001748790-25-000014",
+    "exhibit": "EX-99.1",
+    "chars": 47468
+   },
+   "2025-09-15": {
+    "filed": "2025-08-14",
+    "accession": "0001748790-25-000021",
+    "exhibit": "EX-99.1",
+    "chars": 57937
+   },
+   "2026-06-15": {
+    "filed": "2026-05-06",
+    "accession": "0001748790-26-000014",
+    "exhibit": "EX-99.1",
+    "chars": 50991
+   },
+   "2026-08-15": {
+    "filed": "2026-08-12",
+    "accession": "0001748790-26-000020",
+    "exhibit": "EX-99.1",
+    "chars": 47963
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 11.58
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -5.64
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -7.59
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 1.16
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 4.77
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -3.48
+   }
+  }
+ },
+ {
+  "order": 95,
+  "cik": "0001034054",
+  "ticker": "SBAC",
+  "index_names": [
+   "SBA COMMUNICATIONS CORP CLASS A",
+   "SBA COMMUNICATIONS REIT CORP CLASS"
+  ],
+  "company": "SBA COMMUNICATIONS CORP",
+  "outcome": "in",
+  "yahoo": "SBAC",
+  "yahoo_name": "SBA Communications Corporation",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-29",
+    "accession": "0001193125-24-122368",
+    "exhibit": "EX-99.1",
+    "chars": 50954
+   },
+   "2025-03-15": {
+    "filed": "2025-02-24",
+    "accession": "0001193125-25-033399",
+    "exhibit": "EX-99.1",
+    "chars": 52733
+   },
+   "2025-06-15": {
+    "filed": "2025-04-28",
+    "accession": "0001193125-25-100556",
+    "exhibit": "EX-99.1",
+    "chars": 51096
+   },
+   "2025-09-15": {
+    "filed": "2025-08-04",
+    "accession": "0001193125-25-172604",
+    "exhibit": "EX-99.1",
+    "chars": 51624
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0001193125-26-191545",
+    "exhibit": "EX-99.1",
+    "chars": 50832
+   },
+   "2026-08-15": {
+    "filed": "2026-08-03",
+    "accession": "0001193125-26-330639",
+    "exhibit": "EX-99.1",
+    "chars": 52764
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 24.54
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 4.9
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -12.64
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -1.94
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -5.83
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 3.63
+   }
+  }
+ },
+ {
+  "order": 96,
+  "cik": "0001126328",
+  "ticker": "PFG",
+  "index_names": [
+   "PRINCIPAL FINANCIAL GROUP INC"
+  ],
+  "company": "PRINCIPAL FINANCIAL GROUP INC",
+  "outcome": "in",
+  "yahoo": "PFG",
+  "yahoo_name": "Principal Financial Group, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-25",
+    "accession": "0001104659-24-052069",
+    "exhibit": "EX-99",
+    "chars": 25199
+   },
+   "2025-03-15": {
+    "filed": "2025-02-06",
+    "accession": "0001104659-25-010146",
+    "exhibit": "EX-99",
+    "chars": 30992
+   },
+   "2025-06-15": {
+    "filed": "2025-04-24",
+    "accession": "0001104659-25-038688",
+    "exhibit": "EX-99",
+    "chars": 28045
+   },
+   "2025-09-15": {
+    "filed": "2025-07-28",
+    "accession": "0001104659-25-071214",
+    "exhibit": "EX-99",
+    "chars": 28244
+   },
+   "2026-06-15": {
+    "filed": "2026-04-23",
+    "accession": "0001104659-26-047680",
+    "exhibit": "EX-99",
+    "chars": 28444
+   },
+   "2026-08-15": {
+    "filed": "2026-07-27",
+    "accession": "0001104659-26-087091",
+    "exhibit": "EX-99",
+    "chars": 29252
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 7.03
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -7.41
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 10.36
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 10.29
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 7.85
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 0.38
+   }
+  }
+ },
+ {
+  "order": 97,
+  "cik": "0001818874",
+  "ticker": "SOFI",
+  "index_names": [
+   "SOFI TECHNOLOGIES INC",
+   "SOFI TECHNOLOGIES"
+  ],
+  "company": "SoFi Technologies, Inc.",
+  "outcome": "in",
+  "yahoo": "SOFI",
+  "yahoo_name": "SoFi Technologies, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-29",
+    "accession": "0001818874-24-000115",
+    "exhibit": "EX-99.1",
+    "chars": 65090
+   },
+   "2025-03-15": {
+    "filed": "2025-01-27",
+    "accession": "0001818874-25-000006",
+    "exhibit": "EX-99.1",
+    "chars": 98959
+   },
+   "2025-06-15": {
+    "filed": "2025-04-29",
+    "accession": "0001818874-25-000068",
+    "exhibit": "EX-99.1",
+    "chars": 80532
+   },
+   "2025-09-15": {
+    "filed": "2025-07-29",
+    "accession": "0001818874-25-000148",
+    "exhibit": "EX-99.1",
+    "chars": 87476
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0001818874-26-000020",
+    "exhibit": "EX-99.1",
+    "chars": 78900
+   },
+   "2026-08-15": {
+    "filed": "2026-07-29",
+    "accession": "0001818874-26-000050",
+    "exhibit": "EX-99.1",
+    "chars": 89672
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 19.81
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 16.54
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 96.38
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -6.69
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -0.35
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -15.69
+   }
+  }
+ },
+ {
+  "order": 98,
+  "cik": "0000723612",
+  "ticker": "CAR",
+  "index_names": [
+   "AVIS BUDGET GROUP INC"
+  ],
+  "company": "AVIS BUDGET GROUP, INC.",
+  "outcome": "in",
+  "yahoo": "CAR",
+  "yahoo_name": "Avis Budget Group, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0000723612-24-000030",
+    "exhibit": "EX-99.1",
+    "chars": 29046
+   },
+   "2025-03-15": {
+    "filed": "2025-02-11",
+    "accession": "0000723612-25-000002",
+    "exhibit": "EX-99.1",
+    "chars": 38140
+   },
+   "2025-06-15": {
+    "filed": "2025-05-07",
+    "accession": "0000723612-25-000053",
+    "exhibit": "EX-99.1",
+    "chars": 32069
+   },
+   "2025-09-15": {
+    "filed": "2025-07-29",
+    "accession": "0000723612-25-000060",
+    "exhibit": "EX-99.1",
+    "chars": 37677
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0000723612-26-000025",
+    "exhibit": "EX-99.1",
+    "chars": 31264
+   },
+   "2026-08-15": {
+    "filed": "2026-07-28",
+    "accession": "0000723612-26-000037",
+    "exhibit": "EX-99.1",
+    "chars": 36616
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": -27.45
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 96.79
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 24.97
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -15.58
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": -37.64
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": -9.0
+   }
+  }
+ },
+ {
+  "order": 99,
+  "cik": "0000200406",
+  "ticker": "JNJ",
+  "index_names": [
+   "JOHNSON & JOHNSON"
+  ],
+  "company": "JOHNSON & JOHNSON",
+  "outcome": "in",
+  "yahoo": "JNJ",
+  "yahoo_name": "Johnson & Johnson",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-01",
+    "accession": "0000200406-24-000048",
+    "exhibit": "EX-99.1",
+    "chars": 13730
+   },
+   "2025-03-15": {
+    "filed": "2025-01-22",
+    "accession": "0000200406-25-000003",
+    "exhibit": "EX-99.1",
+    "chars": 19567
+   },
+   "2025-06-15": {
+    "filed": "2025-04-15",
+    "accession": "0000200406-25-000110",
+    "exhibit": "EX-99.1",
+    "chars": 17343
+   },
+   "2025-09-15": {
+    "filed": "2025-07-16",
+    "accession": "0000200406-25-000170",
+    "exhibit": "EX-99.1",
+    "chars": 18567
+   },
+   "2026-06-15": {
+    "filed": "2026-04-14",
+    "accession": "0000200406-26-000076",
+    "exhibit": "EX-99.1",
+    "chars": 16762
+   },
+   "2026-08-15": {
+    "filed": "2026-07-15",
+    "accession": "0000200406-26-000146",
+    "exhibit": "EX-99.1",
+    "chars": 18516
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 14.59
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -2.68
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 13.75
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 21.49
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 13.94
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 10.3
+   }
+  }
+ },
+ {
+  "order": 100,
+  "cik": "0000940944",
+  "ticker": "DRI",
+  "index_names": [
+   "DARDEN RESTAURANTS INC"
+  ],
+  "company": "DARDEN RESTAURANTS INC",
+  "outcome": "in",
+  "yahoo": "DRI",
+  "yahoo_name": "Darden Restaurants, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-03-21",
+    "accession": "0000940944-24-000011",
+    "exhibit": "EX-99.1",
+    "chars": 18480
+   },
+   "2025-03-15": {
+    "filed": "2024-12-19",
+    "accession": "0000940944-24-000078",
+    "exhibit": "EX-99.1",
+    "chars": 19072
+   },
+   "2025-06-15": {
+    "filed": "2025-03-20",
+    "accession": "0000940944-25-000011",
+    "exhibit": "EX-99.1",
+    "chars": 18906
+   },
+   "2025-09-15": {
+    "filed": "2025-06-20",
+    "accession": "0000940944-25-000028",
+    "exhibit": "EX-99.1",
+    "chars": 21595
+   },
+   "2026-06-15": {
+    "filed": "2026-03-19",
+    "accession": "0000940944-26-000005",
+    "exhibit": "EX-99.1",
+    "chars": 20861
+   },
+   "2026-08-15": {
+    "filed": "2026-06-25",
+    "accession": "0000940944-26-000016",
+    "exhibit": "EX-99.1",
+    "chars": 25546
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 8.8
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 17.78
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -1.77
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -11.42
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 0.98
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 2.37
+   }
+  }
+ },
+ {
+  "order": 101,
+  "cik": "0001653482",
+  "ticker": "GTLB",
+  "index_names": [
+   "GITLAB INC CLASS A",
+   "GITLAB CLASS A"
+  ],
+  "company": "Gitlab Inc.",
+  "outcome": "in",
+  "yahoo": "GTLB",
+  "yahoo_name": "GitLab Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-06-03",
+    "accession": "0001628280-24-026313",
+    "exhibit": "EX-99.1",
+    "chars": 26437
+   },
+   "2025-03-15": {
+    "filed": "2025-03-03",
+    "accession": "0001628280-25-009422",
+    "exhibit": "EX-99.1",
+    "chars": 34376
+   },
+   "2025-06-15": {
+    "filed": "2025-06-10",
+    "accession": "0001628280-25-030455",
+    "exhibit": "EX-99.1",
+    "chars": 25553
+   },
+   "2025-09-15": {
+    "filed": "2025-09-03",
+    "accession": "0001653482-25-000008",
+    "exhibit": "EX-99.1",
+    "chars": 29438
+   },
+   "2026-06-15": {
+    "filed": "2026-06-02",
+    "accession": "0001628280-26-039805",
+    "exhibit": "EX-99.1",
+    "chars": 27299
+   },
+   "2026-08-15": {
+    "filed": "2026-06-02",
+    "accession": "0001628280-26-039805",
+    "exhibit": "EX-99.1",
+    "chars": 27299
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 22.42
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -20.83
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 21.49
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -22.96
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 73.44
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 11.99
+   }
+  }
+ },
+ {
+  "order": 102,
+  "cik": "0001103982",
+  "ticker": "MDLZ",
+  "index_names": [
+   "MONDELEZ INTERNATIONAL INC CLASS A",
+   "MONDELEZ INTERNATIONAL CLASS A"
+  ],
+  "company": "Mondelez International, Inc.",
+  "outcome": "in",
+  "yahoo": "MDLZ",
+  "yahoo_name": "Mondelez International, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-04-30",
+    "accession": "0001103982-24-000052",
+    "exhibit": "EX-99.1",
+    "chars": 72961
+   },
+   "2025-03-15": {
+    "filed": "2025-02-04",
+    "accession": "0001103982-25-000024",
+    "exhibit": "EX-99.1",
+    "chars": 110188
+   },
+   "2025-06-15": {
+    "filed": "2025-04-29",
+    "accession": "0001103982-25-000126",
+    "exhibit": "EX-99.1",
+    "chars": 57741
+   },
+   "2025-09-15": {
+    "filed": "2025-07-29",
+    "accession": "0001103982-25-000187",
+    "exhibit": "EX-99.1",
+    "chars": 76286
+   },
+   "2026-06-15": {
+    "filed": "2026-04-28",
+    "accession": "0001628280-26-027915",
+    "exhibit": "EX-99.1",
+    "chars": 56828
+   },
+   "2026-08-15": {
+    "filed": "2026-07-28",
+    "accession": "0001628280-26-050157",
+    "exhibit": "EX-99.1",
+    "chars": 62801
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 15.02
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": 4.8
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -7.32
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": -11.21
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 1.82
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 7.12
+   }
+  }
+ },
+ {
+  "order": 103,
+  "cik": "0000318154",
+  "ticker": "AMGN",
+  "index_names": [
+   "AMGEN INC"
+  ],
+  "company": "AMGEN INC",
+  "outcome": "in",
+  "yahoo": "AMGN",
+  "yahoo_name": "Amgen Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0000318154-24-000018",
+    "exhibit": "EX-99.1",
+    "chars": 54662
+   },
+   "2025-03-15": {
+    "filed": "2025-02-04",
+    "accession": "0000318154-25-000005",
+    "exhibit": "EX-99.1",
+    "chars": 70223
+   },
+   "2025-06-15": {
+    "filed": "2025-05-01",
+    "accession": "0000318154-25-000018",
+    "exhibit": "EX-99.1",
+    "chars": 56261
+   },
+   "2025-09-15": {
+    "filed": "2025-08-05",
+    "accession": "0000318154-25-000054",
+    "exhibit": "EX-99.1",
+    "chars": 58435
+   },
+   "2026-06-15": {
+    "filed": "2026-04-30",
+    "accession": "0000318154-26-000054",
+    "exhibit": "EX-99.1",
+    "chars": 56469
+   },
+   "2026-08-15": {
+    "filed": "2026-08-04",
+    "accession": "0000318154-26-000124",
+    "exhibit": "EX-99.1",
+    "chars": 55810
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 12.1
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -5.06
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": -6.3
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 19.4
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 7.79
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 12.81
+   }
+  }
+ },
+ {
+  "order": 104,
+  "cik": "0000872589",
+  "ticker": "REGN",
+  "index_names": [
+   "REGENERON PHARMACEUTICALS INC",
+   "REGENERON PHARMACEUTICALS"
+  ],
+  "company": "REGENERON PHARMACEUTICALS, INC.",
+  "outcome": "in",
+  "yahoo": "REGN",
+  "yahoo_name": "Regeneron Pharmaceuticals, Inc.",
+  "releases": {
+   "2024-06-15": {
+    "filed": "2024-05-02",
+    "accession": "0001804220-24-000015",
+    "exhibit": "EX-99.1",
+    "chars": 37547
+   },
+   "2025-03-15": {
+    "filed": "2025-02-04",
+    "accession": "0001804220-25-000007",
+    "exhibit": "EX-99.1",
+    "chars": 46171
+   },
+   "2025-06-15": {
+    "filed": "2025-04-29",
+    "accession": "0001804220-25-000020",
+    "exhibit": "EX-99.1",
+    "chars": 37782
+   },
+   "2025-09-15": {
+    "filed": "2025-08-01",
+    "accession": "0000872589-25-000017",
+    "exhibit": "EX-99.1",
+    "chars": 39723
+   },
+   "2026-06-15": {
+    "filed": "2026-04-29",
+    "accession": "0000872589-26-000014",
+    "exhibit": "EX-99.1",
+    "chars": 39338
+   },
+   "2026-08-15": {
+    "filed": "2026-07-30",
+    "accession": "0000872589-26-000023",
+    "exhibit": "EX-99.1",
+    "chars": 37816
+   }
+  },
+  "windows": {
+   "2024-06-15": {
+    "start_day": "2024-06-14",
+    "end_day": "2024-09-13",
+    "ret_pct": 11.27
+   },
+   "2025-03-15": {
+    "start_day": "2025-03-14",
+    "end_day": "2025-06-13",
+    "ret_pct": -20.52
+   },
+   "2025-06-15": {
+    "start_day": "2025-06-13",
+    "end_day": "2025-09-15",
+    "ret_pct": 8.36
+   },
+   "2025-09-15": {
+    "start_day": "2025-09-15",
+    "end_day": "2025-12-15",
+    "ret_pct": 31.61
+   },
+   "2026-06-15": {
+    "start_day": "2026-06-15",
+    "end_day": "2026-09-15",
+    "ret_pct": 26.02
+   },
+   "2026-08-15": {
+    "start_day": "2026-08-14",
+    "end_day": "2026-11-13",
+    "ret_pct": 19.06
+   }
+  }
+ }
+]

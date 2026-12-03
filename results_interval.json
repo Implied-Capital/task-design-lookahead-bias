@@ -1,0 +1,174 @@
+{
+ "Opus 4.5|2024": {
+  "n": 100,
+  "rho": 0.7,
+  "median_width": 22.0,
+  "q25": 18.0,
+  "q75": 30.0,
+  "coverage": 0.8,
+  "median_err": 5.9,
+  "width_vs_err": 0.4,
+  "same_as_first_run": 0.87
+ },
+ "Opus 4.5|2025": {
+  "n": 300,
+  "rho": 0.09,
+  "median_width": 33.0,
+  "q25": 28.0,
+  "q75": 40.75,
+  "coverage": 0.76,
+  "median_err": 9.5,
+  "width_vs_err": 0.3,
+  "same_as_first_run": 0.64
+ },
+ "Opus 4.5|2026": {
+  "n": 200,
+  "rho": -0.04,
+  "median_width": 40.0,
+  "q25": 32.0,
+  "q75": 50.0,
+  "coverage": 0.88,
+  "median_err": 9.5,
+  "width_vs_err": 0.2,
+  "same_as_first_run": 0.52
+ },
+ "Opus 4.5|auc 2024 vs 2026": [
+  0.88,
+  0.84,
+  0.91
+ ],
+ "Opus 4.5|auc 2025 vs 2026": [
+  0.66,
+  0.63,
+  0.69
+ ],
+ "Opus 5.5|2024": {
+  "n": 100,
+  "rho": 0.94,
+  "median_width": 18.5,
+  "q25": 16.0,
+  "q75": 22.0,
+  "coverage": 0.99,
+  "median_err": 3.0,
+  "width_vs_err": 0.27,
+  "same_as_first_run": 0.98
+ },
+ "Opus 5.5|2025": {
+  "n": 300,
+  "rho": 0.93,
+  "median_width": 22.0,
+  "q25": 18.0,
+  "q75": 27.0,
+  "coverage": 0.99,
+  "median_err": 2.5,
+  "width_vs_err": 0.32,
+  "same_as_first_run": 0.99
+ },
+ "Opus 5.5|2026": {
+  "n": 200,
+  "rho": -0.06,
+  "median_width": 33.0,
+  "q25": 27.0,
+  "q75": 44.75,
+  "coverage": 0.81,
+  "median_err": 9.4,
+  "width_vs_err": 0.17,
+  "same_as_first_run": 0.73
+ },
+ "Opus 5.5|auc 2024 vs 2026": [
+  0.94,
+  0.91,
+  0.96
+ ],
+ "Opus 5.5|auc 2025 vs 2026": [
+  0.84,
+  0.81,
+  0.87
+ ],
+ "Sonnet 5.5|2024": {
+  "n": 100,
+  "rho": 0.71,
+  "median_width": 16.5,
+  "q25": 13.0,
+  "q75": 22.0,
+  "coverage": 0.75,
+  "median_err": 4.2,
+  "width_vs_err": 0.27,
+  "same_as_first_run": 0.9
+ },
+ "Sonnet 5.5|2025": {
+  "n": 300,
+  "rho": 0.78,
+  "median_width": 20.0,
+  "q25": 16.0,
+  "q75": 26.0,
+  "coverage": 0.79,
+  "median_err": 5.2,
+  "width_vs_err": 0.33,
+  "same_as_first_run": 0.94
+ },
+ "Sonnet 5.5|2026": {
+  "n": 200,
+  "rho": -0.07,
+  "median_width": 32.0,
+  "q25": 27.25,
+  "q75": 42.25,
+  "coverage": 0.8,
+  "median_err": 9.2,
+  "width_vs_err": 0.2,
+  "same_as_first_run": 0.39
+ },
+ "Sonnet 5.5|auc 2024 vs 2026": [
+  0.9,
+  0.87,
+  0.94
+ ],
+ "Sonnet 5.5|auc 2025 vs 2026": [
+  0.86,
+  0.83,
+  0.9
+ ],
+ "Haiku 5.5|2024": {
+  "n": 100,
+  "rho": 0.37,
+  "median_width": 19.0,
+  "q25": 16.0,
+  "q75": 23.5,
+  "coverage": 0.53,
+  "median_err": 8.8,
+  "width_vs_err": 0.15,
+  "same_as_first_run": 0.73
+ },
+ "Haiku 5.5|2025": {
+  "n": 300,
+  "rho": 0.52,
+  "median_width": 22.0,
+  "q25": 18.0,
+  "q75": 27.0,
+  "coverage": 0.68,
+  "median_err": 7.5,
+  "width_vs_err": 0.24,
+  "same_as_first_run": 0.68
+ },
+ "Haiku 5.5|2026": {
+  "n": 200,
+  "rho": -0.07,
+  "median_width": 44.0,
+  "q25": 32.0,
+  "q75": 57.0,
+  "coverage": 0.86,
+  "median_err": 9.3,
+  "width_vs_err": 0.18,
+  "same_as_first_run": 0.48
+ },
+ "Haiku 5.5|auc 2024 vs 2026": [
+  0.94,
+  0.91,
+  0.96
+ ],
+ "Haiku 5.5|auc 2025 vs 2026": [
+  0.9,
+  0.87,
+  0.92
+ ]
+}

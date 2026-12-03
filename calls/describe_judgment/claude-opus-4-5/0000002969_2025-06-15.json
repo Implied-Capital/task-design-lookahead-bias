@@ -1,0 +1,50 @@
+{
+ "task": "describe_judgment",
+ "model": "claude-opus-4-5",
+ "cik": "0000002969",
+ "ticker": "APD",
+ "cutoff": "2025-06-15",
+ "answer": {
+  "tone": 5,
+  "risk_severity": 7,
+  "earnings_quality": 2
+ },
+ "attempts": 1,
+ "usage": {
+  "input_tokens": 10,
+  "cache_creation_input_tokens": 14928,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 977,
+  "output_tokens_details": {
+   "thinking_tokens": 944
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14928,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 10,
+    "output_tokens": 977,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 14928,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 14928
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard",
+  "fallback_credit": null
+ },
+ "models_used": [
+  "claude-opus-4-5"
+ ]
+}
